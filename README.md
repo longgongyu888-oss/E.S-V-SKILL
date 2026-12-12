@@ -6,9 +6,9 @@
 
 [![观看 E.S-V 动漫短片《从你的问题开始》](media/E.S-V-intro.jpg)](https://raw.githubusercontent.com/longgongyu888-oss/E.S-V-SKILL/main/media/E.S-V-intro.mp4)
 
-[观看《从你的问题开始》 · 1 分 49 秒](https://raw.githubusercontent.com/longgongyu888-oss/E.S-V-SKILL/main/media/E.S-V-intro.mp4) · [GitHub 影片文件](media/E.S-V-intro.mp4) · [中文字幕](media/E.S-V-intro.zh-CN.srt) · [英文字幕](media/E.S-V-intro.en.srt)
+[观看《从你的问题开始》 · 1 分 52 秒](https://raw.githubusercontent.com/longgongyu888-oss/E.S-V-SKILL/main/media/E.S-V-intro.mp4) · [GitHub 影片文件](media/E.S-V-intro.mp4) · [中文字幕](media/E.S-V-intro.zh-CN.srt) · [英文字幕](media/E.S-V-intro.en.srt)
 
-两个班的出勤率，一个是 100%，另一个是 50%。为什么算全体学生的出勤率时，答案可能是 55%？跟着书斋里的小狐狸，看看 E.S-V 怎样把一个疑问讲成一节课。短片采用中文合成旁白和原创配乐，画面内同时显示中英文字幕。
+两个班的出勤率，一个是 100%，另一个是 50%。为什么算全体学生的出勤率时，答案可能是 55%？跟着书斋里的小狐狸，看看 E.S-V 怎样把一个疑问讲成一节课。短片采用中文合成旁白，画面内同时显示中英文字幕。
 
 ## 选一条适合这次任务的路线
 

@@ -6,9 +6,9 @@ E.S-V teaches from the materials you choose. Start with your instructor’s slid
 
 [![Watch the E.S-V introduction with Chinese and English subtitles](media/E.S-V-intro.jpg)](https://raw.githubusercontent.com/longgongyu888-oss/E.S-V-SKILL/main/media/E.S-V-intro.mp4)
 
-[Watch the 1 min 49 s introduction](https://raw.githubusercontent.com/longgongyu888-oss/E.S-V-SKILL/main/media/E.S-V-intro.mp4) · [MP4 on GitHub](media/E.S-V-intro.mp4) · [Chinese subtitles](media/E.S-V-intro.zh-CN.srt) · [English subtitles](media/E.S-V-intro.en.srt)
+[Watch the 1 min 52 s introduction](https://raw.githubusercontent.com/longgongyu888-oss/E.S-V-SKILL/main/media/E.S-V-intro.mp4) · [MP4 on GitHub](media/E.S-V-intro.mp4) · [Chinese subtitles](media/E.S-V-intro.zh-CN.srt) · [English subtitles](media/E.S-V-intro.en.srt)
 
-The animated guide shows how E.S-V turns a question into a worked example. It includes Mandarin narration, original music and both languages on screen.
+The animated guide shows how E.S-V turns a question into a worked example. It features synthesized Mandarin narration and on-screen subtitles in Chinese and English.
 
 ## Choose a goal
 
