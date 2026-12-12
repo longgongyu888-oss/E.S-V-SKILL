@@ -1,4 +1,4 @@
 interface:
   display_name: "E.S-V SKILL"
   short_description: "按基础和目标安排实操、备考或前沿学习，配合图解讲义与原版视频"
-  default_prompt: "用 $e-s-v 教我这门课，先问我的基础、学习用途和是否希望分阶段进阶，再按我的选择安排资料、导图和讲解。"
+  default_prompt: "用 $e-s-v 教我这门课，先问我的基础、学习用途和是否希望分阶段进阶，再按我的选择安排资料、树状思维导图和讲解。"

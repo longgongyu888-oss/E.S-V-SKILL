@@ -4,6 +4,12 @@
 
 E.S-V teaches from the materials you choose. Start with your instructor’s slides and textbook, bring a problem, or ask for a reading list. Once you have chosen the materials for a course, the agent opens with a map that shows how the main questions fit together. You can ask for lessons in your preferred language.
 
+[![Watch the E.S-V introduction with Chinese and English subtitles](media/E.S-V-intro.jpg)](https://raw.githubusercontent.com/longgongyu888-oss/E.S-V-SKILL/main/media/E.S-V-intro.mp4)
+
+[Watch the 1 min 49 s introduction](https://raw.githubusercontent.com/longgongyu888-oss/E.S-V-SKILL/main/media/E.S-V-intro.mp4) · [MP4 on GitHub](media/E.S-V-intro.mp4) · [Chinese subtitles](media/E.S-V-intro.zh-CN.srt) · [English subtitles](media/E.S-V-intro.en.srt)
+
+The animated guide shows how E.S-V turns a question into a worked example. It includes Mandarin narration, original music and both languages on screen.
+
 ## Choose a goal
 
 The tutor asks about your experience with the topic, what you want to do, and whether you want a second stage. You can answer in your own words.
@@ -16,6 +22,12 @@ The tutor asks about your experience with the topic, what you want to do, and wh
 | Prior knowledge | Explore research or improve an application | Compares the closest alternatives and their evidence. For an improvement, defines a fair test and a result that would change the decision. |
 
 A second stage is optional. Ask to move from introductory lessons to exam review, or from a working example to testing an improvement. Without that choice, the tutor stays with your current goal. If you ask to read the full handout before practice, interactive questions wait until you are ready.
+
+## Choosing research papers and reviews
+
+For optional papers, E.S-V starts with two requirements. The journal must rank in the top 10% by Journal Impact Factor within the relevant category. The paper must also rank in the top 10% by citations among works in the same subfield, year and document type. Reviews and research articles have separate comparison groups.
+
+You see the first results before choosing whether to keep, tighten or relax either threshold. The project records both thresholds and the comparison data for future updates. Missing ranks stay unverified. Instructor assignments and readings you explicitly require stay on a separate list. The tutor checks claims against the original sources. [Selection guide](skills/e-s-v/references/source-selection.md)
 
 ## Use it with your agent
 
@@ -51,14 +63,22 @@ npx skills add longgongyu888-oss/E.S-V-SKILL --skill e-s-v -a codex -g
 
 > I can calculate eigenvalues, but I keep misjudging whether a matrix is diagonalizable. Give me one example to diagnose the mistake. After I explain my reasoning, change the matrix and check me again.
 
+## When to include a chapter map
+
+The course opens with a branching mind map. Another map goes before a chapter only when one task calls for at least four distinct ideas at once, the learner may confuse them or need to search across sections, and a tree makes a useful distinction missing from the existing material. Four is a teaching heuristic. A clear table may already do the job. Use flowcharts for dependent steps and conditional decisions. Retain figures that explain the actual subject. See the [evidence and limitations](docs/map-evidence.md).
+
 ## What a lesson looks like
 
 An opening map for a short linear algebra lesson can fit in a plain-text chat.
 
 ```text
 When does Ax = b have a solution?
-├─ Geometry → the columns span a space → does b lie in it?
-└─ Elimination → reduce the augmented matrix → do any rows contradict?
+├─ Geometry
+│  ├─ Span of the columns
+│  └─ Membership of b in that span
+└─ Elimination
+   ├─ Augmented matrix
+   └─ Inconsistent rows
 ```
 
 Suppose the columns of a matrix are (1, 2) and (2, 4). Can the system *Ax = b* reach (3, 6)? Three copies of the first column give (3, 6). Every combination of the columns lies on the line *y = 2x*, so changing the target to (3, 7) makes the system inconsistent.

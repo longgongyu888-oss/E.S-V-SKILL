@@ -1,0 +1,87 @@
+1
+00:00:00,450 --> 00:00:04,960
+Welcome to my study. Let me show you E.S-V.
+
+2
+00:00:05,340 --> 00:00:09,856
+It’s a personal study assistant for learning and practice.
+
+3
+00:00:10,416 --> 00:00:15,228
+Start by telling it what you want to figure out.
+
+4
+00:00:15,618 --> 00:00:18,454
+Then say how far you’ve got.
+
+5
+00:00:18,934 --> 00:00:23,482
+New to the subject? Follow a demonstration or prepare for an exam.
+
+6
+00:00:23,802 --> 00:00:29,414
+Already know the basics? Review weak spots or explore new research and uses.
+
+7
+00:00:29,764 --> 00:00:32,380
+You decide whether to go further.
+
+8
+00:00:32,910 --> 00:00:37,774
+Bring your textbook and slides, or ask for reading suggestions by topic.
+
+9
+00:00:38,124 --> 00:00:42,913
+Choose the materials, then see how the course fits together in a tree map.
+
+10
+00:00:43,243 --> 00:00:48,936
+Scattered ideas that are easy to mix up may need a chapter map.
+
+11
+00:00:49,236 --> 00:00:54,020
+The notes use textbook terms and explain the reasoning step by step.
+
+12
+00:00:54,650 --> 00:00:59,387
+Can we just average two classes’ attendance rates?
+
+13
+00:00:59,917 --> 00:01:04,126
+All 10 students in Class A attended. In Class B, 45 of 90 did.
+
+14
+00:01:04,426 --> 00:01:08,069
+Averaging the two percentages gives 75%.
+
+15
+00:01:08,639 --> 00:01:13,082
+But for overall attendance, we need to count students.
+
+16
+00:01:13,482 --> 00:01:17,940
+Of 100 students, 55 attended. That makes 55%.
+
+17
+00:01:18,390 --> 00:01:23,114
+Knowing who belongs in the denominator helps with the next problem.
+
+18
+00:01:23,704 --> 00:01:28,268
+For exams, study the notes first. Then practise your teacher’s priorities.
+
+19
+00:01:28,758 --> 00:01:33,849
+For tricky processes, compare the diagrams and watch the original video.
+
+20
+00:01:34,179 --> 00:01:39,875
+For papers and reviews, see the selection criteria and adjust them.
+
+21
+00:01:40,525 --> 00:01:43,863
+Think of a problem you’ve been stuck on.
+
+22
+00:01:44,473 --> 00:01:47,494
+Tell E.S-V. Start with that question.
