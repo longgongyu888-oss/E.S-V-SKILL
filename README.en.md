@@ -2,7 +2,20 @@
 
 [中文说明](README.md) · [Design notes and source projects](docs/design-notes.md) · [Test record](docs/tests.md)
 
-E.S-V helps you learn a course from the materials you choose. Start with your instructor’s slides and textbook, or ask for a shortlist of readings first. Once you confirm the sources, the agent draws a course map, teaches the material and checks what you can do independently on a fresh problem. You can ask for lessons in your preferred language.
+E.S-V teaches from the materials you choose. Start with your instructor’s slides and textbook, bring a problem, or ask for a reading list. Once you have chosen the materials for a course, the agent opens with a map that shows how the main questions fit together. You can ask for lessons in your preferred language.
+
+## Choose a goal
+
+The tutor asks about your experience with the topic, what you want to do, and whether you want a second stage. You can answer in your own words.
+
+| Starting point | Goal | What the tutor does |
+|---|---|---|
+| Beginner | Hands-on work | Shows a finished example, explains each decision, then helps you check your own result on new inputs. |
+| Beginner | Prepare for an assessment | Builds the concepts and explains a worked example before asking you to try another problem. |
+| Prior knowledge | Review for a test | Uses your recent work to identify a gap or misconception, then checks it again under different conditions. |
+| Prior knowledge | Explore research or improve an application | Compares the closest alternatives and their evidence. For an improvement, defines a fair test and a result that would change the decision. |
+
+A second stage is optional. Ask to move from introductory lessons to exam review, or from a working example to testing an improvement. Without that choice, the tutor stays with your current goal. If you ask to read the full handout before practice, interactive questions wait until you are ready.
 
 ## Use it with your agent
 
@@ -32,7 +45,7 @@ npx skills add longgongyu888-oss/E.S-V-SKILL --skill e-s-v -a codex -g
 
 **Study from materials you have already chosen**
 
-> Use my instructor’s slides and the textbook I attached. I have five days. Start with the course map, then explain each chapter so I can study from your handout. Put the slide reference beside each topic. For the difficult mechanisms, include a published diagram and a short video with a question to answer as I watch. Give me a separate answer key. Please deliver a WPS-compatible DOCX if you can generate files.
+> Use my instructor’s slides and the textbook I attached. I have five days. Start with the course map, then explain each chapter so I can study from your handout. Put the slide reference beside each topic. For each difficult mechanism, include a classic figure with reading guidance and the full original video URL. Label any reposts separately. Give me a separate answer key. Please deliver a WPS-compatible DOCX if you can generate files.
 
 **Work on a specific mistake**
 
@@ -54,7 +67,7 @@ For a fresh test, change the columns to (1, 3) and (2, 6). Which of (4, 11) and 
 
 ## What has been checked
 
-The project’s development tests covered material selection, map construction, teaching examples and feedback in epigenetics, linear algebra, circuit physics and history. The epigenetics pilot used ten instructor slide decks to build a course map and a focused sample lesson. The [test record](docs/tests.md) gives the scope of each check and the revisions it prompted. Installation and document rendering depend on the host and its available tools.
+The project’s development tests covered material selection, map construction, teaching examples and feedback in epigenetics, linear algebra, circuit physics and history. The epigenetics pilot used ten instructor slide decks to build a course map and a focused sample lesson. Further trials covered all four learning goals, optional progression and source attribution. The [test record](docs/tests.md) gives the scope of each check and the revisions it prompted. Installation and document rendering depend on the host and its available tools.
 
 ## License
 

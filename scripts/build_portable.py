@@ -7,8 +7,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills" / "e-s-v"
 GUIDES = (
+    ("learning-goals", "goals"),
     ("source-selection", "sources"),
     ("learning-map", "map"),
+    ("lesson-writing", "writing"),
+    ("visual-media", "media"),
     ("coverage-delivery", "lessons"),
     ("practice", "practice"),
 )
@@ -26,6 +29,12 @@ def render():
     if not front.startswith("---\n") or not body.startswith("\n# E.S-V SKILL\n"):
         raise ValueError("Unexpected SKILL.md front matter or title")
     body = body.removeprefix("\n# E.S-V SKILL\n").strip()
+    listed = {name for name, _ in GUIDES}
+    actual = {p.stem for p in (SKILL / "references").glob("*.md")}
+    if listed != actual or len(listed) != len(GUIDES):
+        raise ValueError(f"Check guide list and duplicates: {listed ^ actual}")
+    if len({anchor for _, anchor in GUIDES}) != len(GUIDES):
+        raise ValueError("Duplicate portable anchor")
     sections = []
     for filename, anchor in GUIDES:
         link = f"references/{filename}.md"
@@ -34,6 +43,8 @@ def render():
         body = body.replace(f"]({link})", f"](#{anchor})")
         guide = (SKILL / link).read_text(encoding="utf-8").strip()
         sections.append(f'<a id="{anchor}"></a>\n\n{guide}')
+    if "](references/" in body or any("](references/" in part for part in sections):
+        raise ValueError("Unresolved skill reference in portable edition")
     license_text = (ROOT / "LICENSE").read_text(encoding="utf-8").strip()
     return INTRO + "\n\n".join([body, *sections, "## License\n\n" + license_text]) + "\n"
 
@@ -47,7 +58,7 @@ def main():
     if args.check:
         if not output.is_file() or output.read_text(encoding="utf-8") != content:
             raise SystemExit("Rebuild E.S-V.portable.md with this script")
-        print("Portable edition matches the native skill and four guides.")
+        print(f"Portable edition matches the native skill and {len(GUIDES)} guides.")
     else:
         output.write_bytes(content.encode("utf-8"))
 
