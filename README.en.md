@@ -41,6 +41,12 @@ Choose the setup your agent supports.
 
 The portable file includes the teaching instructions and reference guides in one document. The guide is written in Chinese. You can request lessons, explanations and feedback in English or your preferred language. In a text-only chat, the agent can draw a visible map with branch characters and labelled arrows, then deliver the lesson and practice in the conversation. Web access enables it to verify video and reading links. File generation enables a DOCX handout for WPS. Ask the agent to identify which files it created and which pages or media it could open.
 
+## Studying from the handout
+
+Each worked example brings the question, essential figures, data and every subquestion together. The solution explains how to choose a method and what the answer means. Repeated definitions can be combined. Keep the conditions that change the answer. Test each example with the original materials and answer key closed.
+
+Source links appear next to the claims they support. Each video has a linked title and a separate, fully visible, clickable URL next to the relevant explanation. Both lead to the same episode. Readers can copy the URL if their editor blocks a click. A link check, a verified page and successful playback are reported separately.
+
 ### Optional installation for Codex
 
 With Node.js and the Skills CLI available, run the following command. You can then invoke the skill in a new Codex chat with `$e-s-v`.
