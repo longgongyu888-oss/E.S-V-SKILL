@@ -95,9 +95,11 @@ def sample(folder):
         matrix=[dict(pos="ClassRate",name="按人数合并",photos=[1],slides=[[1,"1–2"]],codes=["T01","M02"],intersection=True)],
         questions=questions,examTotal=5, pages=dict(reader={"Part1_1":2,"Rate":2,"ClassRate":2},chapters={"1":[2,3]},
                             questions={"T01":[1,1],"M01":[2,2],"M02":[2,2],"01-01":[3,3]}))
-    plan = dict(chapters=["范围与比例"], sections=["Part1_1"], terms=[["通过率","Rate"]],
+    plan = dict(chapters=["范围与比例"], sections=["Part1_1"], sectionTitles={"Part1_1":"合并通过率"},
+        scores={"M01":2,"M02":3}, terms=[["通过率","Rate"]],
         examples={"合并两个班的结果":dict(section="Part1_1",facts=["同一场测试","每人只计一次","相同标准","20","16","30","18"],
-             asks=["各自的通过率","合在一起的通过率"],rows=[["甲班",20,16],["乙班",30,18]])},
+             asks=["各自的通过率","合在一起的通过率"],tableTitle="两班参加和通过的人数（人）",
+             headers=["班级","参加人数","通过人数"],rows=[["甲班",20,16],["乙班",30,18]])},
         videos=[["怎样选分母",URL,"Part1_1"]], figures=["图 1　把比例换算为每一百人"],
         codes=["T01","M01","M02","01-01"],kinds=["单项选择","计算","判断"],lecturePages=[3],
         questionMedia={"M02":{"table":{"title":"参加与通过人数（人）","headers":["班级","参加","通过"],
@@ -105,4 +107,3 @@ def sample(folder):
                        "01-01":{"figure":{"image":"课程导图.png","alt":"两种统计范围","caption":"分班统计与合计"}}},
         focus=[dict(name="按人数合并",pos="ClassRate",photos=[1],slides=[[1,"1–2"]],codes=["T01","M02"])])
     return data,plan
-

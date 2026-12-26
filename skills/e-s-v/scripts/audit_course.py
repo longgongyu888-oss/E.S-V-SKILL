@@ -90,4 +90,3 @@ def check_word(data, folder, reader, only, plan):
                  path.name + " 缺少题图")
             existing = Counter((compact(t), unquote(u)) for _, t, u in doc.links)
             need(not expected_links - existing, "答案与解析缺少可点击的题目来源")
-

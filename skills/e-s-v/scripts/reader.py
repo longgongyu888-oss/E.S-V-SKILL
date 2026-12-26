@@ -165,7 +165,7 @@ def example(folder, item, ledger, section):
     change = esc(text(item["change"], name + "的条件变化和影响"))
     out.append(f'<p class="change">{change}</p></div>')
     need(name not in ledger, f"例题标题重复 {name}")
-    ledger[name] = (facts, questions, section, item.get("table", {}).get("rows"), item.get("id"))
+    ledger[name] = (facts, questions, section, item.get("table"), item.get("id"))
     return "\n".join(out)
 
 
@@ -308,7 +308,8 @@ def render_reader(data, folder, files):
         toc.append(link(name, "#" + code))
         out.append(f'<section class="chapter" id="{code}"><h1>{esc(name)}</h1>')
         for block in seq(entry["body"], name):
-            need(not isinstance(block, dict) or "video" not in block, "新视频必须先放在正文")
+            need(not isinstance(block, dict) or not ({"video","term","example"} & block.keys()),
+                 "首次定义、课堂示范和视频先放在正文。附录请回链相应位置")
             out.append(render_block(block, 0, code))
         out.append('<p class="backbar">' + link("返回目录", "#top") + '</p></section>')
     page = template("reader", COURSE=esc(course), TITLE=esc(title), TOP="全书导图" if "map" in data else "回到开头",
@@ -316,4 +317,3 @@ def render_reader(data, folder, files):
     return page, dict(anchors=anchors, videos=videos, examples=examples, chapters=chapters, appendix=appendix,
                       terms=terms, figures=figures, sections=sections,
                       titles=[c["title"] for c in data["chapters"]])
-

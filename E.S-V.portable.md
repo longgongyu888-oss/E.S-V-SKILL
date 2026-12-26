@@ -655,6 +655,7 @@ python scripts/check_links.py handout.html --plan links.json
 {
   "chapters": ["比较范围"],
   "sections": ["Part1_1"],
+  "sectionTitles": {"Part1_1": "合计人数与通过率"},
   "terms": [["通过率","Rate"]],
   "figures": [],
   "examples": {
@@ -670,11 +671,11 @@ python scripts/check_links.py handout.html --plan links.json
 
 ### 正文中可用的内容
 
-- 全课用 `course`、`title`、`guide` 和 `chapters`。每章有 `title`、`opening`、`sections` 和 `close`。每节有独立 `id`、教材文件页序 `page`、`title`、`opening`、`body` 与 `conclusion`。每章的 `lectures` 填课件编号，每节的 `refs` 填引用。书签建议使用以英文字母开头的短标识，数字和下划线可跟在后面。复用时保留旧标识。`Book1` 等章号、`Video1` 等视频号、`Terms` 和 `Videos` 由程序生成。
+- 全课用 `course`、`title`、`guide` 和 `chapters`。每章有 `title`、`opening`、`sections` 和 `close`。每节有独立 `id`、教材文件页序 `page`、`title`、`opening`、`body` 与 `conclusion`。每章的 `lectures` 填课件编号，每节的 `refs` 填引用。指定教材目录时在清单中用 `sectionTitles` 将每个节标识对应到原节名。书签建议使用以英文字母开头的短标识，数字和下划线可跟在后面。复用时保留旧标识。`Book1` 等章号、`Video1` 等视频号、`Terms` 和 `Videos` 由程序生成。
 - `body` 按实际阅读顺序排段落。纯文字直接写字符串。带出处的段落用 `{"text":"…","refs":[…]}`，小标题用 `{"heading":"…"}`。概念定义用 `id`、`term`、`definition`、`referent`，如上例。必要的图、表和示范分别在对应推理旁出现。其他附录用 `appendices`，每项有 `id`、`title`、`body`。视频和首次定义先放在正文。
 - 全课 `map`、章内 `map` 和正文图片均有 `image` 相对路径、`alt` 替代说明、`caption` 图题、`read` 读图演示和可选 `refs`。整课总图必备。章前图还要记录 `items` 同时需要辨认的不同概念、`difficulty` 具体混淆、`benefit` 原有图表解决不了的问题。只有学习者明确指定该章要画图时才写 `requested: true`。不要为凑四个概念拆词。总图和章图单独核对，正文及例题图片按顺序登记在清单 `figures` 中，填图题。
 - 表格用 `table` 对象，内有 `title`、`headers` 与二维 `rows`。普通正文表格要在同一内容块的 `read` 里演示怎样读表，并可附 `refs`。给单位、分组、缺失值和必要注释。不能只把表的结论转写到文字里。
-- 例题按示范采用 `id`、`example`、`origin`、`given`、`parts`、`change`。每个设问分别列出 `ask`、`why`、`steps`、`answer`。题面可附 `table`、`figure`。与解答有关的分组、箭头、标尺和必要图例必须让读者能从题设直接获得。来自教材或课件时附真实 `refs`。纯纸本写清版次和页码并注明 `printOnly: true`。只有确实自拟的教学示例才标 `demo: true`。清单用唯一的题名定位，列出所在节 `section`、必要条件 `facts`、依次对应每一小问的 `asks`，有数据表再列 `rows`。名称相同的例题用章节和原题号区分。
+- 例题按示范采用 `id`、`example`、`origin`、`given`、`parts`、`change`。每个设问分别列出 `ask`、`why`、`steps`、`answer`。题面可附 `table`、`figure`。与解答有关的分组、箭头、标尺和必要图例必须让读者能从题设直接获得。来自教材或课件时附真实 `refs`。纯纸本写清版次和页码并注明 `printOnly: true`。只有确实自拟的教学示例才标 `demo: true`。清单用唯一的题名定位，列出所在节 `section`、必要条件 `facts`、依次对应每一小问的 `asks`，有数据表时还要列 `tableTitle`（含单位的题名）、`headers`（按序的表头）和 `rows`（各行数据）。名称相同的例题用章节和原题号区分。
 - 视频用 `video` 片名、`url` 具体播放页、`publisher` 发布者、`version` 原版或译版或转载、`watch` 观察提示，另可给 `backup` 一对备用标题与地址。清单 `videos` 按正文顺序列出 `[片名,原网址,节标识]`。若原版与译版都推荐，分别登记，避免共用一个地址。正文与附录的片名和下一行原址都应可点击，逐字比对链接后再试播。
 
 
@@ -688,13 +689,13 @@ python scripts/check_links.py handout.html --plan links.json
 | 文件 | `files` 内写 `word`、`workbook`、`answers` 三个不同的 DOCX 文件名。可选 `nav`、`reader`、`quiz` 三个 HTML 文件名。使用同一成品目录。课程顶层的 `textbook`、`termfile`、`prior` 分别可指向教材、原词表和可公开给本学习者的核对资料 | 每个入口实际打开，禁止指向作者电脑的绝对地址。内部备课记录留在工作区 |
 | 课件 | `lectures` 每项含 `title`、`file`、`pages` 和 `spans`，例如 `[["1–2","本章的问题"],["3","图表的读法"]]`。按实际页序连续列到末页。每章的 `lectures` 列出对应课件号，`focus` 标记重点章或重点讲次 | `lecturePages` 依次列出逐份打开原文核实的总页数。图页和附页也算。多知识点页另在原件清单逐项列出 |
 | 教师标记 | `photos` 每项列出 `title`、`file`、`lectures` 和 `note`。有真实标记才能称为老师重点 | 检查照片序号、重复拍摄、模糊内容和课件版本 |
-| 重点对照 | `matrix` 中每项填 `name`、正文位置 `pos`、照片号数组 `photos`、课件号与页段对组成的 `slides`、相关题号数组 `codes`。例如 `{"name":"合并比例","pos":"Both","photos":[1],"slides":[[1,"1–2"]],"codes":["T01"]}`。原图和课件重合时直指示范题，题号也须回到该节。确有免考依据才允许空题号并填 `exempt` | `focus` 数组逐条核对这五项。无原图或无对应课件的一侧写空数组。先审两者共同出现的内容，再核其余重点 |
+| 重点对照 | `matrix` 中每项填 `name`、正文位置 `pos`、照片号数组 `photos`、课件号与页段对组成的 `slides`、相关题号数组 `codes`。例如 `{"name":"合并比例","pos":"Both","photos":[1],"slides":[[1,"1–2"]],"codes":["T01"]}`。原图和课件重合时直指示范题，题号也须能直接回到同一示范。确有免考依据才允许空题号并填 `exempt` | `focus` 数组逐条核对这五项。无原图或无对应课件的一侧写空数组。先审两者共同出现的内容，再核其余重点 |
 | 术语 | `terms` 按原序填写 `cn`、`en`、`note` 释义和 `pos` 中文定义位置。可给 `ref` 一对名称与网址 | 清单 `terms` 是正文的全部首次定义，按出现顺序列 `[规范名称,定义标识]`。双语词表可为其子集，另对原表逐项核对 |
 | 订正 | `corrections` 每项写 `slide` 为课件号和页码组成的一对数字，`pos` 定位解释，`title`、`kind`、`why` 写出问题、类型和推理。补 `refs` 和必要的 `section`、`page` | 看原页，单独复算，分清单位、取值精度与原始数字待核 |
 | 题目 | `questions` 每题有 `code`、`book` 教材章号、`kind` 题型、`tags` 考点、`q` 完整题面、`a` 答案与解析、`positions` 对应正文标识数组、`refs` 原始依据、`lectures` 课件号数组。可附 `term` 词表号、`table` 或 `figure`。题图仅给 `image`、`caption` 和 `alt`，不得在图注或替代文字中泄题。图示推理写入解析 | `codes` 依次列出题号，`kinds` 列出要求的题型。图表题在 `questionMedia` 中按题号登记对应的 `table` 或 `figure`，对照原件逐格、逐图复查 |
 | 页码 | `pages.reader` 将正文标识映射到 Word 讲义页。`pages.chapters` 将章号字符串映射到起止页数组。`pages.questions` 将各题号映射到题册页和解析页组成的一对数字 | 只在最终排版后填写。调整页码后再生成网页。没有可核实的页码时保留准确题号、章节与书签，说明限制 |
 
-题号 `T01` 表示专题练习，`M01` 表示模拟卷，`01-01` 表示第 1 章第 1 道分章题。数字至少两位。错题回练由答题记录产生。只有模拟题填 `points`，支持半分，合计应与顶层 `examTotal` 一致。没有正式考试分值时，标明为练习自评标准，不能当成老师的计分办法。仅实操课程按实际任务和验收标准设计练习。学习者未委托整套练习时按所托范围制作。
+题号 `T01` 表示专题练习，`M01` 表示模拟卷，`01-01` 表示第 1 章第 1 道分章题。数字至少两位。错题回练由答题记录产生。只有模拟题填 `points`，支持半分，合计应与顶层 `examTotal` 一致。教师有逐题分值时另在清单中用 `scores` 按题号核对分值，防止总分正确但各题分值互换。没有正式考试分值时，标明为练习自评标准，不能当成老师的计分办法。仅实操课程按实际任务和验收标准设计练习。学习者未委托整套练习时按所托范围制作。
 
 单选题的 `kind` 写为“单项选择”。题干首行写问题，后面用换行分别列出 A 至 D 中连续的两到四个选项。答案以正确选项字母开头，紧跟判断理由和错误选项辨析。其余题型按解析自评。模拟卷主观题要按评分点写明可得分的理由。学习者指定了名词解释、选择、填空、判断、计算和实验设计等题型时按实际约定逐项核对，不把任何一门课的题型固化给所有课程。
 
@@ -1563,11 +1564,16 @@ def expected(ledger, plan):
     need(ledger["figures"] == plan["figures"], "配图图题或顺序与清单不符")
     actual = [s[0] for chapter in ledger["chapters"] for s in chapter]
     need(actual == plan["sections"], "节次或顺序与原目录核对清单不符")
+    if "sectionTitles" in plan:
+        need(plan["sectionTitles"] == ledger["sections"], "节标题与原目录清单不同")
     need(set(ledger["examples"]) == set(plan["examples"]), "例题与原题核对清单不一致")
-    for name, (given, asks, section, rows, _) in ledger["examples"].items():
+    for name, (given, asks, section, source_table, _) in ledger["examples"].items():
         record = plan["examples"][name]
         need(section == record["section"], name + " 放错了章节")
-        need(rows == record.get("rows"), name + " 表格行列或数据与原题不符")
+        if source_table or "rows" in record:
+            need(source_table and source_table["rows"] == record.get("rows"), name + " 表格行列或数据与原题不符")
+            need(source_table["headers"] == record.get("headers")
+                 and source_table["title"] == record.get("tableTitle"), name + " 表题、表头或单位与原题不符")
         for fact in seq(record["facts"], name + "的原题条件"):
             f = text(fact, name)
             p = (r"(?<![\d.])" if f[0].isdigit() else "") + re.escape(f)
@@ -1720,7 +1726,9 @@ def build(data, folder, plan=None, reader_only=False, preparing=False):
             need(re.fullmatch(r'[^\\/:*?"<>|#%]+\.html', file) and not file.startswith("."),
                  k + " 必须为同一交付目录中的 HTML 文件名")
             files[k] = quote(file)
-    doc_keys = ("word",) if reader_only and raw.get("word") else () if reader_only else ("word", "workbook", "answers")
+    doc_keys = ("word", "workbook", "answers")
+    if reader_only:
+        doc_keys = ("word",) if raw.get("word") else ()
     for k in doc_keys:
         f = raw[k]
         need(re.fullmatch(r'[^\\/:*?"<>|#%]+\.docx', f, re.I) and not f.startswith("."),
@@ -1817,6 +1825,9 @@ def build(data, folder, plan=None, reader_only=False, preparing=False):
         codes = m.get("codes", [])
         need(set(codes) <= seen, title + " 指向不存在的题号")
         for code in codes:
+            if overlap:
+                need(m["pos"] in {p for p, _ in d["questions"][code]},
+                     title + " 的练习未指回同一示范 " + code)
             need(any(locate(p)[3] == sid for p, _ in d["questions"][code]),
                  title + " 的题号未指回对应的讲解 " + code)
         need(codes or text(m.get("exempt"), "不出题的明确依据"), title)
@@ -1824,6 +1835,9 @@ def build(data, folder, plan=None, reader_only=False, preparing=False):
                                 codes=codes, op=pages.get(sid), exempt=m.get("exempt", "")))
     if plan is not None:
         need(plan["codes"] == [x["code"] for x in bank], "题号与预期清单不符")
+        if "scores" in plan:
+            marks = {x["code"]: x["points"] for x in bank if x["code"].startswith("M")}
+            need(plan["scores"] == marks, "模拟卷各题分值与教师原始要求不符")
         given_media = {q["code"]: {k:q[k] for k in ("table","figure") if q.get(k)}
                        for q in data["questions"] if q.get("table") or q.get("figure")}
         need(given_media == plan.get("questionMedia", {}), "练习题设的图表与清单不符")
@@ -1897,7 +1911,6 @@ if __name__ == "__main__":
         sys.exit(f"Word 导出需要安装相应依赖，见成品模板使用与验证。{error}")
     except (KeyError, TypeError, IndexError, ValueError, OSError, zipfile.BadZipFile, ET.ParseError) as error:
         sys.exit(f"检查未通过 {error}")
-
 ````
 
 ### scripts/reader.py
@@ -2070,7 +2083,7 @@ def example(folder, item, ledger, section):
     change = esc(text(item["change"], name + "的条件变化和影响"))
     out.append(f'<p class="change">{change}</p></div>')
     need(name not in ledger, f"例题标题重复 {name}")
-    ledger[name] = (facts, questions, section, item.get("table", {}).get("rows"), item.get("id"))
+    ledger[name] = (facts, questions, section, item.get("table"), item.get("id"))
     return "\n".join(out)
 
 
@@ -2213,7 +2226,8 @@ def render_reader(data, folder, files):
         toc.append(link(name, "#" + code))
         out.append(f'<section class="chapter" id="{code}"><h1>{esc(name)}</h1>')
         for block in seq(entry["body"], name):
-            need(not isinstance(block, dict) or "video" not in block, "新视频必须先放在正文")
+            need(not isinstance(block, dict) or not ({"video","term","example"} & block.keys()),
+                 "首次定义、课堂示范和视频先放在正文。附录请回链相应位置")
             out.append(render_block(block, 0, code))
         out.append('<p class="backbar">' + link("返回目录", "#top") + '</p></section>')
     page = template("reader", COURSE=esc(course), TITLE=esc(title), TOP="全书导图" if "map" in data else "回到开头",
@@ -2221,7 +2235,6 @@ def render_reader(data, folder, files):
     return page, dict(anchors=anchors, videos=videos, examples=examples, chapters=chapters, appendix=appendix,
                       terms=terms, figures=figures, sections=sections,
                       titles=[c["title"] for c in data["chapters"]])
-
 ````
 
 ### scripts/check_links.py
@@ -2603,7 +2616,6 @@ def check_word(data, folder, reader, only, plan):
                  path.name + " 缺少题图")
             existing = Counter((compact(t), unquote(u)) for _, t, u in doc.links)
             need(not expected_links - existing, "答案与解析缺少可点击的题目来源")
-
 ````
 
 ### scripts/make_word.py
@@ -2891,7 +2903,6 @@ def word_pages(data, folder, page, only):
         doc.save(f)
         outputs[data["files"][key]] = f.getvalue()
     return outputs
-
 ````
 
 ## License

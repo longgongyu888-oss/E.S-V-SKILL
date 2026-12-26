@@ -72,6 +72,27 @@ class Course(unittest.TestCase):
         self.ex["table"]["rows"]=[["甲班",20,18],["乙班",30,16]]
         self.fails("表格行列")
 
+    def test_swapped_headers(self):
+        self.ex["table"]["headers"]=["班级","通过人数","参加人数"]
+        self.fails("表头")
+
+    def test_wrong_unit(self):
+        self.ex["table"]["title"]="两班参加和通过的人数（百人）"
+        self.fails("单位")
+
+    def test_same_section_number_different_title(self):
+        self.lesson["title"]="相对变化"
+        self.fails("节标题")
+
+    def test_same_total_different_marks(self):
+        self.d["questions"][1]["points"]=3
+        self.d["questions"][2]["points"]=2
+        self.fails("各题分值")
+
+    def test_focus_links_to_wrong_paragraph_in_section(self):
+        self.d["questions"][0]["positions"]=["Rate"]
+        self.fails("同一示范")
+
     def test_missing_part(self):
         self.ex["parts"].pop()
         self.fails("小问缺漏")
@@ -247,4 +268,3 @@ class Course(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

@@ -280,4 +280,3 @@ def word_pages(data, folder, page, only):
         doc.save(f)
         outputs[data["files"][key]] = f.getvalue()
     return outputs
-

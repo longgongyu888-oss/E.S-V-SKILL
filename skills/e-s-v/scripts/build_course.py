@@ -30,11 +30,16 @@ def expected(ledger, plan):
     need(ledger["figures"] == plan["figures"], "配图图题或顺序与清单不符")
     actual = [s[0] for chapter in ledger["chapters"] for s in chapter]
     need(actual == plan["sections"], "节次或顺序与原目录核对清单不符")
+    if "sectionTitles" in plan:
+        need(plan["sectionTitles"] == ledger["sections"], "节标题与原目录清单不同")
     need(set(ledger["examples"]) == set(plan["examples"]), "例题与原题核对清单不一致")
-    for name, (given, asks, section, rows, _) in ledger["examples"].items():
+    for name, (given, asks, section, source_table, _) in ledger["examples"].items():
         record = plan["examples"][name]
         need(section == record["section"], name + " 放错了章节")
-        need(rows == record.get("rows"), name + " 表格行列或数据与原题不符")
+        if source_table or "rows" in record:
+            need(source_table and source_table["rows"] == record.get("rows"), name + " 表格行列或数据与原题不符")
+            need(source_table["headers"] == record.get("headers")
+                 and source_table["title"] == record.get("tableTitle"), name + " 表题、表头或单位与原题不符")
         for fact in seq(record["facts"], name + "的原题条件"):
             f = text(fact, name)
             p = (r"(?<![\d.])" if f[0].isdigit() else "") + re.escape(f)
@@ -187,7 +192,9 @@ def build(data, folder, plan=None, reader_only=False, preparing=False):
             need(re.fullmatch(r'[^\\/:*?"<>|#%]+\.html', file) and not file.startswith("."),
                  k + " 必须为同一交付目录中的 HTML 文件名")
             files[k] = quote(file)
-    doc_keys = ("word",) if reader_only and raw.get("word") else () if reader_only else ("word", "workbook", "answers")
+    doc_keys = ("word", "workbook", "answers")
+    if reader_only:
+        doc_keys = ("word",) if raw.get("word") else ()
     for k in doc_keys:
         f = raw[k]
         need(re.fullmatch(r'[^\\/:*?"<>|#%]+\.docx', f, re.I) and not f.startswith("."),
@@ -284,6 +291,9 @@ def build(data, folder, plan=None, reader_only=False, preparing=False):
         codes = m.get("codes", [])
         need(set(codes) <= seen, title + " 指向不存在的题号")
         for code in codes:
+            if overlap:
+                need(m["pos"] in {p for p, _ in d["questions"][code]},
+                     title + " 的练习未指回同一示范 " + code)
             need(any(locate(p)[3] == sid for p, _ in d["questions"][code]),
                  title + " 的题号未指回对应的讲解 " + code)
         need(codes or text(m.get("exempt"), "不出题的明确依据"), title)
@@ -291,6 +301,9 @@ def build(data, folder, plan=None, reader_only=False, preparing=False):
                                 codes=codes, op=pages.get(sid), exempt=m.get("exempt", "")))
     if plan is not None:
         need(plan["codes"] == [x["code"] for x in bank], "题号与预期清单不符")
+        if "scores" in plan:
+            marks = {x["code"]: x["points"] for x in bank if x["code"].startswith("M")}
+            need(plan["scores"] == marks, "模拟卷各题分值与教师原始要求不符")
         given_media = {q["code"]: {k:q[k] for k in ("table","figure") if q.get(k)}
                        for q in data["questions"] if q.get("table") or q.get("figure")}
         need(given_media == plan.get("questionMedia", {}), "练习题设的图表与清单不符")
@@ -364,4 +377,3 @@ if __name__ == "__main__":
         sys.exit(f"Word 导出需要安装相应依赖，见成品模板使用与验证。{error}")
     except (KeyError, TypeError, IndexError, ValueError, OSError, zipfile.BadZipFile, ET.ParseError) as error:
         sys.exit(f"检查未通过 {error}")
-
