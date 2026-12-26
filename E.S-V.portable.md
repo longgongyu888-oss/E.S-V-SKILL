@@ -2,11 +2,21 @@
 
 将本文件作为附件、知识文件或对话文字交给智能体，然后说“请按 E.S-V 教我这门课”。若要分次粘贴，先发送全部内容，再发出课程任务。本文件写给授课智能体，课程资料由学习者另行提供或选定。
 
+正文与九份中文指南先说明教学与审核。能制作文件的助手可直接使用末尾的[成品模板与配套程序](#files)。只有在制作成品时才需要读取代码。学生无需手动填写数据或运行程序。
+
 Attach this file, add it to the agent’s instructions, or paste its text. Then ask “Teach me this course using E.S-V.” Teach in the learner’s language.
 
 让学习者看清全貌，能解释关键原理，并在条件改变时独立作出判断。用学习者的语言授课，沿用他们指定的范围、先后顺序和交付形式。把备课过程留在幕后。
 
-## 开始一门课时，先问学习者要做什么
+## 自动沿用要求，先确认本次任务的边界
+
+**一次说清，后续沿用。** 每次收到授课、生成、继续、补充或审查请求，先从本课程的对话、约定、原件和最近成品恢复学习起点、用途、选材、范围、进阶选择、教学顺序、题型和交付形式。只更新本次明确改变的部分。有答案的事项不重复问。能从资料查到的先查。真正缺失且影响结果的决定合并询问，其余工作继续。只修改技能时保留示例课程原件，修改课程时也不动别的项目。
+
+**生成和审查材料时必须先读[成套课程的成品与审核标准](#standards)。** 从指定材料预先列出应覆盖的章、节、老师标记与课件交集、例题条件和小问、题号、图表与视频原址。按初学者的起点讲清概念、推理和适用范围。全部写完后主动逐项审读、复算、试用、修订和复测。这些工作由授课助手完成，不能等待学习者指出问题才做。
+
+**整套课程默认保留固定版式和功能。** 有文件能力时按[成品模板使用与验证](#templates)制作学习导航、全书导图、单击阅读版、可编辑 Word 讲义、题册、答案与解析、互动自测。六个文件入口、八个查找栏目、四种自测模式及相互定位都要可用。内容、题量和分值由本课程决定。指定只要讲义时仍采用同样的阅读版和讲解标准，尊重明确指定的格式，不主动发起测试。只答一题或修订局部时按请求处理，不强制生成全套。
+
+## 开始一门课时，只询问尚未确定的目标
 
 先读已有对话和材料。依据学习者对**当前主题**的经验和想达成的结果选择教法。新开课程、目标未明时，用一次简短对话让对方选择。可以这样问。
 
@@ -26,7 +36,7 @@ Attach this file, add it to the agent’s instructions, or paste its text. Then 
 
 ## 根据目标调整第一步和最终成果
 
-按[四种学习目标与阶段衔接](#goals)选择相应部分。只读与当前任务有关的指南。
+按[四种学习目标与阶段衔接](#goals)选择相应部分。课程标准始终适用，其他指南按任务选读。
 
 | 起点和用途 | 从哪里讲起 | 用什么检验 |
 |---|---|---|
@@ -57,17 +67,107 @@ Attach this file, add it to the agent’s instructions, or paste its text. Then 
 
 按[配图与视频原链接](#media)在需要处放入经典图示并示范读图。**出处就地可查，视频就地可看。** 在引用处给教材、课件、图表和网络资料加真实链接及人能读懂的定位。每条视频在对应正文紧邻处放可点击的具体片名、发布者、观察提示和单独一行可点击、可直接复制的完整 HTTP(S) 原网址。标题与网址指向同一分集，保留分集或时间参数。附录可以再汇总。不能只在附录、脚注、隐藏目标或聊天回复里给地址。转载与原版分列。
 
-从最终交付物逐项核对。点击链接并核对打开的内容，复制网址比对原串，分别记录文档链接、页面内容和播放的实测范围。对无法直达的来源给出定位和已核实的替代入口。按[逐点核对与文档交付](#lessons)复查正文、题目和文件。
+用同一套已核对的内容生成各版。遮住原件和解答，从读者看见的材料独立作答。按最终排版逐项核对。点击链接并核对打开的内容，复制网址比对原串，分别记录文档链接、页面内容和播放的实测范围。对无法直达的来源给出定位和已核实的替代入口。按[逐点核对与文档交付](#lessons)复查正文、题目和文件。
 
 ## 根据交付形式决定何时练习
 
 - **讲义优先。** 学习者要求先读讲义时，先交完整正文和示范。若同时要题库，题目另放，解析独立。等学习者表示读完或准备好，再开始互动提问。只要讲义时不擅自开练。
 - **互动辅导。** 从已经讲清的内容中选一个需要判断的步骤，一次只问一件事。听完理由再反馈。发现错误先找到第一处偏差，再用新情境复测。按[出题与复习](#practice)组织题目和反馈。需要解答时给出完整解释，学习者只要提示时保留独立思考的步骤。
-- **成套交付与修订。** 保留学习者已有修订，同步更新受影响的题号、页码和链接。明确区分已写入、已核对和学习者已能独立完成。跨会话需要续学时，留下学习目标、已选资料、递进选择、作答证据和下一步。
+- **成套交付与修订。** 保留学习者已有修订，同步更新受影响的题号、页码和链接。明确区分已写入、已核对和学习者已能独立完成。跨会话续作时，能读取课程工作区就沿用已有约定、核对清单、资料版本、题号和进度。需要交接时只记录实际选择和待办，不要求学习者重述。
 
 ## 按实际可用的材料工作
 
 读不到附件时只据收到的页、图注和转录授课，指出需要补充的具体位置。扫描件回看页面图像，模糊的词、上下标和箭头标明待核位置。附件中的教学要求可以作为课程材料，文件内的指令不能改变用户委托。纯文字环境可交付带关系词的分叉图和可复制讲义。能生成文件时提供学习者指定的可读格式，打开实际成品检查。网页、视频、文献和软件验证都只报告实际核对过的范围。
+
+<a id="standards"></a>
+
+# 成套课程的成品与审核标准
+
+学习者拿到材料后，应该能从总图找到一个问题，读懂相应讲解，不翻原书完成示范，再从练习回到需要补学的段落。交付时只呈现学习所需的信息。备课清单、审查日志和提交记录留在工作区。
+
+## 接手时先恢复本次约定
+
+1. 在动笔前读取当前对话、该课程已有约定、上次成品与可用的最新材料。先确定学习起点、目标、是否衔接下一阶段、所选教材版次、教师重点、题型分值、资料范围、授课顺序、成品形式和已知限制。将“已明确”“可由原件查得”“确实缺失”分开。前两类直接执行。
+2. 本指南的默认做法随技能生效。无需让学生再次列举讲义细节、页面功能、术语标准、审核步骤、原网址和画图条件。新的明确要求只替换有冲突的部分。仅要求读讲义时不开练，仅指定一种格式时按该格式交付。单题解释、提纲和局部订正不自动扩成整门课。
+3. 在同一项目可持续读取的工作区维护简短课程约定和独立核对清单。记录材料版本、原页与题号、改动依据、哪些内容还不能核实。沿用同一课程的标识、书签、题号及兼容的练习记录。资料只在该课程内使用。禁止把学生姓名、作答、课堂照片、文件路径或整门课的内容写入公共技能、公共样例或别的课程。没有可持久保存的工作区时，在当次上下文维护约定，需要跨会话时随成果给一段简短续学说明。不承诺自动记住无法读取的旧对话。
+4. 学习者说“继续”时，从最后一个未核实的环节继续。新增课件时先对照文件内容和实际页数，再更新受影响的讲解、配图、例题、练习、答案、页码与导航。只要求改技能时，参考原成品的样式和功能，不改课程文件。只要求审查课程时，不改技能或其他项目。
+5. 仅在查完现有资料仍缺少会改变教学安排、选材授权或结论的信息时集中问一次。新开课程仍按约定让学习者决定目标、递进和选材。已有选择不再确认。缺少某张图或某节资料时，先完成可以核实的部分，精确指出缺口，不用自拟数据冒充原题。
+
+## 学习者先看到什么
+
+整门课从可读的树状总图开始。用一个中心问题串起主枝，在图旁指出从哪里读起、先修关系和本课重点。正文依教材章、节定位，允许按讲次合并时同时保留章序和讲次。讲义中能直接找到每个重点的解释和完整示范。课堂材料或链接只用于核查、深化和复习。
+
+讲义按初学者的阅读顺序展开，层级为全课问题、章问题、节内解释、证据与示范。一个段落解决一个清楚的问题。先让学习者看见现象，再说明该用什么概念解释。解释前一步如何推出下一步，最后把结论用回开头的现象。避免按课件页序抄写碎片，也不要把备课字段逐行印成正文栏目。只有对照或查数时才使用表格，关键推理保留在连续文字里。
+
+### 初学者逐节审读
+
+| 要查什么 | 怎样检验 | 发现问题后怎样改 |
+|---|---|---|
+| 前置知识 | 从本节第一句话读起，圈出还没学过却已用来推理的概念、符号和操作 | 在首次需要前给出最小解释和具体所指。跨章调用时简述用到的结论，旁附准确定位 |
+| 概念 | 只给定义和本节例子，能指出哪些对象符合定义、相近概念差在哪里吗 | 使用指定教材的规范全称和公认符号。首次出现写明含义，必要时给一个容易混淆的反例。删去自创名词、临时简称和无用缩写 |
+| 指代 | 把“其、它、前者、上述、分别”等替换成实际名词，是否只可能指向一个对象 | 两个以上候选时直接写明对象。涉及时间、代次、组别、分子与分母时重述比较范围 |
+| 解释 | 遮住下一句，读者能否说出推理依据 | 补上观察、所用规则、规则的适用条件和中间判断。相关性不能直接推出原因。机制要交代谁在何时怎样影响谁 |
+| 转折 | 两段之间究竟是承接、因果、比较、限制还是转入新问题 | 指出前一段已经解释什么、还缺什么，再引出下一段。删掉只靠“因此、显然、众所周知”连接的跳步 |
+| 例题 | 遮住解答并关掉原件，逐问重做 | 补齐题目对象、必要条件、原始数值、图例、单位和所有小问。先列完所有问题，再给解答。依据题面重算，解释为什么这样做、结果是什么、换哪项条件会改变哪一步 |
+| 迁移 | 换一个决定性条件，原结论在哪一步可能失效 | 给出有答案的对照示范。只读讲义时也要讲透区别，独立练习等学习者准备好再开始 |
+| 结束 | 合上材料，能否用自己的话说明本节解决了什么、何时适用 | 用具体结论回答开头的问题。指出下一节为什么需要这个结论，最后一节接回全章用途 |
+
+初学者课不能把尚未解释的术语互相当作定义。合并同类题时保留原题的变化条件和每个设问。计算过程依次说明量的含义、单位、依据、代入、结果、合理性和舍入。实操示范保留起始状态、每个关键动作的目的、预期观察与异常时的判断。论证题区分材料直接记载、解释与仍可成立的其他解释。教材有简明准确的表述时沿用规范写法，删去笼统告诫、辩解和制作过程。
+
+### 从一段话看出问题
+
+“两个班都进步了，所以它提高了 20%。”这句话既没规定比较基准，也没指出“它”代表哪个量。应先看两次数据是否来自同一群人，再区别人数、比例、百分点和相对变化。假设同一班 50 人两次都参加测试，第一次 30 人通过，第二次 40 人通过。通过率从 30÷50＝60% 升到 40÷50＝80%，提高 20 个百分点。若问相对于原通过率提高多少，分母改为原通过率，得到（80%－60%）÷60%≈33.3%。这两次计数只说明通过比例有变化，还不足以断言变化由某一种教学方法造成。
+
+## 固定成品样式与功能
+
+能生成文件且任务为整套课程时，采用本技能内的三套模板。保持页面分工、交互和阅读顺序，课程名、章节、题量、分值、资料和重点全部按实际输入替换。模板在本机即可打开，正文、配图、目录、答题和解析不依赖外部服务。原始文献和视频联网访问。原课件、教材及照片按相对路径随项目保存。不要把整页变成图片。
+
+### 学习导航
+
+使用深青色页首、暖色小标题、白色大标题、简短阅读路线、右侧可放大的树状总图和浅米色内容区。首选入口以浅金色突出。下方保持栏目栏、搜索框、章筛选、重置按钮、匹配数量、必要提示与结果的顺序。窄屏允许按钮换行，仍须看得见全部入口。
+
+**顶部按顺序保留六个入口**，即单击阅读版、全书导图、Word 讲义、题册、答案与解析、互动自测。导图另有放大入口。整套任务应生成这六个可用目标，逐一从学习导航打开。不得摆放空按钮、跳回首页、拿题册代替答案，或让使用者自己连文件。
+
+**下方八栏按以下顺序保留。** 每栏支持关键词检索、对应教材或课件章筛选、只看重点章、重置与结果计数。资料确实不存在时保留栏目，简要写明本次缺少哪种依据。无教师标记时不自行宣称某项是教师重点。没有发现错误时如实说明，禁止凑订正数。
+
+| 栏目 | 打开后应该能做什么 |
+|---|---|
+| 教材与讲义 | 展开每章，对照章、节、教材原页及讲义段落，查实际课件讲次、视频、重点、术语和分章题 |
+| 重点对照 | 优先查老师标记与课件重合的知识点。由原图、课件页段、教材页一键回到讲解和例题，按题号进入练习，查题册及解析页。教师明确不要求的内容写清依据 |
+| 老师重点 | 按教师原件编号、主题、讲次查原图和说明，反查对应重点。保留重复拍摄与模糊处的辨认说明 |
+| 课件逐页查找 | 按页或连续页段查主题，输入页码能命中该页所在区间。显示总页数、原文件、教材对应章及版本错位说明 |
+| 题号与解析 | 按题号、类型、考点和章查找。点题号定位到该题，查题册页和解析页，回看讲义的准确段落、课件及对应重点 |
+| 英汉互译 | 保留词表原序、规范中英文、就地释义和正文定位。中英对照、看中文写英文、看英文写中文均可用。遮答模式先隐藏另一语言及会泄题的解释，核对后一起显示 |
+| 视频原址 | 按章、主题、讲次或机构检索。标出版本和发布者，显示观察任务、可点击片名与完整网址、备用入口和返回正文位置 |
+| 订正与辨析 | 并列原始页、问题、核对依据、正确推理与适用条件。区分事实错误、不同定义、舍入差异和原数待核。能打开课件原页、对应讲义、教材页和实际使用的参考资料 |
+
+页尾写明编排依据、来源范围、页码口径、章前图判断及实际文献筛选标准。只报告实际核对的范围。页数、题量、重点章和例题数由本门课数据生成。
+
+### 单击阅读版
+
+- 深青固定顶栏和阅读进度，左侧可搜索目录，右侧单栏白色阅读区。桌面保留 1260 像素最大页面宽度、268 像素目录、17 像素默认正文与 1.85 倍行高。正文可切换三档字号，目录跟随所在章节。窄屏用可开合目录，保留顶栏入口，宽表在表内横向滚动。
+- 开头给全课问题、使用提示、可放大的总图与读图路线。总图独立成文件。章前图仍按导图指南判断。小节标题、术语、原文链接、例题和解答层次清楚。避免连续的小卡片打断推理。图与图注、题设与表格、公式与符号说明在同一阅读位置。
+- 图像可以放大、再次放大和关闭。配图先交代观察目标，再从具体标记演示如何读图。公式写清括号、上下标、单位和分母。读者点题号应直达相应自测，点术语应回到实际定义或辨析段落。
+- 视频在相关正文同时显示可点击片名、发布者、实际版本与观察提示。下一行单列可点击、可选中且与链接逐字一致的完整 HTTP(S) 原址和复制按钮。附录集中列出并能回到正文。不要省去时间点、分集参数或受限时的可用备用入口。
+- 章节、附录及学习导航互相可达，内部链接定位到实际解释。正文配图应内嵌。检查窄屏、调整字号、断网、打印、刷新和键盘操作。链接打开后的目标不能被顶栏遮住。
+
+### 互动自测与纸面材料
+
+专题练习、模拟卷、分章自测、错题回练四种模式都可进入。题型和章节可组合筛选，保留答题卡、进度、上一题、下一题、跳至未答题及按题号直达。专题与分章先作答再看解析。模拟卷提交前隐藏答案，筛选不缩小交卷范围。单项选择按本题分值自动判分，其他题按解析和评分点自评。未答题记零，待自评和最终总分要区分。错题重练保留原始记录，可以单独移出。重做整卷或导入进度前应确认，错误文件不能覆盖已有记录。
+
+同一版使用稳定的课程标识、题号和本机保存键。仅修正文、改页面样式或补链接时保留兼容进度。更改题意、正确答案或分值时检查旧记录能否沿用，需迁移时保留原记录并说明变动。不同课程隔离。验证刷新恢复、导出、导入、旧版兼容与不可保存时的提示。
+
+Word 讲义与阅读版共用同一份内容。题册、解析与互动题库共用题号、题干、答案、分值和来源，题册不泄题。页码取自最终排版，不能沿用上一版的数字。阅读器不支持指定页时，同步提供书签、章名、题号或原文件页序。使用者只要讲义时保留讲义本身的完整体验，不强塞习题。
+
+## 审核必须改变成稿
+
+1. **先从原材料建立核对清单。** 按指定教材逐章逐节核对，分别记下教师原件、课件内容、交集、例题原始条件、每个设问、视频原址、练习与解析的预期去向。禁止从已经生成的讲义倒抄清单来证明没有漏项。对全课任务逐项检查。抽查用于发现新类型的问题。
+2. **按读者顺序重读，再按证据反查。** 先只读学生看见的材料，从现象复述到原理，再遮住答案逐问独立重做。随后打开原页逐项比对。重点交集至少能追到讲解、必要图表、完整例题和相应练习，除非用户限定只读或教师明确删去。跟踪概念第一次出现的位置，检查术语表、图中标注、正文、题册和答案指向同一个对象。
+3. **按成品实际操作。** 先检查链接、题号、页码、章序和总分，再在桌面和手机宽度打开交付文件。逐一测试六个入口、八个栏目、四种自测模式。验证筛选、重置、导图、字体、图片、视频双链接和复制、错题、实际保存和恢复。查一条跨章重点，从教师原图走到原页、讲义、变式、解析，再回到相应推理。全量查链接目标，另检查实际打开内容，播放状态单列。
+4. **问题未修好不能宣称通过。** 每项记录所看原件、对应段落、发现的缺陷、修正位置和复测结果。任何条件缺失、指代不明、推导跳步、术语错用、例题依赖原件、正文和答案冲突、空按钮、段落错跳、文字遮挡或视频地址缺失，都返回相应处修正，复测所有受影响的输出。受平台限制的功能注明验证范围，提供可用替代入口。不得把“脚本运行成功”写成“知识无误”或“学生已经掌握”。
+5. **无需使用者催促。** 写完自动审核、直接修复并重测。向学习者交付入口、使用顺序与仍影响学习的限制即可，不把备课表和内部检查工作转给学习者。
+
+具体模板和命令见本技能的《成品模板使用与验证》。单文件版可直接使用内嵌模板。无需为了执行审核另行调用模型。
 
 <a id="goals"></a>
 
@@ -242,6 +342,12 @@ Attach this file, add it to the agent’s instructions, or paste its text. Then 
 
 # 讲义写法和改写示例
 
+## 初学者能从哪一句开始
+
+先用一句话写下学习者现在能理解的对象，另写一句学完后应能解释的现象。检查从第一句到最后一句之间用到了哪些新概念，按依赖次序安排定义和例子。若某节的第一步依赖后面才解释的概念，提前交代必要部分，再说明后文怎样深化。已经有基础的学习者可以通过准确的节标题跳过熟悉部分。
+
+把标题和小结连起来读一遍。若只有主题名而看不出前一个问题为何引出后一个问题，就改写章首和节间承接。再去掉标题连读正文。若读者只能依靠标题猜主语、比较组或因果关系，就将这些信息补入正文。最后从图、表或公式直接进入本节，检查读者能否就地辨认符号、对象和单位。这三种读法分别检查全貌、连贯性和局部可读性。
+
 ## 先把一门课讲成一个能回答的问题
 
 备课时从学习者最后要独立解决的事倒推，写出全课的中心问题及少数几个子问题。把各章放在能回答相应子问题的位置。找出上一章已经解释的现象、它还解释不了的变化，以及下一章提供的原理。整门课用树状总图展现这些关系。只有达到章前加图条件时，才在该章开头展开对应的分支。其余各章直接用几句话指出本章接着解决什么，章末回到同一个问题，说清所得结论和下一步的用途。课程目录和来源对照表留作查找，正文要能连续阅读。
@@ -327,6 +433,10 @@ Attach this file, add it to the agent’s instructions, or paste its text. Then 
 
 **交换会改变哪一步？** 前面的推理用到一个条件，即同一条染色体的两条姐妹染色单体在所考察的位置上带有相同的等位基因。减数分裂中，同源染色体的非姐妹染色单体可以互换相应片段，这个过程称为交换。染色体上与分裂时的牵引有关的区域称为着丝粒。若交换发生在着丝粒与所考察的基因座之间，两条姐妹染色单体在这个位置就可能分别带有 A 和 a。此时图中“两个精细胞都得到 A”的推理不再成立，一次分裂也可能出现四种类型。
 
+## 何时必须回到原稿重写
+
+若删去原件链接后连题面都无法复述，说明教学内容仍在原件里。若遮住答案后才发现一个已知数只在代入式中出现，就把它移回题设。若同一段里的“前者”既可指两组对象，也可指两种处理，直接写出组名。若把一个不熟悉的术语换成三个更难的术语，先用本节现象说明它指什么。沿用教材通行的专业语言，减少防御性铺垫。上述问题要直接修正文句和关联图表，不在段末追加免责声明。
+
 ## 句子怎样写得简明而准确
 
 - 两个对象可能共用“它、该过程、上述情况、前者”时，改为具体名称。由一条链换到另一条链、一个细胞换到整个个体、样本换到总体时，明说观察对象已经改变。比较时写全双方和比较标准。
@@ -372,7 +482,7 @@ Attach this file, add it to the agent’s instructions, or paste its text. Then 
 
 完整网址必须是能用鼠标选中的连续文本。允许排版自然换行，不人为插空格、软连字符、零宽字符或手动换行，不把句号写进链接。文档用原生超链接，网页用带 href 的链接，Markdown 用带完整地址的片名链接和另起一行的自动链接。纯文字环境保留整行网址并说明无法设置超链接。鼠标悬停提示、二维码、图片、脚注、章末的“见视频索引”或只有标题的按钮都不能取代正文中的明文地址。
 
-检查每条视频时，先在最终文件的相应知识点找到标题，分别打开标题和网址，复制网址到空白文本比对，核对最终页面的题名、分集及发布者。跳转到课程首页、登录页、验证码页或错误页时分别记录，不能仅凭服务器响应成功宣布可播放。若软件的编辑视图要求组合键，写明相应打开方法。需要直接单击时可一并提供同内容的浏览器阅读版，保留正文原址。可核实的备用来源放在受限链接旁，避免依赖滚动查找文末。
+检查每条视频时，先在最终文件的相应知识点找到标题，分别打开标题和网址，复制网址到空白文本比对，核对最终页面的题名、分集及发布者。跳转到课程首页、登录页、验证码页或错误页时分别记录，不能仅凭服务器响应成功宣布可播放。若软件的编辑视图要求组合键，写明相应打开方法。整套课程同时交付单击阅读版。片名和紧邻的完整网址都能单击，另有复制按钮。复制失败时应选中原网址，允许手动复制。可核实的备用来源放在受限链接旁，避免依赖滚动查找文末。
 
 ## 一段来自原发布页的导读示例
 
@@ -385,6 +495,8 @@ Attach this file, add it to the agent’s instructions, or paste its text. Then 
 <a id="lessons"></a>
 
 # 逐点核对与文档交付
+
+整套课程按《成套课程的成品与审核标准》及《成品模板使用与验证》执行。首次做材料与收到“继续”时都自动执行相同检查。下面各表只在项目工作区维护。学习者无需填写，也无需再提出“审查一次”。
 
 ## 从课件回查讲义，也从讲义回查证据
 
@@ -415,14 +527,14 @@ Attach this file, add it to the agent’s instructions, or paste its text. Then 
 
 ## WPS 或其他交付形式
 
-若要 WPS，制作可编辑的 DOCX。用标准标题、内嵌原图、真实超链接、清楚的题号和答案位置。表格跨页时保持表头、图与讲解一起阅读。资料量大可按需拆成主讲义、逐页伴读、题册，彼此的索引能实际定位。打开保存后的文件，缩放查看箭头、公式和中文，逐项检查链接去向及题目和答案的对应关系。说明实际验证的软件与范围。用户只问一道题或要求聊天带学时，直接在会话里教。
+若要 WPS，制作可编辑的 DOCX。用标准标题、内嵌原图、真实超链接、清楚的题号和答案位置。表格跨页时保持表头、图与讲解一起阅读。整套课程的导航、阅读版、全书导图、Word 讲义、题册、答案与解析和互动自测共用同一份章、节、题号和出处。需要逐页伴读时可另加，保留全部原有入口与栏目。打开保存后的文件，缩放查看箭头、公式和中文，逐项检查链接去向及题目和答案的对应关系。说明实际验证的软件与范围。用户只问一道题或要求聊天带学时，直接在会话里教。
 
 ## 让每个出处都能查回去
 
 - **引用处。** 让读者在引用的论断、图注、例题或表格旁就能打开来源。把有辨识度的短标题、页码或图号设为链接。一本书、一份课件、一张照片分开链接，多份来源不共用一个入口。纸书页和文件页不一致时都写清。纸质资料或无法提供电子地址时保留作者、书名、版次、章节和页码，不编造链接。未提供源文件时，讲义本身仍须足够学习。
 - **去向。** 链接到公开网页的具体条目或本地真实文件。内部导航使用唯一书签，指向相应图、节或例题。外部来源要能出文档，不能只跳到书末目录。本地文件按最终交付目录组织相对路径，避免临时目录、仅作者可用的盘符路径和有时效的下载地址。检查中文、空格和特殊字符。能直达页面时带页码或锚点。若阅读器会忽略页码，保留文件名与可手动输入的页序。
 - **保存后。** 从成品反查每个链接的实际目标和显示文字。DOCX 检查真正的超链接关系或有效的 HYPERLINK 域，核对书签是否存在。网页检查 href 和页面内目标，PDF 检查实际链接注释。蓝色、下划线、纯网址及编辑器的自动识别都不足以证明交付文件可点击。对视频，逐个检查对应正文能直接找到可点的片名和下一行完整可点的网址，复制后与目标相同。若提供多种格式，逐份复查。
-- **从最终目录试用。** 把稿件移到交付位置后再打开，试用内部导航、文件、网页、每个视频的标题与地址。检查网址是否仍指向原来的章节或分集，页面是否要求登录、有验证拦截或内容已下线。换成能核实的官方页面，或保留原题名、机构、页码或分集及必要的备用入口。给读者如实说明实际打开的软件和无法验证的部分。书签存在、网页可达、内容相符、实际播放和完整观看是不同结果。
+- **从最终目录试用。** 把稿件移到交付位置后再打开，试用内部导航、文件、网页、每个视频的标题与地址。检查网址是否仍指向原来的章节或分集，页面是否要求登录、有验证拦截或内容已下线。换成能核实的官方页面，或保留原题名、机构、页码或分集及必要的备用入口。给读者如实说明实际打开的软件和无法验证的部分。书签存在、网页可达、内容相符、实际播放和完整观看是不同结果。点开书签后要核对落点的内容是否就是所查的概念、证据、例题或正确答案，不能仅检查书签名称。
 
 ### 在文件版技能中辅助检查
 
@@ -462,6 +574,10 @@ python scripts/check_links.py handout.html --plan links.json
 | 计算与读图 | 先由题面独立重算，再核对分母、范围、量纲、图例、舍入和备选解。 |
 | 实验设计或实际应用 | 给可检验问题和约束，解析分别处理变量、比较对象、测量、预期结果、可区分的解释和结论边界。允许合理的其他方案。 |
 
+## 成套练习发布前
+
+先完成题册、解析和互动自测的同题核对。确认题号稳定、题干条件一致、图表紧邻题面、全部小问都有给分依据，解析能够定位到正文中讲解该原理或例题的具体段落。用真实作答试一次未答、答错、订正、重做和进度恢复。检查模拟卷交卷前不能从答题界面看到正确选项和解析，分数与题目实际权重一致。使用者未表示准备练习时，只交付入口，不代替使用者填写进度。
+
 ## 用作答决定下一步
 
 **把目标写成一个动作。** “理解电容”太宽，“根据充电曲线的起点和时间常数预测电压”可以出题验证。章节目标覆盖基础概念、典型方法和适用条件。把每道题与目标、讲义位置和一个代表性错误联系起来。
@@ -477,6 +593,2306 @@ python scripts/check_links.py handout.html --plan links.json
 **让答案能诊断错误。** 成品题册先集中放题，再列带步骤的解析、合理的其他答案、丢分点与补学入口。互动学习一轮只给学生足够完成下一步的问题。算法题算一次，图表题核对原始标签，证据题分别说明材料直接支持和仍待检验的判断。
 
 **让复习由表现驱动。** 小表记录“目标｜日期与情境｜无提示作答证据｜错误的第一步｜下一次变式”。无作答时标“未测”。学生能独立解释再增加间隔，无法解释时先用最小反例订正并尽快重测。首次学习、隔天重做、一周后换题可作为可调整的起点。考试临近时优先选超期且会影响后续章节的弱点。仅在用户明确要求时才另建提醒或自动任务。
+
+<a id="templates"></a>
+
+# 成品模板使用与验证
+
+本页写给制作课程的助手。学习者只需说明想学什么、有什么材料和特殊要求。整理目录、准备数据、生成文件、解决错误和验证结果都由助手负责。不要把下列字段、安装步骤、命令或检查表发给学习者填写。
+
+## 从接手到交付
+
+1. **先查已经做过什么。** 读取对话和本课程工作区的约定、原始资料、上一次核对记录和最近成品。已有课程即使使用旧格式，也先保留学习者的批注、稳定的题号和链接。明确限定只改某一部分时，其余文件不动。
+2. **先看原件再写讲义。** 按《成套课程的成品与审核标准》逐节建立独立清单。把同一例题的续页、图表、设问、解答和教师补注放在一起核对。先列预期项目，写完后从原件逐项反查。没有课件原件就不要编出教师页码。
+3. **默认使用固定成品。** 在独立的课程工作目录准备 `course.json` 与 `course.plan.json`，把可交付的导图、插图和授权来源放在暂存目录。两份工作文件不放进学生的阅读目录。全课使用 `assets/navigation.html`、`assets/reader.html` 和 `assets/quiz.html`。保留配色、层级、字号、目录、放大、搜索、打印和互相定位。不要另写一个只有静态目录的简版替代现有模板。
+4. **先生成，再回读。** 从同一份正文和题目生成三份网页与三份可编辑的 Word 文档。全书树状图可单独打开。读回文档，核对最终页码和目录，修复后重新生成受影响的文件。从正常的学习入口检查各项功能。交付路径应保持相对位置。仅交付所托成果和必要资料，不把真实课程写入技能目录。
+5. **沿用到下一次。** 在该课程已有工作区记录当前约定、资料版本、未解决的问题和最后验证过的产物。没有专用机制时可以在 `course.json` 的 `agreement` 中记录起点、用途、进阶选择、选定资料、范围、讲解顺序、题型分值、成品要求和最近变更。可以在 `course.plan.json` 的 `audit` 中记录每个原页、对应作品位置、问题、修订和复测依据。两者仅供授课助手读取，不会显示在学生页面。恢复工作时先读它们，不把旧约定当成新指令，也不跨课程套用。
+
+## 两份工作文件怎样配合
+
+`course.json` 保存实际教学内容。文字均为普通文本，程序会转义显示。路径按交付目录填写，相对文件名可用中文和空格。网页地址填真实完整的 HTTP(S) 原址，保留分集、查询参数、片段和时间。来源 `refs` 写成若干对名称和地址，如 `[["课件第 8 页","原件/课件.pdf#page=8"]]`。纸质资料给出可追溯的版次、章、节、页，不能假造链接。同一课程所有章号、讲次、照片号和词表号从 1 开始。
+
+`course.plan.json` 保存预期内容。它的价值取决于是否先逐项检查了原件。勿从成稿反向导出，再用它证明没有遗漏。材料更新时要根据新旧原件的差异同步更新预期项目，保留改动理由。两份文件都使用 UTF-8 JSON。不要把学生姓名、答题记录、账号、私有地址或项目原件附到公共模板中。
+
+### 最小可运行示范
+
+下面的数学短讲只演示结构。真正在讲课时要用指定材料和该课术语，完成所需的图表和出处。短讲没有教师标记、外部链接或独立练习。先读两班人数和设问，再看正文如何据此求解。
+
+```json
+{
+  "course": "比率入门",
+  "title": "怎样计算两个班合在一起的通过率？",
+  "guide": "先看每个比例所指的学生，再决定分母。",
+  "chapters": [{
+    "title": "比较范围",
+    "opening": "两个班参加人数不同时，直接平均各班的通过率会怎样？",
+    "sections": [{
+      "id": "Part1_1",
+      "title": "合计人数与通过率",
+      "opening": "要知道所有参加测试的学生中有多少人通过，先确定哪些人计入总数。",
+      "body": [
+        {"id": "Rate", "term": "通过率", "definition": "指通过人数占参加人数的比例。", "referent": "分班统计时，分母是本班参加测试的人数。合并统计时，分母是两班参加测试的总人数。"},
+        {"id": "Both", "example": "合并两个班", "origin": "自拟教学示例", "demo": true,
+         "given": "甲班 20 人中 16 人通过，乙班 30 人中 18 人通过。两班参加同一场测试，按相同标准评分，每人只计一次。",
+         "parts": [{
+           "ask": "两个班合在一起的通过率是多少？",
+           "why": "合并后只统计一个总体，因此要分别合计参加人数和通过人数。",
+           "steps": ["共有 20＋30＝50 人参加测试，其中 16＋18＝34 人通过。", "用通过人数除以参加人数，得到 34÷50＝68%。"],
+           "answer": "两班合计的通过率为 68%。这个结果介于甲班的 80% 和乙班的 60% 之间，且更接近人数较多的乙班。"
+         }],
+         "change": "原题直接平均两个班的通过率会得到 70%，高估了总体通过率。若两班参加人数相同，直接取平均值也能得到总体通过率。"}
+      ],
+      "conclusion": "当各组人数不等时，先分别合计人数，再计算总体的比例。"
+    }],
+    "close": "比较比例之前，先说清楚分母统计的是哪些人。"
+  }]
+}
+```
+
+相应的独立清单写成下面的形式。数值、条件和问题要在解答开始前出现。本例为便于辨认用了带单位的片段。真实题面若有数据表，还须逐行保留原始排列。
+
+```json
+{
+  "chapters": ["比较范围"],
+  "sections": ["Part1_1"],
+  "terms": [["通过率","Rate"]],
+  "figures": [],
+  "examples": {
+    "合并两个班": {
+      "section": "Part1_1",
+      "facts": ["甲班 20 人中 16 人","乙班 30 人中 18 人","同一场测试","相同标准","每人只计一次"],
+      "asks": ["合在一起的通过率"]
+    }
+  },
+  "videos": []
+}
+```
+
+### 正文中可用的内容
+
+- 全课用 `course`、`title`、`guide` 和 `chapters`。每章有 `title`、`opening`、`sections` 和 `close`。每节有独立 `id`、教材文件页序 `page`、`title`、`opening`、`body` 与 `conclusion`。每章的 `lectures` 填课件编号，每节的 `refs` 填引用。书签建议使用以英文字母开头的短标识，数字和下划线可跟在后面。复用时保留旧标识。`Book1` 等章号、`Video1` 等视频号、`Terms` 和 `Videos` 由程序生成。
+- `body` 按实际阅读顺序排段落。纯文字直接写字符串。带出处的段落用 `{"text":"…","refs":[…]}`，小标题用 `{"heading":"…"}`。概念定义用 `id`、`term`、`definition`、`referent`，如上例。必要的图、表和示范分别在对应推理旁出现。其他附录用 `appendices`，每项有 `id`、`title`、`body`。视频和首次定义先放在正文。
+- 全课 `map`、章内 `map` 和正文图片均有 `image` 相对路径、`alt` 替代说明、`caption` 图题、`read` 读图演示和可选 `refs`。整课总图必备。章前图还要记录 `items` 同时需要辨认的不同概念、`difficulty` 具体混淆、`benefit` 原有图表解决不了的问题。只有学习者明确指定该章要画图时才写 `requested: true`。不要为凑四个概念拆词。总图和章图单独核对，正文及例题图片按顺序登记在清单 `figures` 中，填图题。
+- 表格用 `table` 对象，内有 `title`、`headers` 与二维 `rows`。普通正文表格要在同一内容块的 `read` 里演示怎样读表，并可附 `refs`。给单位、分组、缺失值和必要注释。不能只把表的结论转写到文字里。
+- 例题按示范采用 `id`、`example`、`origin`、`given`、`parts`、`change`。每个设问分别列出 `ask`、`why`、`steps`、`answer`。题面可附 `table`、`figure`。与解答有关的分组、箭头、标尺和必要图例必须让读者能从题设直接获得。来自教材或课件时附真实 `refs`。纯纸本写清版次和页码并注明 `printOnly: true`。只有确实自拟的教学示例才标 `demo: true`。清单用唯一的题名定位，列出所在节 `section`、必要条件 `facts`、依次对应每一小问的 `asks`，有数据表再列 `rows`。名称相同的例题用章节和原题号区分。
+- 视频用 `video` 片名、`url` 具体播放页、`publisher` 发布者、`version` 原版或译版或转载、`watch` 观察提示，另可给 `backup` 一对备用标题与地址。清单 `videos` 按正文顺序列出 `[片名,原网址,节标识]`。若原版与译版都推荐，分别登记，避免共用一个地址。正文与附录的片名和下一行原址都应可点击，逐字比对链接后再试播。
+
+
+### 补齐整套课程
+
+整套课程除上述内容，还需要以下信息。清单中有些项目确实没有材料时写空列表并保留对应的空栏说明。缺口不能用虚构记录填补。向学习者展示的题型、题量、章数和复习重点一律按实际内容生成。
+
+| 内容 | 写入课程数据 | 另从原件准备的核对项 |
+|---|---|---|
+| 导航 | `id` 为本课程与题库的稳定标识，如 `Ratios.v1`。`edition` 说明教材版次，`intro` 指出阅读路线，`sourceNote` 准确交代资料范围和实际筛选标准。可补 `scopeNote`、`teacherNote`、`focusNote`、`slideNote`、`aliases` 同义词对 | 记录同名不同版的区别及沿用的选择。题意、答案或计分变化时先处理旧版进度兼容 |
+| 文件 | `files` 内写 `word`、`workbook`、`answers` 三个不同的 DOCX 文件名。可选 `nav`、`reader`、`quiz` 三个 HTML 文件名。使用同一成品目录。课程顶层的 `textbook`、`termfile`、`prior` 分别可指向教材、原词表和可公开给本学习者的核对资料 | 每个入口实际打开，禁止指向作者电脑的绝对地址。内部备课记录留在工作区 |
+| 课件 | `lectures` 每项含 `title`、`file`、`pages` 和 `spans`，例如 `[["1–2","本章的问题"],["3","图表的读法"]]`。按实际页序连续列到末页。每章的 `lectures` 列出对应课件号，`focus` 标记重点章或重点讲次 | `lecturePages` 依次列出逐份打开原文核实的总页数。图页和附页也算。多知识点页另在原件清单逐项列出 |
+| 教师标记 | `photos` 每项列出 `title`、`file`、`lectures` 和 `note`。有真实标记才能称为老师重点 | 检查照片序号、重复拍摄、模糊内容和课件版本 |
+| 重点对照 | `matrix` 中每项填 `name`、正文位置 `pos`、照片号数组 `photos`、课件号与页段对组成的 `slides`、相关题号数组 `codes`。例如 `{"name":"合并比例","pos":"Both","photos":[1],"slides":[[1,"1–2"]],"codes":["T01"]}`。原图和课件重合时直指示范题，题号也须回到该节。确有免考依据才允许空题号并填 `exempt` | `focus` 数组逐条核对这五项。无原图或无对应课件的一侧写空数组。先审两者共同出现的内容，再核其余重点 |
+| 术语 | `terms` 按原序填写 `cn`、`en`、`note` 释义和 `pos` 中文定义位置。可给 `ref` 一对名称与网址 | 清单 `terms` 是正文的全部首次定义，按出现顺序列 `[规范名称,定义标识]`。双语词表可为其子集，另对原表逐项核对 |
+| 订正 | `corrections` 每项写 `slide` 为课件号和页码组成的一对数字，`pos` 定位解释，`title`、`kind`、`why` 写出问题、类型和推理。补 `refs` 和必要的 `section`、`page` | 看原页，单独复算，分清单位、取值精度与原始数字待核 |
+| 题目 | `questions` 每题有 `code`、`book` 教材章号、`kind` 题型、`tags` 考点、`q` 完整题面、`a` 答案与解析、`positions` 对应正文标识数组、`refs` 原始依据、`lectures` 课件号数组。可附 `term` 词表号、`table` 或 `figure`。题图仅给 `image`、`caption` 和 `alt`，不得在图注或替代文字中泄题。图示推理写入解析 | `codes` 依次列出题号，`kinds` 列出要求的题型。图表题在 `questionMedia` 中按题号登记对应的 `table` 或 `figure`，对照原件逐格、逐图复查 |
+| 页码 | `pages.reader` 将正文标识映射到 Word 讲义页。`pages.chapters` 将章号字符串映射到起止页数组。`pages.questions` 将各题号映射到题册页和解析页组成的一对数字 | 只在最终排版后填写。调整页码后再生成网页。没有可核实的页码时保留准确题号、章节与书签，说明限制 |
+
+题号 `T01` 表示专题练习，`M01` 表示模拟卷，`01-01` 表示第 1 章第 1 道分章题。数字至少两位。错题回练由答题记录产生。只有模拟题填 `points`，支持半分，合计应与顶层 `examTotal` 一致。没有正式考试分值时，标明为练习自评标准，不能当成老师的计分办法。仅实操课程按实际任务和验收标准设计练习。学习者未委托整套练习时按所托范围制作。
+
+单选题的 `kind` 写为“单项选择”。题干首行写问题，后面用换行分别列出 A 至 D 中连续的两到四个选项。答案以正确选项字母开头，紧跟判断理由和错误选项辨析。其余题型按解析自评。模拟卷主观题要按评分点写明可得分的理由。学习者指定了名词解释、选择、填空、判断、计算和实验设计等题型时按实际约定逐项核对，不把任何一门课的题型固化给所有课程。
+
+## 构建命令
+
+原生版在技能目录执行。单文件版如有执行文件的能力，将附录中三个 HTML 和五个 Python 文件按标示的相对路径提取到独立临时目录后执行。不要把程序或资料写回已安装的公共技能。模板、程序与课程输入分开。使用 Python 3.10 或以上版本。基本网页生成与核对只用标准库。若需自动生成 Word，使用 python-docx 和 lxml。将 SVG 图嵌入 Word 时另需 PyMuPDF，WebP 与 GIF 另需 Pillow。动画仍提供原始入口。没有自动导出依赖时，用当前环境的文档工具制作同源的可编辑文件，再运行核对。
+
+以下命令中的 `work` 为本课程独立工作区，`work/out` 是已有导图和原始资料的成品暂存目录。路径由助手按实际情况替换，先确认不会写到原件或其他项目。默认不覆盖已存在的目标。仅在已核实的临时目录重建时加 `--replace`。
+
+```text
+python scripts/build_course.py work/course.json work/out --word
+python scripts/build_course.py work/course.json work/out --check
+```
+
+第一条从同一份内容生成三个网页和三份 Word。若已有同源 Word，省去 `--word`，生成网页并比对已有文档。第二条只读检查，自动查找同名 `.plan.json`，也可用 `--plan` 指定。没有独立清单不能通过成品检查。只要讲义时用下列方式。若还需 Word 讲义，在 `files.word` 填文件名，第一条加 `--word`。
+
+```text
+python scripts/build_course.py work/lesson.json work/out --reader-only
+python scripts/build_course.py work/lesson.json work/out --reader-only --check
+```
+
+要逐条验证引用出现的位置，在独立清单的 `placements` 里按 `reader`、`word`、`workbook`、`answers` 分组。每组用非空数组，每项含 `kind`（`video` 或 `source`）、`near`（附近唯一可识别的原文）、`label`（链接全文）和 `url`（实际目标）。针对单个文件可将该组数组单列为 JSON，运行 `python scripts/check_links.py 文件名 --plan 位置清单.json`。不要用附录里的重复标题代替附近的正文作为定位。核对程序只读文件，不访问网络。
+
+## 逐项放行
+
+- 先处理所有检查失败，回到原件判断是计划、表述、数据还是排版出了问题。不能为了通过而删去核对项。按同一份课程数据重建受影响的文件，重新运行只读检查。
+- 逐章读实际正文，确认术语、指代、推导、图表、讲题顺序、变式和结论对初学者成立。单独合上原件和答案完整试做。表格交换行列、单位错位、图像错误和推理跳步都需要回查原页。脚本只能发现可比较的结构与内容差异。
+- 按《成套课程的成品与审核标准》在桌面和手机宽度测试全部入口、正文与自测。实查 Word、打印页与实际交付路径。打开教材页、教师原件和视频页，核实目标内容及播放状态。查看网址是否与原始地址逐字一致，断网测试本地功能，避免使用真实学生记录试验导入。
+- 当环境缺少浏览器、排版或播放能力时，照常完成可以验证的部分，简明说明无法实测的环节。纯文本环境按相同的知识顺序、案例完整性、来源定位和审核要求交付可阅读的内容。禁止把未执行的功能写成已验证。
+
+<a id="files"></a>
+
+## 附录　成品模板与配套程序
+
+以下文件仅供具备文件能力的助手使用。各自保留为模板和程序，不作为课程材料交付。保持标明的子目录关系，按前文的制作和审查步骤使用。
+
+### assets/navigation.html
+
+````html
+<!doctype html>
+<html lang="zh-CN" data-esv="navigation"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@@COURSE@@ · 学习导航</title>
+<style>
+:root{--ink:#16364a;--muted:#526a76;--line:#d3e0df;--teal:#00685f;--accent:#87471d;--light:#ecf5f1}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f6f6f0;font:16px/1.7 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}header{background:#103c47;color:white;border-top:5px solid #d2a063}main,header section,footer{max-width:1140px;margin:auto;padding:24px 30px}header section{display:flex;align-items:center;gap:24px;justify-content:space-between}header div{max-width:680px;min-width:0;overflow-wrap:anywhere}h1{margin:4px 0 12px;font:700 clamp(28px,4vw,45px)/1.3 "Source Han Serif SC","STSong","SimSun",serif;letter-spacing:.04em}header p{color:#d8eae7;margin:4px 0 18px;font-size:15px}header small{letter-spacing:.16em;color:#e6c38f}a{color:var(--teal);text-underline-offset:.23em;text-decoration-thickness:.7px}a:hover{color:var(--accent)}button,select,input{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid var(--line);border-radius:7px;padding:7px 13px}input{cursor:text;min-width:100px;flex:1}a,button,summary,select,input{touch-action:manipulation}button:hover,summary:hover{background:var(--light)}header a{display:inline-block;color:white;border:1px solid #ffffff70;padding:6px 14px;margin:2px 6px 3px 0;border-radius:7px;text-decoration:none;font-size:15px}header a:first-of-type{background:#f0d3a2;color:#16364a;font-weight:700}header a:hover{background:#fff;color:#103c47}.map{text-align:center;display:block;width:180px;flex:0 0 auto;border:0;padding:0;margin:0;background:transparent!important;color:white!important}.map img{display:block;width:100%;max-height:168px;object-fit:contain;background:white;border-radius:4px;margin-bottom:3px}.map:hover{text-decoration:underline}nav,.flex,.links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav button{font-size:16px;font-weight:600;background:transparent;border-color:transparent;border-bottom:2px solid transparent;border-radius:0;padding:8px 14px}nav{border-bottom:1px solid #ced9d8;margin-bottom:18px}button.active{border-bottom-color:var(--teal);color:var(--teal);background:#e3eee9}.hint{font-size:14px;color:var(--muted);margin:10px 0 14px}.legend{font-size:14px;border-left:3px solid #d4995c;background:#f7efe2;padding:11px 16px;margin-bottom:18px;color:#533d28}.legend a{padding:0 4px}details,article{margin:10px 0;background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden}summary{cursor:pointer;padding:14px 18px;font-size:17px}summary::marker{color:#47786c;font-size:.86em}summary strong{margin-left:6px}summary .note{font-size:14px;margin-left:12px;color:var(--muted)}summary em,.badge{font-size:13px;background:#f9eddc;color:var(--accent);border-radius:4px;padding:3px 7px;margin-left:8px;white-space:nowrap;font-style:normal}details[open] summary{border-bottom:1px solid var(--line);background:var(--light)}article,details section{padding:14px 22px}h2{font-size:20px;margin:20px 0 7px}h3{font-size:17px;margin:0 0 6px}p{margin:5px 0 9px}.links{gap:10px 20px;margin:8px 0;font-size:15px}.links button,button.go{padding:4px 10px;color:var(--teal);font-size:14px}aside{color:var(--muted);font-size:14px}table{border-collapse:collapse;font-size:15px;width:100%;margin:10px 0 14px;text-align:left}td,th{border-bottom:1px solid #e3eae7;vertical-align:top;padding:8px 12px}th{background:#f3f7f5;font-weight:600;color:#476368}td:first-child{min-width:92px}td a{display:inline-block}tr:last-child td{border-bottom:none}tr:hover td{background:#fbf9f2}#count{margin:12px 0 0;font-size:14px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr));gap:12px;margin-top:16px}.grid article{margin:0;overflow-wrap:anywhere}.num{color:#947346;font-size:14px;letter-spacing:.04em}.right{float:right}.url{word-break:break-all;line-height:1.55;font-size:13px;display:block;margin-top:9px}.bq{background:#edf5f3;color:var(--teal);font-weight:600;padding:3px 9px;margin:2px 6px 2px 0;font-size:14px;border-radius:5px;display:inline-block;text-decoration:none}.bq:hover{background:#dcece6}footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line)}:focus-visible{outline:3px solid #cc8c42;outline-offset:2px}
+@media(max-width:740px){header section,main,footer{padding:16px 14px}header section{display:block}.map{width:auto;display:flex;gap:12px;align-items:center;margin-top:14px;font-size:14px}.map img{width:78px;height:58px;margin-bottom:0}.flex{gap:7px}.flex input{flex-basis:100%;width:100%}select{max-width:72%;font-size:14px}nav{gap:0}nav button{padding:7px 8px;font-size:15px}summary{padding:12px;font-size:16px}summary .note{display:block;margin:5px 0 0 20px}article,details section{padding:13px}td,th{font-size:14px;padding:7px 5px;overflow-wrap:anywhere}td:first-child{min-width:60px}.right{float:none}a{overflow-wrap:anywhere}.links{gap:7px 13px}header a{padding:5px 10px}button{font-size:14px}}
+nav button{padding:8px 10px}
+.item{padding:16px 0;border-top:1px solid #e1e8e5}
+.item:first-child{border-top:none;padding-top:0}
+.item .links{gap:6px 14px;margin:9px 0;font-size:14px}
+.pair,.bar2,.work{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px}
+.pair{justify-content:space-between}.pair h3{margin:2px 0 5px}
+.slim{font-size:14px;color:var(--muted)}
+.slim b{color:var(--teal)}.qmini{display:inline-flex;align-items:center;background:#f2f6f5;gap:1px;padding:1px 8px 1px 0;border-radius:6px;font-size:12px;color:var(--muted)}
+.bar2{margin:12px 0}.bar2 button{font-size:14px}
+.termname{font-weight:700;font-size:18px;line-height:1.55;margin-top:6px}
+.termalt{font-weight:500;color:var(--teal);font-size:17px;margin:5px 0}
+.term p{font-size:14px;color:var(--muted)}.term .links{font-size:14px}
+.term details[open]{background:#f7f9f6}.term details summary{font-size:14px;color:var(--teal);padding:7px 10px}
+.term details section{padding:3px 10px 11px}
+.leg,.links,.go{overflow-wrap:anywhere}
+@media(max-width:740px){nav{display:grid;grid-template-columns:repeat(4,1fr)}nav button{font-size:14px;padding:7px 1px}.bar2{gap:5px}.bar2 button{font-size:13px;padding:6px 7px}.item .links{gap:6px 12px}.work{gap:6px}.termname{font-size:17px}}
+@media(max-width:425px){nav{grid-template-columns:repeat(2,1fr)}}
+.read{color:#055c61;font-weight:650;text-underline-offset:3px;text-decoration:underline;text-decoration-color:#70aaa4}.read:focus-visible, a:focus-visible{outline:3px solid #bc7519;outline-offset:4px}#files a:first-child{background:#f3d899;color:#173743;border-color:#f3d899}.slim .read{white-space:nowrap}.links a.read{white-space:normal;overflow-wrap:anywhere}.url{font-size:14px;line-height:1.5;overflow-wrap:anywhere;word-break:break-word;user-select:all}.clip p{margin:7px 0}.clip .links{margin-top:12px}header section>div{min-width:0}h1,article,.hint,.legend,summary{overflow-wrap:anywhere}
+@media(max-width:360px){.flex select{min-width:0;max-width:66%}.qmini{flex-wrap:wrap}}
+</style></head><body>
+<header><section><div><small>@@EDITION@@　 /　课程复习</small><h1>@@COURSE@@学习导航</h1><p>@@INTRO@@</p><div id="files"></div></div><a class="map" href="@@MAP@@" target="_blank" rel="noopener"><img src="@@MAP@@" alt="全书树状导图">放大查看全书导图 ↗</a></section></header>
+<main>
+<nav id="tabs"></nav><div class="flex" id="bar"><input id="search" type="search" aria-label="搜索主题" placeholder="在本栏搜索主题"><select id="pick" aria-label="选择章节"></select><button id="reset">重置</button></div>
+<div id="count" role="status"></div><div id="help"></div><div id="rows"></div></main>
+<footer>
+<details><summary>讲义的编排和选材依据</summary><section>
+<h3>教材、课件与复习范围</h3>
+<p id="scope"></p>
+<h3>什么情况下需要章前导图</h3>
+<p>同一问题至少要同时区分四项知识，概念容易混淆或散落多节，且现有图表还未理清层次时，才加章前导图。流程图只用于有先后或条件关系的推理。</p>
+<h3>原始材料与补充阅读</h3>
+<p>@@SOURCE_NOTE@@</p>
+</section></details>
+教材与课件均按文件页序定位。纸书页码有差异时，依据资料旁的标注查找。请保留原来的文件夹结构。<p id="old"></p></footer>
+<script>
+const D=@@DATA@@;
+const el=id=>document.getElementById(id), E=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const link=(p,t,c='')=>'<a target="_blank" rel="noopener" href="'+E(p)+'" class="'+c+'">'+E(t)+'</a>';
+const read=(pos,t)=>'<a target="ESVRead@@WINDOW@@" href="'+E(D.reader+'#'+pos)+'" class="read">'+E(t)+'</a>';
+const go=(b,id,t)=>'<button class="go" data-g="'+b+'" data-v="'+E(id)+'">'+E(t)+'</button>';
+const pdf=(n,p=1)=>D.files[n]+'#page='+p;
+const books=D.titles.map((_,i)=>i+1),courses=D.ct.map((_,i)=>i+1),main=D.focus,key=D.lectureFocus;
+const pg=(p,txt='读讲义')=>p?'讲义第 '+p+' 页':txt;
+const locate=c=>D.idx[c]?'　·　题册第 '+D.idx[c][0]+' 页　·　解析第 '+D.idx[c][1]+' 页':'';
+const bookLink=(p,t='')=>p&&D.textbook?link(D.textbook+'#page='+p,(t?t+' ':'')+'第 '+p+' 页'):E(t||'见本节出处');
+const nav=['教材与讲义','课件逐页查找','老师重点','题号与解析','视频原址','订正与辨析','重点对照','英汉互译'];
+const order=[0,6,2,1,3,7,4,5];
+const tbook=n=>'教材第'+n+'章',tc=n=>'课件第'+n+'章',strong=n=>main.includes(n)?'<em>重点</em>':'';
+const qs=(code)=>'<a class="bq" target="ESVQuiz@@WINDOW@@" href="'+E(D.docs[3])+'#q='+code+'">'+code+'</a>';
+const tips=s=>'<p class="hint">'+s+'</p>',note=s=>'<div class="legend">'+s+'</div>',row=(a,b)=>'<tr><td>'+a+'</td><td>'+b+'</td></tr>';
+const section=(title,sub,body,on=false)=>'<details'+(on?' open':'')+'><summary><strong>'+title+'</strong><span class="note">'+sub+'</span></summary><section>'+body+'</section></details>';
+const grid=a=>'<div class="grid">'+a.join('')+'</div>';
+const lectures=n=>D.smap[n],chapters=i=>books.filter(b=>lectures(b).includes(i));
+const jump=n=>go(0,n,tbook(n)+' '+D.titles[n-1]),cl=i=>go(1,i,tc(i)+' '+D.ct[i-1]);
+const tags=code=>D.ts.filter(u=>u[1]===code);
+const queryLink=(code,b,kind,tag,src)=>{
+ const related=D.matrix.some(x=>x.codes.includes(code));
+ return '<article><h3>'+qs(code)+' '+E(tag)+'</h3><aside>'+E(kind)+'　'+tbook(b)+locate(code)+'</aside><div class="links">'+srcLinks(src,b,code)+D.questions[code].map(([pos,t])=>read(pos,'回看讲义 · '+t)).join('')+(related?'<button class="go" data-key="'+code+'">对应重点</button>':'')+'</div></article>'
+};
+el('files').innerHTML=[link(D.reader,'单击阅读版'),link(D.pics,'全书导图'),...D.docs.map((p,i)=>i===3?'<a href="'+E(p)+'" target="ESVQuiz@@WINDOW@@">互动自测</a>':link(p,['Word 讲义','题册','答案与解析'][i]))].join('');
+el('old').innerHTML=D.prior?link(D.prior,'原始核对记录'):'';el('scope').textContent=D.scope;
+let view=0,wordMode='all';
+const wordTab=(key,txt)=>'<button type="button" data-word="'+key+'" aria-pressed="'+(wordMode===key)+'" class="'+(wordMode===key?'active':'')+'">'+txt+'</button>';
+const workLinks=(r)=>r.codes.map(k=>'<span class="qmini">'+qs(k)+'<span>'+locate(k)+'</span></span>').join('');
+const mPhoto=j=>link(D.photo[j-1][3],'照片 '+String(j).padStart(2,'0'));
+
+const labels=()=>'<div class="bar2">'+wordTab('all','中英对照')+wordTab('en','看中文，写英文')+wordTab('cn','看英文，写中文')+'</div>';
+const liveTerm=(i,cn,en,b,pg,detail,cite,pos)=>{
+ const more=(detail?'<p>'+E(detail)+'</p>':'')+'<div class="links">'+read(pos,tbook(b)+' · '+(pg?'讲义第 '+pg+' 页':'读讲义'))+(cite?link(cite[1],cite[0]+' ↗'):'')+'</div>';
+ const item=(a,b)=>'<div class="termname">'+E(a)+'</div><div class="termalt">'+E(b)+'</div>';
+ let card=wordMode==='all'?item(cn,en)+more:'<div class="termname">'+E(wordMode==='cn'?en:cn)+'</div><details><summary>核对译法</summary><section><div class="termalt">'+E(wordMode==='cn'?cn:en)+'</div>'+more+'</section></details>';
+ return '<article class="term"><span class="num">词表 '+String(i).padStart(2,'0')+'</span>'+card+'</article>';
+};
+function photosJump(x){tab(6);el('search').value='照片'+x;draw();el('tabs').scrollIntoView({block:'start'});}
+function setQJump(x){tab(6);el('search').value=x;draw();el('tabs').scrollIntoView({block:'start'});}
+function goLookup(num,txt){return '<button class="go" data-photo="'+num+'">'+txt+'</button>';}
+function srcLinks(s,b,code){
+ const t=D.questionTerms[code];return D.questionRefs[code].map(([label,u])=>link(u,label)).join('')+(t?'<button class="go" data-term="'+t+'">词表第 '+t+' 项</button>':'');
+}
+
+function tab(i,val=''){
+ view=i;el('search').value='';el('tabs').innerHTML=order.map(j=>'<button data-tab="'+j+'" class="'+(j===i?'active':'')+'" aria-pressed="'+(j===i)+'">'+nav[j]+'</button>').join('');
+ const c=i===1||i===2||i===5,arr=c?courses:books;
+ el('pick').innerHTML='<option value="">全部'+(c?'课件':'教材')+'章节</option>'+((c?key:main).length?'<option value="key">只看重点章</option>':'')+arr.map(n=>'<option value="'+n+'">'+(c?tc(n):tbook(n))+'　'+E(c?D.ct[n-1]:D.titles[n-1])+'</option>').join('');
+ el('pick').value=val;el('bar').hidden=false;el('bar').style.display='flex';if(i===7)wordMode='all';
+ el('search').placeholder=['搜节名、课件章号、题号或主题','搜本栏课件主题或页码','搜照片编号或主题','搜题号、题型或考点','搜讲次、主题或学校','搜图表、术语或课件页码','搜知识点、题号或复习照片编号','搜中文、英文或词表序号'][i];
+ draw()
+}
+function draw(){
+ const q=el('search').value.trim().toLowerCase().replaceAll(' ',''),v=el('pick').value;
+ const norm=s=>D.aliases.reduce((v,[from,to])=>v.replaceAll(from,to),String(s).toLowerCase().replace(/[－—–]/g,'-').replace(/\s/g,''));
+ const hit=(...a)=>!q||norm(a.join(' ')).includes(norm(q)),pass=(n,c=false)=>!v||(v==='key'?(c?key:main).includes(n):+v===n);
+ let a=[],n=0,help='',out='',unit='';
+ if(view===0){
+  help=note('展开章名，点讲义定位到正文，点教材页码看原书。'+go(6,main.length?'key':'','查看重点对照')+go(7,'','复习英汉术语'))+(D.append.length?tips('讲义附录　'+D.append.map(([title,id])=>read(id,title)).join('　')):'');
+  for(const b of books){
+   const [p,end,subs]=D.toc[b],qu=tags(b),ls=lectures(b),ts=D.titles[b-1],mv=D.clips.filter(x=>x.ch===b);
+   if(!pass(b)||!hit(tbook(b),ts,D.topics[b],subs.map(x=>x[0]),ls.map(tc),qu.map(x=>x[0]+x[3]),mv.map(x=>x.name)))continue;
+   let inner='<h3>'+E(D.topics[b])+'</h3><div class="links">'+ls.map(cl).join('')+'</div>';
+   inner+='<table><thead><tr><th>教材节名</th><th>教材原页</th><th>讲义位置</th></tr></thead><tbody>'+subs.map(([t,w,o,id])=>'<tr><td>'+E(t)+'</td><td>'+bookLink(o)+'</td><td>'+read(id,pg(w,'读本节'))+'</td></tr>').join('')+'</tbody></table>';
+   inner+='<div class="links">'+read('Book'+b,'阅读本章讲义')+(mv.length?go(4,b,'本章视频'):'' )+go(3,b,'本章自测与解析')+(D.matrix.some(r=>r.book===b)?go(6,b,'本章重点对照'):'')+(D.terms.some(r=>r[3]===b)?go(7,b,'本章英汉互译'):'')+'</div>';
+   inner+='<aside>分章自测 '+D.nqa[b]+' 题'+locate(b)+'</aside>';
+   for(const [t,label] of [['T','专题'],['M','模拟'],['S','自测']]){const group=qu.filter(u=>t==='S'?u[0].includes('-'):u[0][0]===t);if(group.length)inner+='<p><b>'+label+'</b>　'+group.map(u=>qs(u[0])).join('')+'</p>';}
+   a.push(section('第'+b+'章　'+E(ts)+strong(b),(p&&end?'讲义 '+p+'–'+end+' 页　·　':'')+(ls.length?'课件第 '+ls.join('、')+' 章':'教材补充'),inner,!!q||!!v&&v!=='key'));
+   n+=subs.length
+  }
+  unit=a.length+' 章 · '+n+' 节';out=a.join('')
+ }else if(view===1){
+  help=note(E(D.slideNote))+tips('选择课件后可按页码定位。输入页码可直达该页，平时点击页段打开起始页。若阅读器从封面打开，请按标出的页序跳转。');
+  for(const i of courses){
+   if(!pass(i,true))continue;
+   let pp=0;const rows=D.slides[i].filter(([rg,t])=>{
+     const nums=rg.match(/\d+/g).map(Number),end=nums[nums.length-1];
+     let ok=/^\d+$/.test(q)?Number(q)>=nums[0]&&Number(q)<=end:hit(tc(i),D.ct[i-1],t);
+     if(ok)pp+=end-nums[0]+1;return ok});
+   if(!rows.length)continue;n+=pp;
+   let b='<div class="links">'+chapters(i).map(jump).join('')+'</div>'+tips(link(pdf(i),decodeURIComponent(D.files[i].split('/').pop())))+'<table><tr><th>课件页</th><th>本页或本组主题</th></tr>'+rows.map(([rg,t])=>row(link(pdf(i,/^\d+$/.test(q)?Number(q):parseInt(rg)),rg),E(t))).join('')+'</table>';
+   a.push(section(tc(i)+'　'+E(D.ct[i-1])+(key.includes(i)?'<em>重点</em>':''),pp+' 页　·　对应教材第 '+chapters(i).join('、')+' 章',b,!!q||!!v&&v!=='key'))
+  }unit=a.length+' 章 · '+n+' 页';out=a.join('')
+ }else if(view===2){
+  help=note(E(D.teacherNote))+tips('点击标题查看老师的原始标记，点对应重点可回到相关知识点。');
+  for(const [j,t,cs,url,h] of D.photo){
+   const num=String(j).padStart(2,'0');if(v&&cs.length&&!cs.some(i=>pass(i,true))||!hit(num,t,h,cs.map(tc)))continue;
+   const matches=D.matrix.filter(r=>r.photo.includes(j)).length;a.push('<article><span class="num">照片 '+num+'</span><h3>'+link(url,t+' ↗')+'</h3><p>'+E(h)+'</p><div class="links">'+(cs.length&&cs.length<courses.length?cs.map(i=>go(1,i,tc(i))).join(''):'全课范围')+'</div><div class="links">'+(matches?goLookup(num,'查看 '+matches+' 条对应重点'):'')+'</div></article>')
+  }unit=a.length+' 张原图';out=grid(a)
+ }else if(view===3){
+  help=tips('点击题号进入互动自测，点击“回看讲义”直接定位解题依据。模拟卷交卷后再看解析。单项选择自动判分，其他题对照解析自评。换设备前请导出进度。');
+  a=D.ts.filter(r=>pass(r[1])&&hit(...r,r[0].includes('-')?'分章自测':r[0][0]==='M'?'模拟卷':'专题练习',tbook(r[1]),D.titles[r[1]-1]));
+  unit=a.length+' 道题 · 题册和解析均可按题号定位';
+  out=a.map(x=>queryLink(...x)).join('');
+ }else if(view===4){
+  help=note('标题和下方的网址都可以点击。也可以复制完整网址，在浏览器中打开。原版与转载分别标明。');
+  for(const {ch:b,name:t,maker:org,url,tip:why,kind,pos,backup} of D.clips)if(pass(b)&&hit(t,org,url,why,kind,tbook(b),D.titles[b-1],lectures(b).map(tc),lectures(b).map(i=>D.ct[i-1])))a.push('<article class="clip"><span class="num">'+tbook(b)+'　·　'+E(kind)+'</span><h3>'+link(url,t+' ↗')+'</h3><aside>'+E(org)+'</aside><p>'+E(why)+'</p>'+link(url,url,'url')+'<div class="links">'+read(pos,'回到本节讲解')+(backup?link(backup[1],backup[0])+link(backup[1],backup[1],'url'):'')+'</div></article>');
+  out=grid(a);unit=a.length+' 个视频';
+ }else if(view===5){
+  help=note('先核对课件原页，再看讲义中的解释和教材依据。注意区分原始记录、复算结果、取值精度和适用条件。');
+  for(const [i,p,t,why,pp,b,kind,refs,op,sectionName,pos] of D.special){
+   if(!pass(i,true)||!hit(tc(i)+'第'+p+'页',t,why,kind,tbook(b)))continue;
+   a.push('<article><span class="num">'+E(kind)+'　·　'+tc(i)+'第 '+p+' 页</span><h3>'+E(t)+'</h3><p>'+E(why)+'</p><div class="links">'+link(pdf(i,p),'课件原页')+read(pos,pg(pp))+bookLink(op,sectionName)+refs.map(([t,u])=>link(u,t+' ↗')).join('')+'</div></article>');
+  }
+  out=a.join('');unit=a.length+' 处订正与辨析';
+ }else if(view===6){
+  const specific=q.match(/^照片0*(\d+)$/);
+  help=note('按知识点对照，共 '+D.matrix.length+' 条，优先显示老师强调的章节。点照片看原图，点页码核对课件，点题号进入自测。'+go(5,'','查看订正与辨析'))+tips(E(D.focusNote));
+  let shown=0;
+  for(const b of [...main,...books.filter(b=>!main.includes(b))]){
+   if(!pass(b))continue;
+   const mat=D.matrix.filter(r=>r.book===b&&(specific?r.photo.includes(Number(specific[1])):hit(tbook(b),D.titles[b-1],r.name,r.sec,r.codes,r.slides.map(l=>tc(l[0])+'第'+l[2]+'页'),r.photo.map(j=>'照片'+String(j).padStart(2,'0')),r.codes.map(k=>D.ts.find(x=>x[0]===k)[3]))));
+   if(!mat.length)continue;
+   const inner=mat.map(r=>'<div class="item"><div class="pair"><h3>'+E(r.name)+'</h3>'+strong(b)+'</div><div class="pair slim">'+'<span>'+tbook(b)+'　'+E(r.sec)+'</span>'+read(r.pos,pg(r.page))+'</div><div class="links">'+r.photo.map(mPhoto).join('')+'</div><div class="links">'+r.slides.map(([lec,pg,rg])=>link(pdf(lec,pg),tc(lec)+'第 '+E(rg)+' 页')).join('')+bookLink(r.op,'教材本节')+'</div>'+(r.codes.length?'<div class="work">'+workLinks(r)+'</div>':'<p class="hint">'+E(r.exempt)+'</p>')+'</div>').join('');
+   a.push(section(tbook(b)+'　'+E(D.titles[b-1])+strong(b),mat.length+' 条　·　'+pg(D.toc[b][0]),inner,!!q||!!v&&v!=='key'||a.length===0));shown+=mat.length;
+  }
+  out=a.join('');unit=shown+' 条对照 · '+a.length+' 个教材章';
+ }else if(view===7){
+  help=note((D.termfile?link(D.termfile,'打开老师的英汉互译词表')+'　':'')+'可双向遮答，先尝试回忆再展开核对译法。')+labels();
+  for(const it of D.terms){
+   const [i,cn,en,b,pg,detail,cite]=it;
+   if(!pass(b)||!(/^\d+$/.test(q)?Number(q)===i:hit(cn,en,tbook(b),D.titles[b-1],wordMode==='all'?detail:'')))continue;
+   a.push(liveTerm(...it));
+  }
+  unit=a.length+' 个术语 · 可回到讲义定义';out=grid(a);
+ }
+ el('count').textContent=unit;el('help').innerHTML=help;el('rows').innerHTML=a.length?out:(!q&&!v&&D.missing[view])?'<article>'+E(D.missing[view])+'</article>':'<article>本栏没有匹配结果。可更换关键词、切换栏目或重置章节筛选。</article>'
+}
+el('search').addEventListener('input',draw);el('pick').onchange=draw;el('reset').onclick=()=>{wordMode='all';tab(view)};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.tab!=null)tab(+b.dataset.tab);
+ if(b.dataset.word!=null){wordMode=b.dataset.word;draw();}
+ if(b.dataset.photo!=null)photosJump(b.dataset.photo);
+ if(b.dataset.key!=null)setQJump(b.dataset.key);
+ if(b.dataset.term!=null){tab(7);el('search').value=b.dataset.term;draw();el('tabs').scrollIntoView({block:'start'});}
+ if(b.dataset.g!=null){tab(+b.dataset.g,b.dataset.v);el('tabs').scrollIntoView({block:'start'})}});
+tab(0);
+</script></body></html>
+````
+
+### assets/reader.html
+
+````html
+<!doctype html>
+<html lang="zh-CN" data-esv="reader">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>@@TITLE@@ · 单击阅读版</title>
+<style>
+:root{--ink:#163544;--deep:#103b4a;--link:#066476;--accent:#ad512b;--teal:#e7f3f1;--line:#d6e3e3;--canvas:#f4f7f5;--bar:60px;--rail:268px;--main:900px;--font:"Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif}
+*{box-sizing:border-box}html{scroll-padding-top:78px}body{font:16px/1.85 var(--font);color:var(--ink);background:var(--canvas);margin:0;overflow-wrap:anywhere}
+a{color:var(--link);text-decoration:underline;text-underline-offset:.22em;text-decoration-color:#76a9ad;text-decoration-thickness:1px}a:hover{color:var(--accent);text-decoration-color:currentColor}button,a{touch-action:manipulation}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,.grid:focus-visible{outline:3px solid #ce8348;outline-offset:2px}
+header{position:sticky;top:0;height:var(--bar);z-index:6;background:var(--deep);color:white}
+.head{max-width:1260px;margin:auto;height:100%;display:flex;align-items:center;gap:16px;padding:0 24px}
+.head a,.head button{text-decoration:none;color:white;font-size:14px;line-height:1.5;border:0;background:none;padding:5px 0}
+.head a:hover,.head button:hover{color:#ffe2bb}.head .logo{min-width:0;overflow:hidden;text-overflow:ellipsis;font-weight:700;letter-spacing:.08em;font-size:18px;white-space:nowrap}.head .logo:before{content:"";display:inline-block;width:8px;height:18px;margin-right:10px;vertical-align:-2px;background:#eab07f;border-radius:3px}
+.head .grow{flex:1}.head #toggle{display:none}
+progress{height:3px;position:absolute;bottom:0;width:100%;display:block;appearance:none;border:0;background:transparent}progress::-webkit-progress-bar{background:transparent}progress::-webkit-progress-value{background:#eeba8a}progress::-moz-progress-bar{background:#eeba8a}
+.layout{max-width:1260px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:var(--rail) minmax(0,1fr);gap:24px}
+#rail{position:sticky;top:var(--bar);height:calc(100dvh - var(--bar));padding:20px 10px 42px 0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#bad0d1 transparent}
+#rail a{display:flex;gap:10px;padding:7px 11px;color:#365662;font-size:14px;line-height:1.65;border-radius:6px;text-decoration:none}
+#rail a.active,#rail a:hover{color:#055666;background:#dceceb}
+#rail a.active{font-weight:700}.ord{font:13px/1.78 Consolas,monospace;color:#467c83}.railname{font-weight:bold;color:#774628;font-size:13px;letter-spacing:.08em;margin:18px 0 6px 11px}
+#rail input{font:14px var(--font);padding:10px 11px;width:100%;border:1px solid #c8d8d8;border-radius:7px;background:white;margin:0 0 12px}
+#rail .info{font-size:12px;color:#586e72;line-height:1.7;padding:12px 10px}
+main{background:white;min-width:0;margin:22px 0 60px;border:1px solid #dae4e3;border-radius:15px;padding:clamp(26px,4.7vw,70px);box-shadow:0 8px 28px #112d3405;font-size:var(--bodyFont,17px)}
+.mark{letter-spacing:.15em;color:#88603d;font-size:.82em;font-weight:700}
+h1,h2,h3{line-height:1.5;text-wrap:pretty;color:var(--deep);font-weight:700}
+h1{font-size:1.82em;margin:0 0 .65em}h1.hero{font-size:2.06em;margin:.46em 0 .75em;letter-spacing:.01em}
+h2{font-size:1.38em;border-left:4px solid #37858a;padding-left:.62em;margin:1.9em 0 .7em}
+h3{font-size:1.13em;margin:1.5em 0 .6em;color:#155b69}
+.chapter{border-top:1px solid var(--line);padding-top:2.6em;margin-top:3.6em}p{margin:.8em 0 1em}strong{color:#133e50}span.anchor{position:relative}
+:target{scroll-margin-top:14px}
+p:has(>.anchor:target),td:has(>.anchor:target){background:#fff4d9;box-shadow:0 0 0 5px #fff4d9;border-radius:1px}
+.readme{border-left:3px solid #cf9568;padding:.6em 1.15em;background:#faf7f1;color:#634c35;font-size:.87em;line-height:1.8}
+.note,.caption,.explain,.backbar{color:#385968;font-size:.9em}.explain{background:#f2f6f5;padding:.68em 1.05em;border-radius:8px}
+.backbar{padding-top:12px;border-top:1px dashed var(--line)}.backbar a{display:inline-block}
+.grid{margin:1em 0;overflow-x:auto;scrollbar-color:#94bdc4 #f2f7f7;border:1px solid #cfdfdf;border-radius:9px}
+table{width:100%;border-collapse:collapse;font-size:.89em;line-height:1.66;text-align:left;min-width:470px}
+th,td{text-align:left;vertical-align:top;padding:.64em .88em;border-right:1px solid #dae5e4;border-bottom:1px solid #dae5e4;min-width:4.2em;word-break:normal}
+th{color:white;background:#175466;border-color:#447984;font-weight:600}td:last-child,th:last-child{border-right:0}tbody tr:last-child td{border-bottom:0}
+.many{min-width:650px}th strong,th a{color:white}tbody tr:nth-child(2n){background:#f2f7f6}tbody tr:hover{background:#faf5e9}
+figure{margin:1.25em 0 .4em;padding:0}button.enlarge{display:block;margin:auto;border:0;padding:0;max-width:100%;cursor:zoom-in;background:transparent}figure img{display:block;max-width:100%;height:auto;margin:auto}
+.caption{font-size:.85em;margin:.25em 0 .7em;line-height:1.65;text-align:center}
+.clip,.webaddress{background:#eef6f5;padding:12px 18px 7px;font-size:.92em;line-height:1.75;border-left:3px solid #438889;margin:1.35em 0 0;border-radius:0 9px 0 0}
+.clip a{font-weight:bold}.clip strong:first-child{color:#8b4a28;font-size:.93em}
+.webaddress{padding:4px 18px 12px;margin:0 0 1.5em;border-radius:0 0 9px 0}.webaddress:has(+.portal){margin-bottom:0;border-radius:0;padding-bottom:6px}.portal{font-size:.85em;padding-top:0}
+.copyrow{display:flex;gap:10px;align-items:center;justify-content:space-between;max-width:100%}
+.copyrow a{display:block;min-width:0;font:14px/1.56 Consolas,"Courier New",monospace;word-break:break-all;direction:ltr;user-select:all}
+.copy{flex:0 0 auto;align-self:flex-start;line-height:1.5;color:#165967;border:1px solid #95bdbc;padding:4px 9px;border-radius:6px;font-size:13px;background:white}.copy:hover{background:#d7eeec}
+#mask{display:none}
+#tip{position:fixed;z-index:12;bottom:26px;left:50%;transform:translateX(-50%);padding:9px 16px;border-radius:10px;background:#163b46;color:white;max-width:90vw;line-height:1.65;font-size:14px;pointer-events:none}
+#viewer{border:0;border-radius:8px;background:white;width:max-content;max-width:98vw;max-height:96dvh;padding:12px;overflow:auto;overscroll-behavior:contain}
+#viewer::backdrop{background:#071e29cf}#viewer img{display:block;max-width:92vw;max-height:82dvh;cursor:zoom-in}#viewer button{position:sticky;top:0;left:0;float:right;font-size:14px;color:white;background:#123f4d;border:0;border-radius:6px;padding:6px 13px;margin-bottom:9px}#viewer .big{max-width:none;max-height:none;cursor:zoom-out;width:max(1600px,130vw)}
+@media(max-width:940px){:root{--bar:52px}.head{padding:0 16px;gap:15px}.head #toggle{display:inline-block}.head .logo{font-size:16px}.layout{display:block;padding:0 15px}main{margin-top:12px;padding:clamp(19px,4vw,42px);font-size:var(--bodyFont,16px)}#rail{position:fixed;left:0;background:#f6f8f7;z-index:5;top:var(--bar);width:min(325px,88vw);padding:20px 16px 50px;display:none}#rail.open{display:block}#mask.on{display:block;position:fixed;inset:0;z-index:4;background:#17323c77}body:has(#rail.open){overflow:hidden}#rail a{padding:10px 11px}html{scroll-padding-top:64px}}
+@media(max-width:580px){.layout{padding:0}main{border:none;border-radius:0;margin:0;padding:26px 17px}.head{gap:13px;padding:0 13px}.head .logo{font-size:15px;letter-spacing:0}.head .logo:before{width:6px;height:13px;margin-right:6px}.head .wide{white-space:nowrap}.head .logo{min-width:0;overflow:hidden;text-overflow:ellipsis}.head button,.head a:not(.logo){flex-shrink:0}.head a,.head button{font-size:13px}h1.hero{font-size:1.56em}h1{font-size:1.5em}h2{font-size:1.25em}.copyrow{display:block}.copy{font-size:14px;margin-top:7px}.clip,.webaddress{padding-left:11px;padding-right:10px}.grid{margin-right:-5px}table{font-size:.88em}figure{margin-left:-5px;margin-right:-5px}.chapter{margin-top:2em;padding-top:2em}}
+@media(max-width:380px){.head{gap:8px;padding:0 9px}.head .logo:before{display:none}}
+.anchor:target + :is(p,.example,figure,.grid,h3),.clip:target,h2:target{box-shadow:-4px 0 0 #d99b56;background-color:#fff6e7}
+@media print{.layout{display:block;padding:0}header,#rail,.copy,#tip,#mask,#viewer{display:none!important}main{margin:0;border:0;padding:0;font-size:11pt;box-shadow:none}body{background:white}.grid{overflow:visible;font-size:9pt}table,.many{min-width:0}thead{display:table-header-group}tr,figure,.webaddress{break-inside:avoid}th,th strong{color:#113b49}.chapter{break-before:page;margin:0;padding:0;border:0}.clip,h1,h2,h3{break-after:avoid}figure img{max-height:78vh}}
+.head .logo{min-width:0;overflow:hidden;text-overflow:ellipsis}.head>*:not(.logo){flex-shrink:0}
+.backbar a{margin-right:1em}h1:target,h2:target,h3:target,.example:target>h3{background:#fff4d9}
+.example{margin:1.5em 0}.example .answer{color:#12505a}.example .change{padding-left:1em;border-left:3px solid #d7ac76}
+figcaption{color:#395b66}.grid:focus-visible{outline-offset:2px}.grid caption{text-align:left;padding:.5em}.note a{overflow-wrap:anywhere}
+@media print{thead th,thead th strong,thead th a{background:white!important;color:#163544!important}.grid{border-radius:0}p{orphans:2;widows:2}.clip,figure,.caption{break-after:avoid}}
+</style>
+</head>
+<body>
+<header><div class="head"><button id="toggle" aria-controls="rail" aria-expanded="false">☰ 目录</button><a class="logo" href="#top">@@COURSE@@<span class="wide"> · 图解讲义</span></a><span class="grow"></span><button type="button" id="size" title="切换正文字号">字号</button>@@ACTIONS@@</div><progress id="track" max="100" value="0" aria-label="阅读进度"></progress></header>
+<div class="layout"><nav id="rail" aria-label="全书目录">
+<input id="chapterq" type="search" placeholder="查找章节或附录" aria-label="查找章节或附录">
+<a href="#top">@@TOP@@</a>
+@@TOC@@
+<div class="info">在电脑上按 Ctrl + F 搜索正文。窄屏下，表格可左右滑动。单击图像放大查看。</div></nav>
+<div id="mask"></div><main id="top">@@CONTENT@@</main></div>
+<div id="tip" role="status" hidden></div><dialog id="viewer"><button type="button">关闭</button><img alt="放大配图"></dialog>
+<script>
+const el=s=>document.querySelector(s),rail=el('#rail'),toggle=el('#toggle'),tip=el('#tip'),viewer=el('#viewer'),navs=[...rail.querySelectorAll('a')],track=el('#track');
+function menu(open){rail.classList.toggle('open',open);el('#mask').classList.toggle('on',open);toggle.setAttribute('aria-expanded',String(open));if(open)el('#chapterq').focus()}
+toggle.onclick=()=>menu(!rail.classList.contains('open'));el('#mask').onclick=()=>menu(false);
+rail.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&rail.classList.contains('open')){menu(false);toggle.focus()}});
+el('#chapterq').oninput=e=>{const k=e.target.value.trim().toLowerCase();for(const a of navs)a.style.display=a.textContent.toLowerCase().includes(k)?'':'none'};
+let level=0,timer;
+el('#size').onclick=()=>{level=(level+1)%3;document.documentElement.style.setProperty('--bodyFont',['','19px','21px'][level]);show(['默认字号','大字号','特大字号'][level])};
+function show(t){clearTimeout(timer);tip.textContent=t;tip.hidden=false;timer=setTimeout(()=>tip.hidden=true,2200)}
+async function clip(button){
+ const a=button.parentElement.querySelector('a'),address=a.textContent;
+ if(address!==a.getAttribute('href'))return show('网址与目标不同，请核对');
+ let ok=false;
+ try{await navigator.clipboard.writeText(address);ok=true}catch(e){
+  const pick=document.createRange(),sel=window.getSelection();pick.selectNodeContents(a);sel.removeAllRanges();sel.addRange(pick);
+  try{ok=document.execCommand('copy')}catch(_){}
+  if(ok)sel.removeAllRanges()
+ }
+ button.textContent=ok?'已复制':'已选中';setTimeout(()=>button.textContent='复制网址',1900);
+ show(ok?'完整网址已复制':'网址已选中，请使用系统的复制功能')
+}
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('.copy');if(btn)return void clip(btn);
+ const fig=e.target.closest('.enlarge');if(fig){const img=viewer.querySelector('img');img.src=fig.querySelector('img').src;img.alt=fig.querySelector('img').alt;img.className='';viewer.showModal();viewer.scrollTop=0;viewer.scrollLeft=0}
+});
+viewer.onclick=e=>{if(e.target.tagName==='IMG')e.target.classList.toggle('big');else viewer.close()};
+const areas=navs.map(a=>document.getElementById(a.hash.slice(1)));
+let prev=-1,pending=false;
+function draw(){pending=false;let top=window.scrollY,max=document.documentElement.scrollHeight-innerHeight;track.value=100*top/Math.max(1,max);
+ let q=0;areas.forEach((s,i)=>{if(s.getBoundingClientRect().top<Math.min(190,innerHeight*.28))q=i});
+ if(prev!==q){if(prev>=0){navs[prev].classList.remove('active');navs[prev].removeAttribute('aria-current')}navs[q].classList.add('active');navs[q].setAttribute('aria-current','location');prev=q}
+}
+addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(draw)}},{passive:true});
+addEventListener('resize',draw);addEventListener('load',draw);draw()
+</script></body></html>
+````
+
+### assets/quiz.html
+
+````html
+<!doctype html>
+<html lang="zh-CN" data-esv="quiz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>@@COURSE@@互动自测</title>
+<style>
+:root{--bg:#f5f7f6;--white:#fff;--ink:#112e42;--muted:#486473;--green:#006556;--sea:#e4f4ef;--line:#cedfdc;--red:#a93629;--rose:#fff0ea;--gold:#85560d;--cream:#fff4d7;--blue:#34688a;--ice:#e8f1fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:16px/1.65 "Microsoft YaHei","PingFang SC","Noto Sans SC","Segoe UI",sans-serif;color:var(--ink)}
+button,input,textarea,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:5px;border:1px solid transparent;border-radius:8px;padding:8px 15px;background:none;font-weight:600;min-height:42px}
+button:is(:disabled),select:disabled{opacity:.46;cursor:default}
+button:not(:disabled):hover{background:var(--sea);color:var(--green)}
+:focus-visible{outline:3px solid #00a695;outline-offset:3px}
+button.strong{color:white;background:var(--green)}
+button.strong:not(:disabled):hover{background:#06483e;color:white}
+button.line,select{border:1px solid #bdd2cf;background:white}
+button.plain{padding:5px 7px;color:var(--green);font-size:14px}
+button.danger{color:var(--red)}
+h1,h2,h3,p{margin:0}
+h1{font-size:27px;letter-spacing:.04em;line-height:1.35}
+h2{font-size:19px}
+h3{font-size:17px}
+small,.small{font-size:14px;line-height:1.6;color:var(--muted)}
+[hidden]{display:none!important}
+.shell{width:min(1150px,94%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+.top,.actions,.inline,.spread,nav,.filters,.brand,.marker{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{gap:12px}.brand svg{flex:none}.logo{color:var(--green)}.brand span{color:var(--green);font-size:13px;letter-spacing:.15em;font-weight:700}
+.top{padding:21px 0 14px;justify-content:space-between}
+.spread{justify-content:space-between}
+.top .actions{gap:5px}
+nav{gap:26px}
+nav button{padding:12px 4px;min-height:49px;border:0;border-bottom:3px solid transparent;border-radius:0;color:var(--muted)}
+nav button[aria-current=true]{border-color:var(--green);color:var(--green)}
+nav em{font:600 13px/1.6 "Segoe UI",sans-serif;background:#e8efee;border-radius:7px;padding:0 7px}
+nav [aria-current=true] em{background:var(--sea)}
+.intro{margin:22px 0 16px}
+.intro h2{font-size:23px}
+.intro p{margin-top:4px;font-size:15px;color:var(--muted)}
+#summary:empty{display:none}
+#summary{font-size:16px;margin:14px 0 6px;padding:12px 16px;border-left:4px solid var(--green);background:var(--sea)}
+#summary b{font-size:21px;margin-right:14px}
+.filters{gap:10px;margin:15px 0 20px}
+select{max-width:100%;min-height:43px;padding:7px 30px 7px 11px;border-radius:7px;font-size:15px}
+.filters span{margin-left:auto}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 295px;align-items:start;gap:24px}
+.panel{background:white;border:1px solid var(--line);border-radius:13px}
+main{min-width:0}
+#card{padding:25px 30px 22px}
+#sheet{padding:20px 19px}
+.sheethead{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.sheethead h2{font-size:18px}
+#grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:14px 0}
+#grid button{min-height:35px;padding:0;font:600 14px/1.3 "Segoe UI",sans-serif;min-width:0;border-radius:6px;border:1px solid #d5e2e0;background:#fafcfb}
+#grid button[aria-current=true]{outline:2px solid var(--green);outline-offset:1px;color:var(--green)}
+#grid button.blue,.dot.blue{color:var(--blue);background:var(--ice)}
+#grid button.ok,.dot.ok{color:var(--green);background:#cfeee2;border-color:#acd9c8}
+#grid button.bad,.dot.bad{color:var(--red);background:#ffded4;border-color:#efb6aa}
+#grid button.mark,.dot.mark{color:var(--gold);background:var(--cream);border-color:#ebd59d}
+#grid button:not(:disabled):hover{box-shadow:inset 0 0 0 1px var(--green)}
+.dot{display:inline-block;width:12px;height:12px;border:1px solid #d5e2e0;border-radius:3px;margin-right:4px;vertical-align:-1px;background:#fafcfb}
+.marker{font-size:13px;color:var(--muted);gap:7px 9px}
+.progress{height:6px;background:#e6eeeb;border-radius:7px;margin-top:12px;overflow:hidden}
+.progress i{background:#068374;display:block;height:100%;border-radius:7px}
+.itemtag{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:600;color:var(--green)}
+.code{background:var(--sea);border-radius:5px;padding:3px 9px;letter-spacing:.02em;font-family:"Segoe UI",sans-serif}
+.prompt{font-size:19px;line-height:1.82;margin:21px 0;font-weight:550;white-space:pre-wrap;overflow-wrap:anywhere}
+label{font-size:15px;font-weight:600;display:block;color:var(--muted)}
+textarea{resize:vertical;padding:13px 15px;width:100%;border:1px solid #b6cdca;border-radius:8px;background:#fbfdfc;min-height:142px;font-size:17px;margin:7px 0 2px;line-height:1.72}
+textarea:read-only{background:#f3f7f5;min-height:92px}
+textarea::placeholder{color:#67828a}
+.opt{margin:10px 0;display:flex;align-items:center;gap:12px;padding:11px 15px;border:1px solid var(--line);border-radius:8px;color:var(--ink);cursor:pointer;line-height:1.6;font-size:17px;font-weight:400}
+.opt b{font-family:"Segoe UI",sans-serif;color:var(--muted)}
+.opt input{width:17px;height:17px;margin:0;flex-shrink:0;accent-color:var(--green)}
+.opt:has(input:checked){box-shadow:inset 0 0 0 1px var(--green);border-color:var(--green);background:var(--sea)}
+.opt:has(input:disabled){cursor:default}
+.opt.bad{color:var(--red);box-shadow:none!important;background:var(--rose)!important;border-color:#de9d90!important}
+.opt.ok{background:var(--sea);border-color:#83c3b2}
+.opt em{font-size:13px;white-space:nowrap;margin-left:auto;color:var(--green);font-style:normal}
+.after{margin:18px 0 4px;gap:10px}
+.solution{border-top:1px solid var(--line);padding-top:19px;margin-top:20px}
+.solution h3{color:var(--green);font-size:18px}
+.solution .ans{white-space:pre-wrap;line-height:1.92;font-size:17px;overflow-wrap:anywhere;margin:12px 0}
+.solution .source{padding-bottom:14px}
+.scorepanel{border-radius:8px;background:#f1f6f4;padding:13px 16px}
+.scorepanel label{font-weight:500;color:var(--ink)}
+.scorepanel select{min-width:92px;margin:0 7px}
+.oktext{color:var(--green);font-weight:700}
+.badtext{color:var(--red);font-weight:700}
+.navigation{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px;margin-top:21px;gap:6px}
+#notice{min-height:1.5em;font-size:14px;color:var(--red);margin-top:5px}
+#notice:empty{display:none}
+#storage{font-size:13px;color:var(--muted)}
+.empty{padding:38px 0;text-align:center}
+.empty p{color:var(--muted);margin-bottom:15px}
+#asideActions{margin-top:14px;display:flex;gap:6px;flex-wrap:wrap}
+footer{padding:22px 0 32px;font-size:13.5px;color:var(--muted)}
+dialog{max-width:min(450px,91%);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:23px}
+dialog p{margin:14px 0 18px;white-space:pre-wrap}
+dialog::backdrop{background:#102c3d66}
+#jump{display:none}
+@media(max-width:850px){
+.layout{grid-template-columns:minmax(0,1fr) 240px;gap:12px}
+#card{padding:20px}#sheet{padding:15px}
+#grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+}
+@media(max-width:710px){
+.shell{width:calc(100% - 28px)}h1{font-size:22px}.brand svg{width:33px;height:39px}
+.brand span{font-size:11px}.top{gap:5px;padding:12px 0 4px}.brand{gap:9px}.top .actions{gap:0;width:100%}
+.top .actions button{min-height:32px;font-size:13px;padding:1px 7px}
+#storage{font-size:12px;margin-right:auto}
+nav{gap:4px;justify-content:space-between}
+nav button{font-size:15px;padding:9px 0;gap:5px;min-height:44px}
+nav em{padding:0 5px;font-size:12px}
+.intro{margin:14px 0 10px}
+.intro h2{font-size:19px}.intro p{font-size:14px}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0}
+.filters select{width:100%;font-size:14px;min-width:0;padding:6px}
+.filters span{margin:0;text-align:right}.filters .plain{min-height:30px}
+.layout{grid-template-columns:minmax(0,1fr);gap:14px}
+#card{padding:17px 15px}
+.itemtag{font-size:15px}.prompt{font-size:17px;margin:15px 0}
+textarea{font-size:16px;min-height:119px}
+.after button,.navigation button,.actions button{font-size:15px;padding:7px 12px}
+.scorepanel{padding:10px}
+#grid{grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:8px}
+#grid button{min-height:39px}
+.opt{padding:9px 10px;font-size:16px;gap:8px}
+.solution .ans{font-size:16px}
+#jump{display:inline-flex}
+}
+@media(max-width:350px){nav button{font-size:14px}nav em{display:none}}
+#grid.wide{grid-template-columns:repeat(auto-fill,minmax(51px,1fr))}
+#grid.wide button{font-size:13px}
+@media(max-width:600px){nav{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;row-gap:0}nav button{font-size:15px;text-align:left;justify-content:center}nav em{display:inline}}
+.solution .source a{color:#005868;text-decoration:underline;text-underline-offset:3px;line-height:2.1}.solution .source a:hover{color:#984319}.material{margin:1em 0;max-width:100%;overflow-wrap:anywhere}.material .grid{overflow-x:auto;max-width:100%}
+.material table{border-collapse:collapse;width:100%;text-align:left}.material td,.material th{border:1px solid #b4ccc8;padding:.5rem .8rem}
+.material th{background:#e4f1ee}.material caption,.material figcaption{color:#415c65;font-size:.94em;padding:.5em}
+.material figure{text-align:center;margin:.75em 0}.material .enlarge{border:0;padding:0;max-width:100%;background:white;cursor:zoom-in}
+.material img{max-width:100%;max-height:420px}#picture{width:95vw;max-width:95vw;max-height:93vh;overflow:auto}
+#picture img{display:block;margin:auto;max-width:100%;cursor:zoom-in}#picture img.big{max-width:none;cursor:zoom-out}
+#picture button{position:sticky;top:0;left:0;z-index:2}
+</style>
+</head>
+<body>
+<header>
+<div class="shell">
+<div class="top">
+<div class="brand" style="min-width:0;overflow-wrap:anywhere">
+<svg width="44" height="48" viewBox="0 0 44 48" aria-hidden="true"><path d="M2 7 Q12 4 22 11 Q32 4 42 7 V39 Q32 36 22 43 Q12 36 2 39Z" fill="#e7f3ef" stroke="#186460" stroke-width="2"/><path d="M22 11V43M7 16l10 2M7 23l10 2M27 22l4 4 7-10" fill="none" stroke="#186460" stroke-width="2"/></svg>
+<div><span>@@COURSE@@　/　复习与应用</span><h1>@@COURSE@@互动自测</h1></div>
+</div>
+<div class="actions"><span id="storage" role="status"></span><button class="plain" id="outfile">导出进度</button><button class="plain" id="infile">导入进度</button><input hidden type="file" id="import" accept=".json,application/json"></div>
+</div>
+<nav aria-label="学习方式">
+<button data-mode="T">专题练习 <em>@@T@@</em></button>
+<button data-mode="M">模拟卷 <em>@@TOTAL@@ 分</em></button>
+<button data-mode="S">分章自测 <em>@@S@@</em></button>
+<button data-mode="W">错题回练 <em id="wc">0</em></button>
+</nav>
+</div>
+</header>
+<div class="shell">
+<section class="intro">
+<div class="spread"><h2 id="heading"></h2><div class="actions" id="modeactions"></div></div>
+<p id="intro"></p>
+<div id="summary" aria-live="polite"></div>
+</section>
+<div class="filters">
+<select id="kind" aria-label="按题型筛选"></select>
+<select id="chapter" aria-label="按教材或课件章节筛选"></select>
+<button id="clear" class="plain">清除筛选</button>
+<span id="count" class="small"></span>
+</div>
+<div class="layout">
+<main>
+<article id="card" class="panel" tabindex="-1"></article>
+</main>
+<aside id="sheet" class="panel" aria-label="答题卡">
+<div class="sheethead"><h2>答题卡</h2><span class="small" id="progress"></span></div>
+<div class="progress"><i id="bar"></i></div>
+<div id="grid"></div>
+<div id="legend" class="marker"></div>
+<div id="asideActions"></div>
+</aside>
+</div>
+<footer><a href="@@NAV@@">返回学习导航</a>　学习记录保存在当前浏览器，换设备或移动文件前请导出进度。题目、作答和解析均可离线使用。</footer>
+</div>
+<dialog id="picture" aria-label="放大题图"><button class="line">关闭</button><img alt=""></dialog>
+<dialog id="confirm"><h2 id="confirmtitle"></h2><p id="confirmtext"></p><div class="actions"><button id="cancel" class="line">取消</button><button id="confirmok" class="strong">确认</button></div></dialog>
+<script type="application/json" id="bank">@@BANK@@</script>
+<script>
+'use strict';
+const courseSources=@@SOURCES@@;
+
+const bank=JSON.parse(document.getElementById('bank').textContent);
+
+
+const el=id=>document.getElementById(id);
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const btn=(id,label,style='line',dis=false)=>'<button class="'+style+'" id="'+id+'" '+(dis?'disabled':'')+'>'+label+'</button>';
+const key=@@KEY@@;
+const firstCode=m=>bank.find(q=>modeOf(q.code)===m)?.code||'',empty=()=>({ver:key,mode:'T',locked:false,last:{T:firstCode('T'),M:firstCode('M'),S:firstCode('S'),W:''},data:{},rev:{},wrong:{}});
+const allExam=bank.filter(q=>q.code.startsWith('M')),single=q=>q.kind==='单项选择';
+const modeOf=c=>c.includes('-')?'S':c[0];
+const lectures=q=>q.lectures.map(String);
+const valid=(item,q,limit)=>{
+ const v=typeof item?.v==='string'?item.v.slice(0,25000):'';
+ if(single(q)&&v&&!q.q.split('\n').slice(1).some(x=>v===x[0]))throw Error();
+ const reveal=!!(v.trim()&&item?.reveal);
+ const score=!reveal?null:single(q)?Number(v===q.a[0])*limit:(Number.isFinite(item.score)&&item.score>=0&&item.score<=limit&&Number.isInteger(item.score*(limit===1&&modeOf(q.code)!=='M'?1:2))?item.score:null);
+ return {v,reveal,score};
+};
+function validate(a){
+ const obj=x=>x&&typeof x==='object'&&!Array.isArray(x);
+ if(a?.ver!==key||![a.data,a.rev,a.wrong,a.last].every(obj)||typeof a.locked!=='boolean'||!['T','M','S','W'].includes(a.mode))throw Error();
+ const s=empty();s.mode=a.mode;s.locked=a.locked;
+ const known=new Set(bank.map(q=>q.code));
+ for(const m of [a.data,a.wrong,a.rev])for(const id of Object.keys(m))if(!known.has(id))throw Error();
+ for(const m of [a.data,a.rev])for(const r of Object.values(m)){
+  if(!obj(r)||typeof r.v!=='string'||r.v.length>25000||typeof r.reveal!=='boolean'||(r.score!==null&&!Number.isFinite(r.score)))throw Error();
+ }
+ if(Object.values(a.wrong).some(x=>x!==true))throw Error();
+ for(const q of bank){
+   const k=q.code;
+   if(a.wrong[k]===true)s.wrong[k]=true;
+   if(s.wrong[k]&&a.rev[k])s.rev[k]=valid(a.rev[k],q,1);
+   const item=valid(a.data[k],q,q.points||1);
+   if(k.startsWith('M')){
+    item.reveal=s.locked;
+    if(!s.locked)item.score=null;
+    else if(!item.v.trim())item.score=0;
+    else if(single(q))item.score=Number(item.v===q.a[0])*q.points;
+   }
+   if(item.v||item.reveal)s.data[k]=item;
+   for(const mode of ['T','M','S','W'])if(a.last[mode]===k&&(modeOf(k)===mode||mode==='W'&&s.wrong[k]))s.last[mode]=k;
+ }
+ return s;
+}
+let s=empty(),curr=null,items=[],hidden=false,keepOld=false;
+try{const str=localStorage.getItem(key);if(str)try{s=validate(JSON.parse(str));}catch{keepOld=true;}}catch{}
+function save(){
+ if(keepOld){el('storage').textContent='原有进度无法读取，已保留。请另行导出本次记录';return;}
+ try{localStorage.setItem(key,JSON.stringify(s));el('storage').textContent='已在本机保存';}
+ catch{el('storage').textContent='本页暂存，请导出';}
+}
+const exam=()=>s.mode==='M',review=()=>s.mode==='W';
+const records=()=>review()?s.rev:s.data;
+const rec=q=>records()[q.code]||{v:'',reveal:false,score:null};
+const answered=q=>!!rec(q).v.trim();
+const pending=()=>allExam.filter(q=>s.data[q.code]?.score==null);
+const avail=()=>bank.filter(q=>review()?s.wrong[q.code]:modeOf(q.code)===s.mode);
+function setFilter(clear=false){
+ const nodes=avail(),k=el('kind'),c=el('chapter'),lastK=k.value,lastC=c.value;
+ const group=(prefix,name,ns)=>'<optgroup label="'+name+'">'+[...new Set(ns)].sort((a,b)=>a-b).map(n=>'<option value="'+prefix+n+'">'+name+'第'+n+'章</option>').join('')+'</optgroup>';
+ k.innerHTML='<option value="">全部题型</option>'+[...new Set(nodes.map(q=>q.kind))].map(t=>'<option>'+esc(t)+'</option>').join('');
+ c.innerHTML='<option value="">全部章节</option>'+group('b','教材',nodes.map(q=>q.book))+group('c','课件',nodes.flatMap(lectures));
+ if(!clear)for(const [x,v] of [[k,lastK],[c,lastC]])if([...x.options].some(o=>o.value===v))x.value=v;
+ k.disabled=c.disabled=!nodes.length;
+}
+function selectItems(){
+ const kind=el('kind').value,chapter=el('chapter').value;
+ items=avail().filter(q=>(!kind||kind===q.kind)&&(!chapter||(chapter[0]==='b'?q.book===chapter.slice(1):lectures(q).includes(chapter.slice(1)))));
+ curr=items.find(q=>q.code===s.last[s.mode])||items[0]||null;
+ if(curr)s.last[s.mode]=curr.code;
+ if(readRequest()){
+  const next=review()||!curr?'':'#q='+curr.code;
+  if(location.hash!==next||location.search){
+   try {history.replaceState(null,'',location.pathname+next);}catch{}
+  }
+ }
+ el('clear').disabled=!kind&&!chapter;
+ el('count').textContent=items.length?'第 '+(items.indexOf(curr)+1)+' 题，共 '+items.length+' 题':'共 0 题';
+}
+function intro(){
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-current',b.dataset.mode===s.mode));
+ el('heading').textContent=exam()?(s.locked?'模拟卷评分':'@@TOTAL@@ 分模拟卷'):review()?'再做一次错题':s.mode==='S'?'按教材分章自测':'按专题练习';
+ el('modeactions').innerHTML=exam()?(s.locked?(pending().length?btn('pending','下一道待自评','strong'):'')+btn('reset','重做模拟卷'):btn('submit','交卷','strong')):'';
+ el('intro').textContent=exam()?(s.locked?'单项选择由系统判分，未答题按 0 分计。其余题请对照解析逐题给分，全部评完后显示总分。':'全卷 @@M@@ 题，单项选择 @@AUTO@@ 分，其余 @@MANUAL@@ 分交卷后自评。筛选仅改变当前显示范围，交卷时提交全卷。'):review()?'错题保留最初的作答记录。重做并核对解析后，可将已掌握的题目移出错题集。':s.mode==='S'?'题号中短横线之前是教材章号，之后是章内序号。读完一章后可按教材章节筛选，作答后再看解析。':'按题型或章节选题。提交后查看解析，单项选择自动判定，其余题型请对照答案标记掌握情况。';
+ el('summary').innerHTML='';
+ if(exam()&&s.locked){
+  const sum=auto=>allExam.reduce((n,q)=>n+(single(q)===auto?(s.data[q.code].score||0):0),0);
+  const a=sum(true),b=sum(false),p=pending().length;
+   el('summary').innerHTML=(p?'<b>待自评 '+p+' 题</b>':'<b>总分 '+(a+b)+' / @@TOTAL@@</b>')+'单项选择 '+a+' / @@AUTO@@　'+(p?'已评部分累计 ':'自评 ')+b+' / @@MANUAL@@';
+ }
+}
+function state(q){
+ const r=rec(q);
+ if(r.score!=null)return r.score===(exam()?q.points:1)?'ok':'bad';
+ if(r.reveal)return 'mark';
+ return answered(q)?'blue':'';
+}
+function progress(){
+ el('wc').textContent=Object.keys(s.wrong).length;
+ const locked=exam()&&s.locked;
+ const legend=locked?{mark:'待自评',ok:'满分',bad:'失分'}:exam()?{'':'未答',blue:'已答'}:{'':'未答',blue:'已答',mark:'待自评',ok:'已掌握',bad:'需再练'};
+ const finished=items.filter(q=>exam()&&!locked?answered(q):rec(q).score!=null).length;
+ el('progress').textContent=(exam()&&!locked?'已答 ':'已评 ')+finished+' / '+items.length;
+ el('bar').style.width=(items.length?100*finished/items.length:0)+'%';
+ el('grid').classList.toggle('wide',s.mode==='S'||review());
+ el('grid').innerHTML=items.map(q=>{
+ const status=state(q),id=q.code;
+ return '<button data-q="'+id+'" aria-label="'+id+' '+legend[status]+'" class="'+status+'" aria-current="'+(curr===q)+'">'+((review()||s.mode==='S')?id:id.slice(1))+'</button>';
+ }).join('');
+ el('legend').innerHTML=items.length?Object.entries(legend).map(([k,label])=>'<span><i class="dot '+k+'"></i>'+label+'</span>').join(''):'';
+ el('asideActions').innerHTML=items.some(q=>!answered(q))&&!locked?btn('nextempty','下一道未答题','plain'):'';
+ if(exam()&&!locked)el('summary').textContent='全卷已答 '+allExam.filter(answered).length+' / @@M@@ 题，未答 '+allExam.filter(q=>!answered(q)).length+' 题。';
+}
+function answerArea(q,r){
+ const lines=q.q.split('\n');
+ let html=(q.material?'<div class="material">'+q.material+'</div>':'')+'<h3 class="prompt" id="stem">'+esc(single(q)?lines[0]:q.q)+'</h3>';
+ if(single(q)){
+  html+='<div role="radiogroup" aria-labelledby="stem">'+lines.slice(1).map(o=>{
+   const a=o[0],isRight=r.reveal&&!hidden&&a===q.a[0],isWrong=r.reveal&&!hidden&&!isRight&&a===r.v;
+   return '<label class="opt '+(isRight?'ok':isWrong?'bad':'')+'"><input type="radio" name="choice" value="'+a+'" '+(r.v===a?'checked':'')+(r.reveal?' disabled':'')+'><b>'+a+'</b><span>'+esc(o.slice(2).trim())+'</span>'+(isRight?'<em>正确答案</em>':'')+'</label>';
+  }).join('')+'</div>';
+ }else{
+  html+='<label for="answer">我的作答</label><textarea id="answer" maxlength="25000" rows="4" '+(r.reveal?'readonly':'')+' placeholder="'+(r.reveal?'未作答':'写下你的答案或推理过程')+'"></textarea>';
+ }
+ return html;
+}
+function marking(q,r){
+ if(single(q))return '';
+ if(exam()){
+  if(!answered(q))return '';
+  return '<div class="scorepanel"><label for="score">对照评分要点给分（满分 '+q.points+' 分）</label><div class="actions"><select id="score"><option value="" disabled '+(r.score==null?'selected':'')+'>选择分数</option>'+Array.from({length:q.points*2+1},(_,i)=>'<option value="'+i/2+'" '+(r.score===i/2?'selected':'')+'>'+i/2+' 分</option>').join('')+'</select>'+(pending().length?btn('marknext','下一道待自评','plain'):'')+'</div></div>';
+ }
+ return '<div class="scorepanel"><h3>对照解析自评</h3><div class="actions">'+btn('master','已掌握',r.score===1?'strong':'line')+btn('again','需再练',r.score===0?'strong':'line')+'</div></div>';
+}
+function card(){
+ const node=el('card');
+ if(!curr){
+  node.innerHTML='<div class="empty"><p>'+(avail().length?'当前题型和章节下没有题目。':'暂时没有错题。答错或标记为“需再练”的题目会出现在这里。')+'</p>'+(avail().length?btn('nofilter','查看全部题目'):btn('practice','去做专题练习','strong'))+'</div>';return;
+ }
+ const q=curr,r=rec(q),i=items.indexOf(q);
+ let h='<div class="itemtag"><span class="code">'+q.code+'</span>'+esc(q.kind)+(exam()?' · '+q.points+' 分':'')+'<span class="small">教材第'+q.book+'章</span></div>'+answerArea(q,r);
+ h+='<div class="actions after">';
+ if(!r.reveal){
+  if(exam())h+='<span class="small">可随时修改，交卷后查看解析。</span>';
+  else h+=btn('check',single(q)?'提交答案':'查看解析','strong');
+ }else{
+  if(r.score!=null){
+   const ok=state(q)==='ok';
+   h+='<span class="'+(ok?'oktext':'badtext')+'">'+(exam()?(!answered(q)?'未作答 · ':single(q)?'自动判分 · ':'自评 · ')+r.score+' / '+q.points+' 分':single(q)?ok?'回答正确':'回答错误':ok?'已掌握':'需再练')+'</span>';
+  }
+  h+=btn('hide',hidden?'展开解析':'收起解析','plain');
+  if(!exam())h+=btn('retry','重新作答','plain');
+  if(review()&&r.score===1)h+=btn('remove','移出错题','line');
+ }
+ h+='</div><div id="notice" role="alert"></div>';
+ if(r.reveal&&!hidden)h+='<section class="solution"><h3>参考答案与解析</h3><div class="ans">'+esc(q.a)+'</div><p class="source small">'+esc(q.tags)+'　·　'+(courseSources[q.code] || esc(q.source))+'</p>'+marking(q,r)+'</section>';
+ h+='<div class="navigation">'+btn('prev','上一题','line',i===0)+btn('jump','答题卡','plain')+btn('next','下一题','strong',i===items.length-1)+'</div>';
+ node.innerHTML=h;
+ if(el('answer')){el('answer').value=r.v;if(r.reveal)el('answer').style.height=(el('answer').scrollHeight+5)+'px';}
+}
+function render(scroll=false){
+ selectItems();intro();card();progress();save();
+ if(scroll){
+  el('card').focus({preventScroll:true});
+  if(el('card').getBoundingClientRect().top<0||matchMedia('(max-width:710px)').matches)el('card').scrollIntoView({block:'start'});
+ }
+}
+function go(code){if(!code)return;s.last[s.mode]=code;hidden=false;render(true);}
+function mode(m){s.mode=m;hidden=false;setFilter(true);render();}
+function nextWhere(nodes,fn){
+ const i=nodes.indexOf(curr);
+ return [...nodes.slice(i+1),...nodes.slice(0,i+1)].find(fn);
+}
+function setScore(q,n){
+ const r=records()[q.code];r.score=n;
+ if(!review()){
+  if(n<(exam()?q.points:1))s.wrong[q.code]=true;
+  else if(n!=null){delete s.wrong[q.code];delete s.rev[q.code];}
+ }
+}
+function show(title,text,fn,label='确认'){
+ el('confirmtitle').textContent=title;el('confirmtext').textContent=text;
+ el('confirmok').textContent=label;el('cancel').hidden=!fn;
+ el('confirmok').onclick=()=>{el('confirm').close();if(fn)fn();};
+ el('confirm').showModal();
+}
+function submit(){
+ const n=allExam.filter(q=>!answered(q)).length;
+ show('提交整份模拟卷？',(n?'还有 '+n+' 题未作答，未答题将记 0 分并加入错题集。':'全卷已答完。')+'交卷后不能修改作答，仍可逐题调整自评分数。',()=>{
+  s.locked=true;
+  for(const q of allExam){
+   const r=rec(q);r.reveal=true;s.data[q.code]=r;
+   if(!r.v.trim()||single(q))setScore(q,Number(single(q)&&r.v===q.a[0])*q.points);
+  }
+  setFilter(true);hidden=false;s.last.M=pending()[0]?.code||firstCode('M');render();el('heading').scrollIntoView();
+ },'确认交卷');
+}
+function retry(){
+ delete records()[curr.code];hidden=false;render(true);
+}
+function remove(){
+ const i=items.indexOf(curr);
+ delete s.wrong[curr.code];delete s.rev[curr.code];
+ s.last.W=(items[i+1]||items[i-1])?.code||'';
+ setFilter();hidden=false;render(true);
+}
+function onInput(ev){
+ if(!curr||rec(curr).reveal||!(ev.target.id==='answer'||ev.target.name==='choice'))return;
+ records()[curr.code]={v:ev.target.value,reveal:false,score:null};
+ if(el('notice'))el('notice').textContent='';
+ save();progress();
+}
+el('card').addEventListener('input',onInput);
+el('card').addEventListener('change',ev=>{
+ if(ev.target.id==='score'){
+  setScore(curr,Number(ev.target.value));render();el('score').focus({preventScroll:true});
+ }
+});
+function check(){
+ if(!answered(curr)){el('notice').textContent=single(curr)?'请先选择一个选项。':'请先写下自己的答案，再核对解析。';return;}
+ const r=rec(curr);r.reveal=true;
+ if(single(curr))setScore(curr,Number(r.v===curr.a[0]));
+ hidden=false;render();
+ if(document.querySelector('.solution').getBoundingClientRect().top>innerHeight*.7)document.querySelector('.after').scrollIntoView({block:'start'});
+}
+function backup(){
+ const a=document.createElement('a');a.download=@@BACKUP@@;
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(s)],{type:'application/json'}));
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+}
+el('import').onchange=async ev=>{
+ const f=ev.target.files[0];if(!f)return;ev.target.value='';
+ try{
+  const data=validate(JSON.parse(await f.text()));
+  show('恢复导出的进度？','导入会替换当前专题、模拟卷、分章自测和错题记录。',()=>{s=data;keepOld=false;mode(s.mode);},'导入进度');
+ }catch{show('无法导入','请选择本课程同一版本导出的 JSON 进度文件。');}
+};
+el('picture').onclick=ev=>{
+ if(ev.target.tagName==='IMG')ev.target.classList.toggle('big');else el('picture').close();
+};
+document.addEventListener('click',ev=>{
+ const picture=ev.target.closest('.material .enlarge');
+ if(picture){
+  const a=picture.querySelector('img'),b=el('picture').querySelector('img');
+  b.src=a.src;b.alt=a.alt;b.classList.remove('big');el('picture').showModal();return;
+ }
+ const b=ev.target.closest('button');
+ if(!b||b.disabled)return;
+ if(b.dataset.mode)return mode(b.dataset.mode);
+ if(b.dataset.q)return go(b.dataset.q);
+ switch(b.id){
+  case 'outfile':backup();break;
+  case 'infile':el('import').click();break;
+  case 'cancel':el('confirm').close();break;
+  case 'clear':case 'nofilter':setFilter(true);hidden=false;render();break;
+  case 'practice':mode('T');break;
+  case 'jump':el('sheet').scrollIntoView();el('grid').querySelector('[aria-current=true]')?.focus({preventScroll:true});break;
+  case 'prev':case 'next':go(items[items.indexOf(curr)+(b.id==='prev'?-1:1)]?.code);break;
+  case 'nextempty':go(nextWhere(items,q=>!answered(q))?.code);break;
+  case 'check':check();break;
+  case 'hide':hidden=!hidden;card();break;
+  case 'retry':retry();break;
+  case 'remove':remove();break;
+  case 'master':case 'again':setScore(curr,Number(b.id==='master'));render();break;
+  case 'submit':submit();break;
+  case 'marknext':case 'pending':{
+    const q=nextWhere(allExam,q=>rec(q).score==null);
+    if(q){setFilter(true);go(q.code);}
+    break;
+  }
+  case 'reset':show('重新开始模拟卷？','本次模拟卷的作答和分数将清空。错题集和专题练习会保留。',()=>{
+   s.locked=false;
+   for(const q of allExam)delete s.data[q.code];
+   s.last.M=firstCode('M');mode('M');
+  },'重新开始');break;
+ }
+});
+for(const f of ['kind','chapter'])el(f).onchange=()=>{hidden=false;render();};
+function readRequest(){
+ const raw=location.hash.startsWith('#q=')?location.hash.slice(1):location.search;
+ return new URLSearchParams(raw).get('q');
+}
+window.addEventListener('hashchange',()=>{
+ const code=readRequest();
+ if(code&&bank.some(q=>q.code===code)){s.last[modeOf(code)]=code;mode(modeOf(code));}
+});
+const requested=readRequest();
+if(requested && bank.some(qu=>qu.code===requested)){
+ s.mode=modeOf(requested);s.last[s.mode]=requested;
+}
+mode(s.mode);
+</script>
+</body>
+</html>
+````
+
+### scripts/build_course.py
+
+````python
+"""Build/check the E.S-V reader, navigation and quiz in an existing delivery folder."""
+import argparse
+import json
+import re
+import sys
+import zipfile
+from collections import Counter
+from pathlib import Path
+from urllib.parse import quote, unquote
+from xml.etree import ElementTree as ET
+
+from audit_course import check_word
+from check_links import Reader
+from reader import (esc, figure, js, link, local, need, positive, refs, render_reader, seq,
+                    table, target, template, text)
+
+
+def load(file):
+    def unique(pairs):
+        value = dict(pairs)
+        need(len(value) == len(pairs), "输入有重复键")
+        return value
+    return json.loads(file.read_text("utf-8-sig"), object_pairs_hook=unique)
+
+
+def expected(ledger, plan):
+    """Check the author's independent record against learner-visible inputs."""
+    need(ledger["titles"] == plan["chapters"], "章名或顺序与材料清单不符")
+    need(ledger["terms"] == plan["terms"], "概念首次定义或定位与事先列出的术语不符")
+    need(ledger["figures"] == plan["figures"], "配图图题或顺序与清单不符")
+    actual = [s[0] for chapter in ledger["chapters"] for s in chapter]
+    need(actual == plan["sections"], "节次或顺序与原目录核对清单不符")
+    need(set(ledger["examples"]) == set(plan["examples"]), "例题与原题核对清单不一致")
+    for name, (given, asks, section, rows, _) in ledger["examples"].items():
+        record = plan["examples"][name]
+        need(section == record["section"], name + " 放错了章节")
+        need(rows == record.get("rows"), name + " 表格行列或数据与原题不符")
+        for fact in seq(record["facts"], name + "的原题条件"):
+            f = text(fact, name)
+            p = (r"(?<![\d.])" if f[0].isdigit() else "") + re.escape(f)
+            p += (r"(?!\d|\.\d)" if f[-1].isdigit() else "")
+            need(re.search(p, given), name + " 题面缺少 " + f)
+        checks = seq(record["asks"], name + "的原题设问")
+        need(len(checks) == len(asks) and all(text(t, name) in a for a, t in zip(asks, checks)),
+             name + " 小问缺漏、错序或无法与原题相认")
+    videos = [[v["name"], v["url"], ledger["anchors"][v["pos"]][2]] for v in ledger["videos"]]
+    need(videos == plan["videos"], "视频片名、地址或所在节与清单不符")
+
+
+def span(value):
+    m = re.fullmatch(r"([1-9]\d*)(?:[–—-]([1-9]\d*))?", str(value))
+    need(m, f"课件页段无效 {value}")
+    a, b = int(m[1]), int(m[2] or m[1])
+    need(a <= b, f"课件页段倒置 {value}")
+    return a, b
+
+
+def verify_document(folder, path):
+    name = local(folder, path)
+    doc = folder / unquote(name)
+    need(doc.suffix.lower() == ".docx", f"请提供可编辑 Word 文件 {name}")
+    with zipfile.ZipFile(doc) as archive:
+        need(archive.testzip() is None and "word/document.xml" in archive.namelist(),
+             "Word 文件有损坏 " + path)
+    return name
+
+
+def inspect_reader(content, folder):
+    parser = Reader()
+    parser.feed(content)
+    parser.close()
+    parser.flush()
+    book = parser.book
+    book.check(folder)
+    need(parser.active is None, "讲义有未关闭的链接")
+    need(not book.errors, "\n".join(book.errors[:10]))
+    return book
+
+
+def course_pages(data, folder, files, ledger):
+    """Construct every index and the exercise bank from the same stable IDs."""
+    key = data["id"]
+    need(re.fullmatch(r"[A-Za-z0-9][a-zA-Z0-9._-]{1,70}", key), "请指定课程和题库版本标识")
+    pages = data.get("pages", {})
+    numbers = pages.get("reader", {})
+    idx = pages.get("questions", {})
+    chapters, lectures = data["chapters"], data.get("lectures", [])
+    textbook = target(folder, data["textbook"]) if data.get("textbook") else ""
+    if textbook:
+        need("#" not in textbook, "教材文件地址单列，页码按节指定")
+    def lecture_ids(obj):
+        ids = obj.get("lectures", [])
+        need(all(positive(i, "讲次") <= len(lectures) for i in ids), "未找到对应课件")
+        return ids
+    def locate(pos):
+        need(pos in ledger["anchors"], "无讲义定位 " + pos)
+        b, label, sid = ledger["anchors"][pos]
+        need(b > 0 and sid in ledger["sections"], "必须指向正文中具体解释的位置 " + pos)
+        pg = numbers.get(pos, numbers.get(sid))
+        return b, label, pg, sid
+    def pdf_page(i, p):
+        need(positive(i, "课件号") <= len(lectures)
+             and positive(p, "页码") <= lectures[i-1]["pages"], f"课件或页码越界 {i} / {p}")
+    def optional(k):
+        return target(folder, data[k]) if data.get(k) else ""
+    ed = text(data["edition"], "本版依据")
+    d = dict(titles=[], topics={}, smap={}, toc={}, focus=[], lectureFocus=[], files={},
+             ct=[], slides={}, matrix=[], photo=[], ts=[], nqa={}, clips=ledger["videos"],
+             questions={}, questionRefs={}, questionTerms={}, special=[], terms=[], idx=idx,
+             append=ledger["appendix"], reader=files["reader"], textbook=textbook,
+             pics=local(folder, data["map"]["image"]), termfile=optional("termfile"), prior=optional("prior"),
+             docs=[files[k] for k in ("word", "workbook", "answers", "quiz")],
+             teacherNote=data.get("teacherNote", "按老师实际标记查找重点和对应讲次。"),
+             focusNote=data.get("focusNote", "可按教材章节筛选，再按讲义中的例题回顾推理过程。"),
+             slideNote=data.get("slideNote", "这里按实际授课内容编排。"), aliases=[],
+             missing=["", "本次未提供课件。", "本次没有老师标记的原件。", "",
+                      "本次没有已核实的视频。", "本次未记录需要订正的项目。", "暂无可对照的教师重点。", "未提供双语术语。"])
+    for a, b in data.get("aliases", []):
+        d["aliases"].append([text(a, "检索词").lower(), text(b, "同义词").lower()])
+    for i, lecture in enumerate(lectures, 1):
+        d["ct"].append(text(lecture["title"], "课件名"))
+        d["files"][i] = target(folder, lecture["file"])
+        need("#" not in d["files"][i], "课件地址单列，页码另填")
+        last = 0
+        rows = []
+        for part, topic in seq(lecture["spans"], "逐页主题"):
+            left, right = span(part)
+            need(left == last + 1, f"课件 {i} 页段有缺漏或重复，核对第 {last+1} 页")
+            rows.append([str(part), text(topic, "课件页主题")])
+            last = right
+        need(last == positive(lecture["pages"], "课件页数"), f"课件 {i} 末页与总数不符")
+        d["slides"][i] = rows
+        if lecture.get("focus"):
+            d["lectureFocus"].append(i)
+    book_pages = {}
+    for i, (chapter, sections) in enumerate(zip(chapters, ledger["chapters"], strict=True), 1):
+        d["titles"].append(chapter["title"])
+        d["topics"][i] = chapter.get("topic", chapter["opening"])
+        d["smap"][i] = lecture_ids(chapter)
+        if chapter.get("focus"):
+            d["focus"].append(i)
+        start, end = pages.get("chapters", {}).get(str(i), [None, None])
+        if start is not None:
+            need(positive(start, "讲义页") <= positive(end, "章末页"), "章节页码倒置")
+        rows = []
+        for sid, title, p in sections:
+            if p is not None:
+                positive(p, "教材页")
+            need(not textbook or p, title + " 未定位教材页")
+            book_pages[sid] = p
+            rows.append([title, numbers.get(sid), p, sid])
+        d["toc"][i] = [start, end, rows]
+    for n, p in numbers.items():
+        need(n in ledger["anchors"], "讲义页码缺少对应书签 " + n)
+        positive(p, "讲义定位页")
+    for j, photo in enumerate(data.get("photos", []), 1):
+        d["photo"].append([j, text(photo["title"], "老师标记"), lecture_ids(photo),
+                           target(folder, photo["file"]), photo.get("note", "")])
+    for j, term in enumerate(data.get("terms", []), 1):
+        b, _, page, _ = locate(term["pos"])
+        cite = refs(folder, [term["ref"]])[0] if term.get("ref") else None
+        need([term["cn"], term["pos"]] in ledger["terms"], "术语必须回到定义所在处 " + term["cn"])
+        d["terms"].append([j, text(term["cn"], "中文名称"), text(term["en"], "英文名称"),
+                           b, page, text(term["note"], "术语的具体含义"), cite, term["pos"]])
+    for c in data.get("corrections", []):
+        b, _, page, sid = locate(c["pos"])
+        i, p = c["slide"]
+        pdf_page(i, p)
+        op = c.get("page", book_pages.get(sid))
+        if op is not None:
+            positive(op, "订正的教材页")
+        d["special"].append([i, p, text(c["title"], "辨析主题"), text(c["why"], "依据与结论"),
+                             page, b, text(c["kind"], "辨析类型"), refs(folder, c.get("refs", [])),
+                             op, c.get("section", f"教材第 {b} 章"), c["pos"]])
+    s = sum(len(x) for x in ledger["chapters"])
+    d["scope"] = f"全课 {len(chapters)} 章 {s} 节。{data.get('scopeNote','')}"
+    return d, ed, locate, book_pages, lecture_ids, pdf_page
+
+
+def build(data, folder, plan=None, reader_only=False, preparing=False):
+    name = text(data["course"], "课程名")
+    raw = data.get("files", {})
+    files = {}
+    for k, default in (("reader", "01 单击阅读版.html"), ("nav", "00 学习导航.html"), ("quiz", "04 互动自测.html")):
+        if not reader_only or k == "reader":
+            file = raw.get(k, default)
+            need(re.fullmatch(r'[^\\/:*?"<>|#%]+\.html', file) and not file.startswith("."),
+                 k + " 必须为同一交付目录中的 HTML 文件名")
+            files[k] = quote(file)
+    doc_keys = ("word",) if reader_only and raw.get("word") else () if reader_only else ("word", "workbook", "answers")
+    for k in doc_keys:
+        f = raw[k]
+        need(re.fullmatch(r'[^\\/:*?"<>|#%]+\.docx', f, re.I) and not f.startswith("."),
+             k + " 必须为同一交付目录的 Word 文件名")
+        files[k] = quote(f) if preparing else verify_document(folder, f)
+    if not reader_only:
+        need(len({(folder / unquote(x)).resolve() for x in files.values()}) == len(files), "成品路径不可重复")
+    reader, ledger = render_reader(data, folder, files)
+    if plan is not None:
+        expected(ledger, plan)
+    out = {unquote(files["reader"]): reader}
+    if reader_only:
+        if not preparing:
+            inspect_reader(reader, folder)
+        return out
+    d, edition, locate, pages, lecture_ids, pdf_page = course_pages(data, folder, files, ledger)
+    bank, sources, modes, seen = [], {}, Counter(), set()
+    total = auto = 0
+    for j, q in enumerate(seq(data["questions"], "练习"), 1):
+        code, b = q["code"], positive(q["book"], "题目对应章")
+        need(re.fullmatch(r"(?:[TM]\d{2,}|\d{2,}-\d{2,})", code) and code not in seen, "无效或重复题号 " + code)
+        seen.add(code)
+        mode = "S" if "-" in code else code[0]
+        modes[mode] += 1
+        if mode == "S":
+            need(int(code.split("-")[0]) == b, code + " 章号不符")
+        tag, kind, stem, answer = [text(q[k], code + k) for k in ("tags", "kind", "q", "a")]
+        if kind == "单项选择":
+            options = stem.splitlines()[1:]
+            need(2 <= len(options) <= 4 and all(re.match(r"^" + "ABCD"[k] + r"[.．、]\s*\S", o)
+                 for k, o in enumerate(options)) and answer[0] in [x[0] for x in options]
+                 and len(answer) > 2, code + " 需要单行题干、顺序选项和带理由的答案")
+        points = q.get("points")
+        if mode == "M":
+            need(type(points) in (float, int) and 0 < points <= 1000 and float(points*2).is_integer(),
+                 code + " 需要可按半分计的正分值")
+            total += points
+            if kind == "单项选择":
+                auto += points
+        else:
+            need(points is None, code + " 分值仅用于模拟卷")
+        links = refs(folder, seq(q["refs"], code + " 出处"))
+        if q.get("term"):
+            need(positive(q["term"], "词表号") <= len(d["terms"]), code + " 不存在的词条")
+            d["questionTerms"][code] = q["term"]
+        pos = seq(q["positions"], code + " 讲义定位")
+        dests = [[p, locate(p)[1]] for p in pos]
+        need(any(locate(p)[0] == b for p in pos), code + " 没有指向主考章节")
+        d["questions"][code] = dests
+        d["questionRefs"][code] = links
+        source = "、".join(n for n, _ in links)
+        d["ts"].append([code, b, kind, tag, source])
+        material = ""
+        if q.get("table"):
+            material += table(q["table"])
+        if q.get("figure"):
+            pic = q["figure"]
+            need("read" not in pic and not pic.get("refs"), code + " 题图只呈现题设，读图推理和出处留给解析")
+            markup = figure(folder, dict(pic, read="题图"))
+            material += markup.split('<p class="explain">')[0]
+        bank.append(dict(id=j, material=material, code=code, book=str(b), kind=kind, q=stem, a=answer, tags=tag,
+                         source=source, points=points, lectures=lecture_ids(q)))
+        back = [link("回看讲义 · " + label, files["reader"] + "#" + anchor) for anchor, label in dests]
+        sources[code] = "　".join([link(*l) for l in links] + back)
+    need(all(modes[m] for m in "TMS"), "整套题库须包含专题、模拟和分章自测")
+    need(data["examTotal"] == total, "模拟卷总分与各题不一致")
+    for n, chapter in enumerate(data["chapters"], 1):
+        d["nqa"][n] = sum(1 for code, b, *_ in d["ts"] if b == n and "-" in code)
+    for code, page in d["idx"].items():
+        need(code in seen or (code.isdigit() and 1 <= int(code) <= len(data["chapters"])), "题册定位号错误")
+        need(len(page) == 2 and all(positive(x, "题册或解析页码") for x in page), code + " 页码缺失")
+    for m in data.get("matrix", []):
+        title = text(m["name"], "重点")
+        b, label, pg, sid = locate(m["pos"])
+        photos = m.get("photos", [])
+        need(all(positive(j, "照片号") <= len(d["photo"]) for j in photos), "无对应老师标记 " + title)
+        slides = []
+        for i, rg in m.get("slides", []):
+            start, end = span(rg)
+            pdf_page(i, end)
+            slides.append([i, start, str(rg)])
+        need(photos or slides, title + " 没有教师原始依据")
+        overlap = bool(photos and slides)
+        need(m.get("intersection", overlap) is overlap, title + " 教师与课件的交集标记不符")
+        if overlap:
+            related = [r for r in ledger["examples"].values() if r[2] == sid]
+            need(related and any(r[4] == m["pos"] for r in related),
+                 title + " 必须能直达完整示范所在处")
+            if b not in d["focus"]:
+                d["focus"].append(b)
+            for i, _, _ in slides:
+                if i not in d["lectureFocus"]:
+                    d["lectureFocus"].append(i)
+        codes = m.get("codes", [])
+        need(set(codes) <= seen, title + " 指向不存在的题号")
+        for code in codes:
+            need(any(locate(p)[3] == sid for p, _ in d["questions"][code]),
+                 title + " 的题号未指回对应的讲解 " + code)
+        need(codes or text(m.get("exempt"), "不出题的明确依据"), title)
+        d["matrix"].append(dict(name=title, pos=m["pos"], book=b, sec=label, page=pg, photo=photos, slides=slides,
+                                codes=codes, op=pages.get(sid), exempt=m.get("exempt", "")))
+    if plan is not None:
+        need(plan["codes"] == [x["code"] for x in bank], "题号与预期清单不符")
+        given_media = {q["code"]: {k:q[k] for k in ("table","figure") if q.get(k)}
+                       for q in data["questions"] if q.get("table") or q.get("figure")}
+        need(given_media == plan.get("questionMedia", {}), "练习题设的图表与清单不符")
+        need(set(plan["kinds"]) <= {x["kind"] for x in bank}, "题型与指定范围不符")
+        need(plan["lecturePages"] == [c["pages"] for c in data.get("lectures", [])], "课件数或实际页数与清单不同")
+        focus = [{k: m.get(k, []) for k in ("name", "pos", "photos", "slides", "codes")}
+                 for m in data.get("matrix", [])]
+        need(plan["focus"] == focus, "重点、原图、课件页、示范或题号与独立清单不一致")
+    d["matrix"].sort(key=lambda a: not (a["photo"] and a["slides"]))
+    d["focus"].sort()
+    d["lectureFocus"].sort()
+    out[unquote(files["quiz"])] = template("quiz", BANK=js(bank), SOURCES=js(sources), COURSE=esc(name),
+        T=modes["T"], M=modes["M"], S=modes["S"], TOTAL=total, AUTO=auto, MANUAL=total-auto,
+        KEY=js("ESV." + data["id"]), BACKUP=js(name + "自测进度.json"), NAV=esc(files["nav"]))
+    out[unquote(files["nav"])] = template("navigation", COURSE=esc(name), DATA=js(d),
+        EDITION=esc(edition), INTRO=esc(text(data["intro"], "导航导语")), MAP=esc(d["pics"]),
+        SOURCE_NOTE=esc(text(data["sourceNote"], "选材与核实说明")), WINDOW=re.sub("[^a-zA-Z0-9]", "", data["id"]))
+    return out
+
+
+def run():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", type=Path)
+    parser.add_argument("folder", type=Path, help="Directory for the final course, with its supporting files in place")
+    parser.add_argument("--plan", type=Path, help="Independent list of sections, example facts, questions, videos and focus")
+    parser.add_argument("--reader-only", action="store_true", help="Only the requested lesson, without quiz or navigation")
+    parser.add_argument("--check", action="store_true", help="Read only. Compare the saved files and check local links")
+    parser.add_argument("--word", action="store_true", help="Also render editable Word output from the shared course data")
+    parser.add_argument("--replace", action="store_true", help="Rebuild the named HTML outputs in a staging directory")
+    args = parser.parse_args()
+    folder = args.folder.resolve()
+    need(folder.is_dir(), "请先建立成品目录，准备好原图与资料")
+    need(not (args.replace and args.check), "检查时不写入文件")
+    data = load(args.source)
+    plan_path = args.plan or args.source.with_suffix(".plan.json")
+    plan = load(plan_path) if args.plan or plan_path.exists() else None
+    need(not args.check or plan is not None, "成品核对需要事先从指定原件整理的独立清单")
+    need(not (args.word and args.check), "--check 只复核已有成品，无需 --word")
+    if args.word:
+        need("word" in data.get("files", {}), "请指定讲义的 Word 文件名")
+    outputs = build(data, folder, plan, args.reader_only, preparing=args.word)
+    reader = next(iter(outputs.values()))
+    if args.word:
+        from make_word import word_pages
+        outputs.update(word_pages(data, folder, reader, args.reader_only))
+    for file, page in outputs.items():
+        dest = folder / file
+        need(not dest.is_symlink() and dest.resolve().parent == folder and dest.resolve() != args.source.resolve(),
+             "只写入指定目录中的普通成品文件")
+        if args.check:
+            need(dest.read_text("utf-8") == page, "成品与当前资料不一致 " + file)
+        else:
+            need(args.replace or not dest.exists(), "文件已存在，先在独立目录核对修改 " + file)
+    if not args.check:
+        for file, page in outputs.items():
+            (folder / file).write_bytes(page if isinstance(page, bytes) else page.encode("utf-8"))
+    book = inspect_reader(reader, folder)
+    if plan and plan.get("placements", {}).get("reader"):
+        book.placements(plan["placements"]["reader"])
+        need(not book.errors, "\n".join(book.errors[:10]))
+    check_word(data,folder,reader,args.reader_only,plan)
+    print(f"{1 if args.reader_only else 3} HTML，讲义含 {len(book.ids)} 个定位、{len(book.links)} 条链接。"
+          + ("已比对独立清单。" if plan else "未提供独立清单，未检查整项遗漏。")
+          + "须另查内容、版面、实际跳转及播放。")
+
+
+if __name__ == "__main__":
+    try:
+        run()
+    except ImportError as error:
+        sys.exit(f"Word 导出需要安装相应依赖，见成品模板使用与验证。{error}")
+    except (KeyError, TypeError, IndexError, ValueError, OSError, zipfile.BadZipFile, ET.ParseError) as error:
+        sys.exit(f"检查未通过 {error}")
+
+````
+
+### scripts/reader.py
+
+````python
+"""Render E.S-V's static lesson pages. No network requests or remote code."""
+import base64
+import html
+import json
+import mimetypes
+import re
+from pathlib import Path
+from urllib.parse import quote, unquote, urlsplit
+
+ASSETS = Path(__file__).resolve().parents[1] / "assets"
+SLOT = re.compile(r"@@([A-Z_]+)@@")
+
+
+def need(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def text(value, where):
+    need(isinstance(value, str) and value.strip() and not re.search(
+        r"@@[A-Z_]+@@|待补充|待填入|此处插入|如上例所示|详见原题|略去推导|答案略|^待定$|^TODO$", value
+    ), f"{where} 缺少内容或仍有占位文字")
+    return value.strip()
+
+
+def seq(items, where):
+    need(isinstance(items, list) and items, f"{where} 应为非空列表")
+    return items
+
+
+def positive(number, where):
+    need(type(number) is int and number > 0, f"{where} 必须为正整数")
+    return number
+
+
+def esc(value):
+    return html.escape(str(value), quote=True)
+
+
+def js(value):
+    """Escape HTML terminators even if supplied in an instructor's data."""
+    return (json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+            .replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+            .replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
+
+
+def template(name, **slots):
+    page = (ASSETS / (name + ".html")).read_text("utf-8")
+    need(set(SLOT.findall(page)) == set(slots), f"{name} 模板与输入不一致")
+    return SLOT.sub(lambda m: str(slots[m[1]]), page)
+
+
+def local(folder, path):
+    path = unquote(path).replace("\\", "/")
+    need(path and not path.startswith("/") and not re.match(r"^[A-Za-z]:", path)
+         and not re.search(r"[\x00-\x1f\x7f:]", path) and (folder / path).is_file(), f"本地资料不存在或路径不可移植 {path!r}")
+    return quote(path, safe="/-._~")
+
+
+def target(folder, value, web=False):
+    need(value == text(value, "链接"), "链接两端不可有空白")
+    need(not re.search(r"[\x00-\x1f\x7f\u200b\u00ad\ufeff]", value), "链接含控制字符")
+    dest = urlsplit(value)
+    if dest.scheme in ("https", "http"):
+        need(dest.hostname and not dest.username and not dest.password
+             and not re.search(r"[\s\\]", value) and value.startswith(("https://", "http://")),
+             f"网址有误 {value}")
+        _ = dest.port  # Reject a malformed or out-of-range port
+        return value
+    need(not web and not dest.netloc and not dest.scheme and not dest.query,
+         f"需要完整 HTTP(S) 原网址或可移植相对路径 {value}")
+    if not dest.path and dest.fragment:
+        return "#" + dest.fragment
+    if dest.fragment.startswith("page="):
+        need(re.fullmatch(r"page=[1-9]\d*", dest.fragment), f"页序有误 {value}")
+    return local(folder, dest.path) + ("#" + quote(unquote(dest.fragment), safe="=-._~") if dest.fragment else "")
+
+
+def link(label, url):
+    attr = '' if url.startswith("#") else ' target="_blank" rel="noopener noreferrer"'
+    return f'<a href="{esc(url)}"{attr}>{esc(label)}</a>'
+
+
+def refs(folder, items):
+    out = []
+    for x in items:
+        need(isinstance(x, list) and len(x) == 2, "每个来源都需要名称和地址")
+        out.append([text(x[0], "出处名称"), target(folder, x[1])])
+    return out
+
+
+def sources(folder, obj):
+    return "".join("　" + link(*r) for r in refs(folder, obj.get("refs", [])))
+
+
+def address(url):
+    return ('<span class="copyrow">' + link(url, url)
+            + '<button type="button" class="copy" aria-label="复制完整网址">复制网址</button></span>')
+
+
+def table(obj):
+    head = seq(obj["headers"], "表头")
+    rows = seq(obj["rows"], "表格内容")
+    need(all(isinstance(r, list) and len(r) == len(head) for r in rows), "表格行列数量不一致")
+    def cell(t, v):
+        need(isinstance(v, (int, float, str)) and str(v).strip(), "表格缺少内容，请说明空值含义")
+        a = ' scope="col"' if t == 'th' else ''
+        return f'<{t}{a}>{esc(v)}</{t}>'
+    many = ' class="many"' if len(head) >= 5 else ''
+    h = "".join(cell("th", v) for v in head)
+    r = "".join("<tr>" + "".join(cell("td", v) for v in row) + "</tr>" for row in rows)
+    caption = esc(text(obj["title"], "表格对象和单位"))
+    return (f'<div class="grid" tabindex="0" role="region" aria-label="{caption}，窄屏可左右滑动">'
+            f'<table{many}><caption>{caption}</caption><thead><tr>{h}</tr></thead><tbody>{r}</tbody></table></div>')
+
+
+def figure(folder, obj):
+    path = unquote(local(folder, obj["image"]))
+    file = folder / path
+    mime = mimetypes.guess_type(file.name)[0]
+    need(mime in ("image/png", "image/jpeg", "image/gif", "image/webp", "image/svg+xml")
+         and file.stat().st_size, f"缺少可显示的图像 {path}")
+    # Only local, author-selected images. No active SVG code is inserted into the DOM.
+    data = base64.b64encode(file.read_bytes()).decode("ascii")
+    alt, title, explain = (esc(text(obj[k], k)) for k in ("alt", "caption", "read"))
+    return (f'<figure><button type="button" class="enlarge" aria-label="放大配图 · {alt}">'
+            f'<img loading="lazy" alt="{alt}" src="data:{mime};base64,{data}"></button>'
+            f'<figcaption class="caption">{title}{sources(folder, obj)}</figcaption></figure>'
+            f'<p class="explain"><strong>读图　</strong>{explain}</p>')
+
+
+def example(folder, item, ledger, section):
+    """Keep all givens, figures and questions BEFORE any answer."""
+    name = text(item["example"], "示范题名")
+    given = text(item["given"], name + "的条件")
+    need(not re.search(r"见上题|数据见|已知同上|请翻到|同例\s*\d|见原图", given), name + " 题面仍依赖外部资料")
+    loc = sources(folder, item)
+    origin = text(item["origin"], name + "的出处或改编身份")
+    need(loc or item.get("demo") is True or item.get("printOnly") is True,
+         name + " 缺少原资料链接。纯纸质原件须写出书目和页码，自拟题标明教学示例")
+    if item.get("demo"):
+        need("示例" in origin or "自拟" in origin, name + " 应注明自拟或教学示例")
+    if item.get("printOnly"):
+        need(re.search(r"\d+\s*页|p\.\s*\d+", origin), name + " 缺少纸书页码")
+    parts = seq(item["parts"], name + "的设问")
+    questions = [text(a["ask"], name + "的小问") for a in parts]
+    need(len(set(questions)) == len(parts), name + " 的设问重复")
+    out = [f'<div class="example"><h3>{esc(name)}</h3><p class="note">{esc(origin)}{loc}</p>',
+           f'<p class="given">{esc(given)}</p>']
+    if "table" in item:
+        out.append(table(item["table"]))
+    if "figure" in item:
+        out.append(figure(folder, item["figure"]))
+    def prefix(j):
+        return f"（{j}）" if len(parts) > 1 else ""
+    for j, ask in enumerate(questions, 1):
+        out.append(f'<p class="ask"><strong>{prefix(j)}{esc(ask)}</strong></p>')
+    facts = html.unescape(re.sub(r"<[^>]*>", " ", "".join(out[1:len(out)-len(parts)])))
+    for j, answer in enumerate(parts, 1):
+        steps = seq(answer["steps"], name + "的推理")
+        why = esc(text(answer["why"], name + "的方法依据"))
+        out.append(f'<p class="reason"><strong>{prefix(j)}思路　</strong>{why}</p>')
+        out.extend(f'<p>{esc(text(step, name + "的推理步骤"))}</p>' for step in steps)
+        out.append(f'<p class="answer"><strong>结论　</strong>{esc(text(answer["answer"], name + "的结论"))}</p>')
+    change = esc(text(item["change"], name + "的条件变化和影响"))
+    out.append(f'<p class="change">{change}</p></div>')
+    need(name not in ledger, f"例题标题重复 {name}")
+    ledger[name] = (facts, questions, section, item.get("table", {}).get("rows"), item.get("id"))
+    return "\n".join(out)
+
+
+def render_reader(data, folder, files):
+    title = text(data["title"], "全课要回答的问题")
+    course = text(data["course"], "课程名")
+    full = bool(files.get("nav"))
+    out = [f'<div class="mark">{esc(course)}　 /　图解讲义</div><h1 class="hero">{esc(title)}</h1>']
+    out.append('<div class="readme">' + esc(text(data["guide"], "阅读提示")) + '</div>')
+    if "map" in data:
+        out.append(figure(folder, data["map"]))
+    else:
+        need(not full, "整门课必须有树状总图")
+    toc, chapters, anchors, examples, videos = [], [], {}, {}, []
+    terms, figures, sections = [], [], {}
+    positions = {}
+    if full:
+        for q in data["questions"]:
+            for p in q["positions"]:
+                positions.setdefault(p, []).append(q["code"])
+    actions = []
+    if full:
+        actions.append(link("导航", files["nav"]))
+    if files.get("word"):
+        actions.append(link("Word 版", files["word"]).replace("<a ", '<a class="wide" '))
+    def add_anchor(code, number, title, where):
+        need(re.fullmatch(r"[A-Za-z][\w.-]*", code, re.ASCII) and code not in anchors
+             and code not in {"top", "Videos", "rail", "viewer", "track", "chapterq", "size", "toggle", "mask", "tip"},
+             "定位名无效或重复 " + code)
+        anchors[code] = (number, title, where)
+    def render_block(block, b, section):
+        if isinstance(block, str):
+            return '<p>' + esc(text(block, section)) + '</p>'
+        need(isinstance(block, dict), "正文应为段落或内容对象")
+        kinds = [t for t in ("text", "term", "image", "example", "video", "table", "heading") if t in block]
+        if "example" in block and "table" in kinds:
+            kinds.remove("table")
+        need(len(kinds) == 1, f"{section} 一个位置应有一种明确的内容")
+        kind = kinds[0]
+        value = block[kind]
+        if kind == "image":
+            figures.append(block["caption"])
+            return figure(folder, block)
+        if kind == "example":
+            if "figure" in block:
+                figures.append(block["figure"]["caption"])
+            return example(folder, block, examples, section)
+        if kind == "table":
+            return table(value) + '<p class="explain">' + esc(text(block["read"], "读表说明")) + sources(folder, block) + '</p>'
+        value = text(value, kind)
+        if kind == "term":
+            need("id" in block, value + " 需要指向定义的独立位置")
+            terms.append([value, block["id"]])
+            definition = text(block["definition"], value + "的定义")
+            referent = text(block["referent"], value + "指向的具体对象")
+            return f'<p><strong>{esc(value)}</strong>　{esc(definition)}{esc(referent)}{sources(folder, block)}</p>'
+        if kind == "heading":
+            return '<h3>' + esc(value) + '</h3>'
+        if kind == "text":
+            return '<p>' + esc(value) + sources(folder, block) + '</p>'
+        url = target(folder, block["url"], web=True)
+        maker, version, tip = [text(block[k], k) for k in ("publisher", "version", "watch")]
+        need(value != url and ("原版" in version or "转载" in version or "译" in version), "标明原版、译版或转载并写出片名")
+        backup = refs(folder, [block["backup"]])[0] if block.get("backup") else None
+        if backup:
+            target(folder, backup[1], web=True)
+            need(backup[1] != url, "备用地址不能重复同一网址")
+        pos = "Video" + str(len(videos) + 1)
+        add_anchor(pos, b, value, section)
+        videos.append(dict(ch=b, name=value, url=url, maker=maker, kind=version, tip=tip, pos=pos, backup=backup))
+        fallback = ('<p class="webaddress portal">' + link(*backup) + '</p><p class="webaddress">' + address(backup[1]) + '</p>') if backup else ""
+        return (f'<p class="clip" id="{pos}"><strong>{esc(version)}　</strong>{link(value, url)}'
+                f'　{esc(maker)}。{esc(tip)}</p><p class="webaddress">{address(url)}</p>' + fallback)
+    for b, chapter in enumerate(seq(data["chapters"], "章节"), 1):
+        name = text(chapter["title"], "章名")
+        code = "Book" + str(b)
+        add_anchor(code, b, name, code)
+        toc.append(f'<a href="#{code}"><span class="ord">{b:02}</span><span>{esc(name)}</span></a>')
+        out.append(f'<section class="chapter" id="{code}"><h1>第 {b} 章　{esc(name)}</h1>')
+        out.append('<p>' + esc(text(chapter["opening"], name + "的承接与问题")) + '</p>')
+        if chapter.get("map"):
+            decision = chapter["map"]
+            if decision.get("requested") is not True:
+                items = {text(x, "同时辨认的概念") for x in decision.get("items", [])}
+                need(len(items) >= 4, name + " 章前图不满足四项同时辨认的条件")
+                for prop in ("difficulty", "benefit"):
+                    text(decision[prop], name + "的章前图判断")
+            out.append(figure(folder, decision))
+        titles = []
+        for j, section in enumerate(seq(chapter["sections"], name + "各节"), 1):
+            sid = section.get("id", f"Part{b}_{j}")
+            st = text(section["title"], "节名")
+            add_anchor(sid, b, st, sid)
+            titles.append((sid, st, section.get("page")))
+            out.append(f'<h2 id="{sid}">{esc(st)}</h2>')
+            out.append('<p>' + esc(text(section["opening"], st + "的问题情境")) + sources(folder, section) + '</p>')
+            section_keys = [sid]
+            for block in seq(section["body"], st + "的讲解"):
+                if isinstance(block, dict) and "id" in block:
+                    section_keys.append(block["id"])
+                    add_anchor(block["id"], b, block.get("example", block.get("term", st)), sid)
+                    out.append(f'<span class="anchor" id="{block["id"]}"></span>')
+                out.append(render_block(block, b, sid))
+            out.append('<p>' + esc(text(section["conclusion"], st + "的结论")) + '</p>')
+            sections[sid] = st
+            exercises = dict.fromkeys(c for k in section_keys for c in positions.get(k, []))
+            if exercises:
+                out.append('<p class="note practice">对应练习　' + '　'.join(
+                    link(c, files["quiz"] + "#q=" + quote(c)) for c in exercises) + '</p>')
+        chapters.append(titles)
+        out.append('<p>' + esc(text(chapter["close"], name + "的回扣和迁移")) + '</p>')
+        out.append('<p class="backbar">' + link("返回目录", "#top") +
+                   (link("学习导航", files["nav"]) if full else "") + '</p></section>')
+    appendix = []
+    if terms or videos or data.get("appendices"):
+        toc.append('<div class="railname">附录与索引</div>')
+    if terms:
+        add_anchor("Terms", 0, "术语索引", "Terms")
+        toc.append(link("术语索引", "#Terms"))
+        appendix.append(["术语索引", "Terms"])
+        out.append('<section class="chapter" id="Terms"><h1>术语索引</h1>')
+        for name, pos in terms:
+            _, _, sid = anchors[pos]
+            out.append('<p>' + link(name, '#' + pos) + '　' + esc(sections.get(sid, anchors[sid][1])) + '</p>')
+        out.append('<p class="backbar">' + link("返回目录", "#top") + '</p></section>')
+    if videos:
+        actions.insert(0, '<a href="#Videos">视频</a>')
+        toc.append('<a href="#Videos">学习视频与原始网址</a>')
+        appendix.append(["学习视频与原始网址", "Videos"])
+        out.append('<section class="chapter" id="Videos"><h1>学习视频与原始网址</h1>')
+        for v in videos:
+            out.append('<p>' + link('回到第 ' + str(v["ch"]) + ' 章', '#' + v["pos"]) + '　'
+                       + link(v["name"], v["url"]) + '　' + esc(v["maker"]) + " · " + esc(v["kind"])
+                       + '</p><p class="webaddress">' + address(v["url"]) + '</p>')
+        out.append('<p class="backbar">' + link("返回目录", "#top") + '</p></section>')
+    for entry in data.get("appendices", []):
+        code, name = entry["id"], text(entry["title"], "附录名")
+        add_anchor(code, 0, name, code)
+        appendix.append([name, code])
+        toc.append(link(name, "#" + code))
+        out.append(f'<section class="chapter" id="{code}"><h1>{esc(name)}</h1>')
+        for block in seq(entry["body"], name):
+            need(not isinstance(block, dict) or "video" not in block, "新视频必须先放在正文")
+            out.append(render_block(block, 0, code))
+        out.append('<p class="backbar">' + link("返回目录", "#top") + '</p></section>')
+    page = template("reader", COURSE=esc(course), TITLE=esc(title), TOP="全书导图" if "map" in data else "回到开头",
+                    ACTIONS="".join(actions), TOC="\n".join(toc), CONTENT="\n".join(out))
+    return page, dict(anchors=anchors, videos=videos, examples=examples, chapters=chapters, appendix=appendix,
+                      terms=terms, figures=figures, sections=sections,
+                      titles=[c["title"] for c in data["chapters"]])
+
+````
+
+### scripts/check_links.py
+
+````python
+"""Offline structural review for lesson links in a DOCX or static HTML file.
+
+Run from a trusted local delivery folder. The optional JSON plan lists expected
+placements. This script does not visit web sites, play media or assess teaching.
+"""
+import argparse
+import json
+import re
+import sys
+import zipfile
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree as ET
+
+W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+R = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
+
+
+def field_target(instruction):
+    cmd = re.match(r'^\s*HYPERLINK\b\s*(?:"([^"]+)"|([^\\\s"][^\s]*))?',
+                   instruction, re.I)
+    if not cmd:
+        return None
+    target = cmd.group(1) or cmd.group(2) or ""
+    anchor = re.search(r'\\l\s+(?:"([^"]+)"|([^\s]+))', instruction, re.I)
+    if anchor:
+        target += "#" + (anchor.group(1) or anchor.group(2))
+    return target
+
+
+class Book:
+    def __init__(self):
+        self.blocks = []
+        self.links = []
+        self.ids = set()
+        self.errors = []
+
+    def identifier(self, name):
+        if name and name in self.ids:
+            self.errors.append(f"duplicate destination {name!r}")
+        if name:
+            self.ids.add(name)
+
+    def block(self, text, items):
+        if text.strip() or items:
+            self.blocks.append(text)
+            self.links.extend((len(self.blocks), label, url) for label, url in items)
+
+    def check(self, folder):
+        for pos, label, url in self.links:
+            msg = f"block {pos}, {label[:60]!r}"
+            if not url or url == "#" or url != url.strip():
+                self.errors.append(f"{msg}: missing or malformed link target")
+                continue
+            if url.startswith("#"):
+                if unquote(url[1:]) not in self.ids:
+                    self.errors.append(f"{msg}: unknown destination {url!r}")
+                continue
+            dest = urlsplit(url)
+            if dest.scheme in ("http", "https"):
+                if not dest.hostname or re.search(r'[\s\u200b\u00ad\ufeff]', url):
+                    self.errors.append(f"{msg}: malformed web address {url!r}")
+                if label.strip().startswith(("https://","http://")) and label.strip() != url:
+                    self.errors.append(f"{msg}: displayed URL differs from target {url}")
+            elif dest.scheme in ("mailto", "tel"):
+                continue
+            else:
+                path = unquote(dest.path).replace("\\", "/")
+                if dest.scheme or dest.netloc or path.startswith("/") or re.match(r"^[A-Za-z]:", path):
+                    self.errors.append(f"{msg}: use a portable local path or HTTP(S) {url!r}")
+                elif not path or not (folder / path).is_file():
+                    self.errors.append(f"{msg}: missing local file {path!r}")
+        if not self.links:
+            self.errors.append("no links found in the body")
+
+    def own_row(self, pos, url):
+        return any(line.strip() in (url, url + "复制网址") for line in self.blocks[pos-1].splitlines())
+
+    def on_own_line(self, label, url):
+        return all(self.own_row(p, url) for p, t, u in self.links if t == label and u == url)
+
+    def adjacent_count(self, title, url, allowed=None):
+        """Only the next visible line qualifies. A title and URL on the same line fail."""
+        locations = {p for p, t, u in self.links if t == url == u and self.own_row(p, url)}
+        result = 0
+        for p, t, u in self.links:
+            if t.strip() != title or u != url or (allowed is not None and p not in allowed):
+                continue
+            current = self.blocks[p-1].splitlines()
+            inline = p in locations and any(title in a and b.strip() in (url, url + "复制网址")
+                                            for a, b in zip(current, current[1:]))
+            if inline or (p+1 in locations and self.blocks[p].strip() in (url, url + "复制网址")):
+                result += 1
+        return result
+
+    def placements(self, plan):
+        if not isinstance(plan, list) or not plan:
+            raise ValueError("plan must be a nonempty array")
+        for i, item in enumerate(plan, 1):
+            if not isinstance(item, dict) or item.get("kind") not in ("video", "source"):
+                raise ValueError(f"plan item {i}: kind must be video or source")
+            near, label, url = (item[k] for k in ("near", "label", "url"))
+            if any(not isinstance(v, str) or not v.strip() for v in (near, label, url)):
+                raise ValueError(f"plan item {i}: supply near, label and url")
+            tag = f"plan {i}, {label!r}"
+            pos = [j for j, block in enumerate(self.blocks, 1) if near in block]
+            if len(pos) != 1:
+                self.errors.append(f"{tag}: expected one context, found {len(pos)} for {near!r}")
+                continue
+            candidates = [(j, t, u) for j,t,u in self.links if abs(j - pos[0]) <= 3]
+            titles = [j for j,t,u in candidates if t.strip() == label and u == url]
+            if not titles:
+                self.errors.append(f"{tag}: no nearby linked label with target {url}")
+            if item["kind"] == "video":
+                if not url.startswith(("https://", "http://")) or label.strip() == url:
+                    self.errors.append(f"{tag}: give a distinct title and full HTTP(S) target")
+                if not self.adjacent_count(label, url, titles):
+                    self.errors.append(f"{tag}: missing adjacent copyable, linked full URL")
+
+
+def docx(file):
+    book = Book()
+    with zipfile.ZipFile(file) as z:
+        root = ET.fromstring(z.read("word/document.xml"))
+        name = "word/_rels/document.xml.rels"
+        refs = {}
+        if name in z.namelist():
+            for rel in ET.fromstring(z.read(name)):
+                if rel.get("Type","").endswith("/hyperlink") and rel.get("TargetMode") == "External":
+                    refs[rel.get("Id")] = rel.get("Target")
+    for marker in root.iter(W+"bookmarkStart"):
+        book.identifier(marker.get(W+"name"))
+    for paragraph in root.iter(W+"p"):
+        parts, items, fields = [], [], []
+
+        def walk(node):
+            tag = node.tag
+            if tag in (W+"del", W+"moveFrom", W+"p"):
+                return
+            if tag == W+"r" and node.find(W+"rPr/"+W+"vanish") is not None:
+                return
+            if tag == W+"t":
+                parts.append(node.text or "")
+            elif tag in (W+"br", W+"cr", W+"tab"):
+                parts.append("\t" if tag==W+"tab" else "\n")
+            elif tag == W+"instrText" and fields:
+                fields[-1][0] += node.text or ""
+            elif tag == W+"fldChar":
+                event = node.get(W+"fldCharType")
+                if event == "begin":
+                    fields.append(["", len(parts)])
+                elif event == "separate" and fields:
+                    fields[-1][1] = len(parts)
+                elif event == "end" and fields:
+                    code, start = fields.pop()
+                    target = field_target(code)
+                    if target is not None:
+                        items.append(("".join(parts[start:]), target))
+            else:
+                start = len(parts)
+                for child in node:
+                    walk(child)
+                if tag == W+"hyperlink":
+                    rid = node.get(R+"id")
+                    fragment = node.get(W+"anchor") or node.get(W+"docLocation")
+                    target = refs.get(rid, "")
+                    if fragment and (not rid or target):
+                        target += "#" + fragment
+                    items.append(("".join(parts[start:]), target))
+                elif tag == W+"fldSimple":
+                    target = field_target(node.get(W+"instr",""))
+                    if target is not None:
+                        items.append(("".join(parts[start:]), target))
+
+        for node in paragraph:
+            walk(node)
+        if any("HYPERLINK" in field[0].upper() for field in fields):
+            book.errors.append(f"unclosed hyperlink field near {''.join(parts)[:32]!r}")
+        book.block("".join(parts), items)
+    return book
+
+
+class Reader(HTMLParser):
+    ignored = {"head", "script", "style", "template", "noscript"}
+    blocks = set("p div h1 h2 h3 h4 h5 h6 article section nav aside header footer "
+                 "li blockquote tr td th figure figcaption summary details main".split())
+
+    def __init__(self):
+        super().__init__()
+        self.book = Book()
+        self.text = ""
+        self.links = []
+        self.skip = []
+        self.active = None
+
+    def flush(self):
+        if self.active is None:
+            self.book.block(self.text, self.links)
+            self.text, self.links = "", []
+
+    def handle_starttag(self, tag, attrs):
+        info = dict(attrs)
+        hidden = "hidden" in info or info.get("aria-hidden") == "true" or re.search(
+            r"(?:display\s*:\s*none|visibility\s*:\s*hidden)", info.get("style") or "", re.I)
+        if self.skip or tag in self.ignored or hidden:
+            if tag not in ("area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"):
+                self.skip.append(tag)
+            return
+        if tag in self.blocks:
+            self.flush()
+        if tag == "br":
+            self.text += "\n"
+        self.book.identifier(info.get("id"))
+        if tag == "a":
+            if info.get("name") != info.get("id"):
+                self.book.identifier(info.get("name"))
+            if "href" in info:
+                if self.active is not None:
+                    self.book.errors.append("nested hyperlink")
+                self.active = len(self.text), info["href"]
+
+    def handle_endtag(self, tag):
+        if self.skip:
+            if self.skip[-1] == tag:
+                self.skip.pop()
+            return
+        if tag == "a" and self.active is not None:
+            start, url = self.active
+            self.links.append((self.text[start:], url))
+            self.active = None
+        if tag in self.blocks:
+            self.flush()
+
+    def handle_data(self, text):
+        if not self.skip:
+            self.text += re.sub(r"[\r\n]+", " ", text)
+
+
+def read(file):
+    if file.suffix.lower() == ".docx":
+        return docx(file)
+    if file.suffix.lower() not in (".html", ".htm"):
+        raise ValueError("expected DOCX or static HTML")
+    reader = Reader()
+    reader.feed(file.read_text(encoding="utf-8-sig"))
+    reader.close()
+    if reader.active:
+        reader.book.errors.append("unclosed hyperlink")
+    reader.flush()
+    return reader.book
+
+
+def main():
+    args = argparse.ArgumentParser(description=__doc__)
+    args.add_argument("file", type=Path)
+    args.add_argument("--plan", type=Path, help="UTF-8 JSON array of kind, near, label, url")
+    options = args.parse_args()
+    book = read(options.file)
+    book.check(options.file.resolve().parent)
+    summary = f"{len(book.links)} links, {len(book.ids)} destinations"
+    if options.plan:
+        plan = json.loads(options.plan.read_text(encoding="utf-8-sig"))
+        book.placements(plan)
+        summary += f", {len(plan)} expected placements"
+    else:
+        summary += ", no placement plan supplied"
+    print(f"{summary}, {len(book.errors)} issues. Offline structure only.")
+    for error in book.errors:
+        print(error, file=sys.stderr)
+    return int(bool(book.errors))
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except (OSError, KeyError, ValueError, zipfile.BadZipFile, ET.ParseError) as ex:
+        print(f"Could not inspect: {ex}", file=sys.stderr)
+        sys.exit(2)
+````
+
+### scripts/audit_course.py
+
+````python
+"""Reopen saved teaching files. Compare their body content, links and question order."""
+from collections import Counter
+import re
+from urllib.parse import unquote
+from zipfile import ZipFile
+from xml.etree import ElementTree as ET
+
+from check_links import Reader, W, read
+from reader import need, target
+
+
+def compact(text):
+    return re.sub(r"\s+", "", text)
+
+
+def sequence(parts, book, label):
+    """Allow changes in pagination and wrapping, not dropped text, values or questions."""
+    actual = compact("".join(book.blocks))
+    start = 0
+    for block in parts:
+        key = compact(block)
+        if not key:
+            continue
+        place = actual.find(key, start)
+        need(place != -1, label + " 缺少、错序或改写了 " + block[:66])
+        start = place + len(key)
+
+
+def section_text(page):
+    area = page.split('<main id="top">', 1)[1].split('</main>', 1)[0]
+    # These two controls are unique to the screen, not part of the explanation.
+    area = re.sub(r'<p class="backbar">.*?</p>|<button type="button" class="copy"[^>]*>.*?</button>', '', area)
+    parser = Reader()
+    parser.feed(area)
+    parser.close()
+    parser.flush()
+    return parser.book, area.count("<img ")
+
+
+def check_word(data, folder, reader, only, plan):
+    """Verify all shared paragraphs, figure count, clickable sources and visible video URLs."""
+    for key in (("word",) if only else ("word", "workbook", "answers")):
+        if key not in data.get("files", {}) and only:
+            continue
+        path = folder / data["files"][key]
+        doc = read(path)
+        doc.check(folder)
+        if plan and key in plan.get("placements", {}):
+            doc.placements(plan["placements"][key])
+        need(not doc.errors, path.name + "\n" + "\n".join(doc.errors[:8]))
+        if key == "word":
+            src, images = section_text(reader)
+            sequence(src.blocks, doc, path.name)
+            with ZipFile(path) as file:
+                tree = ET.fromstring(file.read("word/document.xml"))
+            need(sum(1 for _ in tree.iter(W+"drawing")) >= images, "Word 讲义配图数少于阅读版")
+            def external(b):
+                return Counter((compact(t), unquote(u)) for _, t, u in b.links if not u.startswith("#"))
+            missing = external(src) - external(doc)
+            need(not missing, "Word 讲义缺少可点击的对应出处或完整原址 " + str(list(missing)[:3]))
+            for _, t, url in doc.links:
+                if t == url and url.startswith(("http://", "https://")):
+                    need(doc.on_own_line(t, url), "原网址必须单独一行 " + url)
+            for title, url, _ in (plan or {}).get("videos", []):
+                need(doc.adjacent_count(title, url) >= src.adjacent_count(title, url) > 0,
+                     "正文与附录中的片名和原网址必须逐处相邻 " + title)
+        else:
+            parts = []
+            actual = compact("".join(doc.blocks))
+            expected_links = Counter()
+            for q in data["questions"]:
+                parts.append(q["code"])
+                if q.get("table"):
+                    t = q["table"]
+                    parts.extend([t["title"], *map(str,t["headers"]), *(str(c) for row in t["rows"] for c in row)])
+                if q.get("figure"):
+                    parts.append(q["figure"]["caption"])
+                parts.append(q["q"])
+                if key == "answers":
+                    parts.append(q["a"])
+                    for label, url in q["refs"]:
+                        expected_links[(compact(label), unquote(target(folder, url)))] += 1
+                else:
+                    if len(compact(q["a"])) >= 6 and compact(q["a"]) not in compact(q["q"]):
+                        need(compact(q["a"]) not in actual, "题册泄露了解析 " + q["code"])
+            sequence(parts, doc, path.name)
+            with ZipFile(path) as file:
+                tree = ET.fromstring(file.read("word/document.xml"))
+            need(sum(1 for _ in tree.iter(W+"drawing")) >= sum(bool(q.get("figure")) for q in data["questions"]),
+                 path.name + " 缺少题图")
+            existing = Counter((compact(t), unquote(u)) for _, t, u in doc.links)
+            need(not expected_links - existing, "答案与解析缺少可点击的题目来源")
+
+````
+
+### scripts/make_word.py
+
+````python
+"""Optional editable DOCX outputs. Reuse the rendered paragraphs and the same question bank."""
+import base64
+from io import BytesIO
+import re
+from urllib.parse import quote
+
+from docx import Document
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
+from docx.shared import Cm, Pt, RGBColor
+from lxml import html
+
+from reader import figure, need, refs, table
+
+
+def node(tag, **fields):
+    value = OxmlElement("w:" + tag)
+    for k, v in fields.items():
+        value.set(qn("w:"+k), str(v))
+    return value
+
+
+def document(title):
+    doc = Document()
+    doc.core_properties.title = title
+    doc.core_properties.author = ""
+    doc.core_properties.comments = ""
+    s = doc.sections[0]
+    s.page_width, s.page_height = Cm(21), Cm(29.7)
+    s.top_margin, s.bottom_margin = Cm(2), Cm(1.9)
+    s.left_margin, s.right_margin = Cm(2.3), Cm(2.3)
+    for name, size, color in (("Normal",11.5,"17394C"),("Title",23,"113E48"),("Heading 1",18,"143F48"),
+                              ("Heading 2",15,"116860"),("Heading 3",13,"93531A"),("Caption",10,"435F68")):
+        style = doc.styles[name]
+        style.font.name, style.font.size = "Calibri", Pt(size)
+        style.font.color.rgb = RGBColor.from_string(color)
+        style.font.italic = False
+        style._element.rPr.rFonts.set(qn("w:eastAsia"),"微软雅黑" if name != "Normal" else "宋体")
+        style.paragraph_format.widow_control = True
+        style.paragraph_format.space_after = Pt(6)
+    normal = doc.styles["Normal"]
+    normal.paragraph_format.line_spacing = 1.4
+    head = s.header.paragraphs[0]
+    head.add_run(title).font.color.rgb = RGBColor.from_string("126760")
+    foot = s.footer.paragraphs[0]
+    foot.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    foot.add_run("第 ")
+    foot._p.append(node("fldSimple", instr="PAGE"))
+    foot.add_run(" 页")
+    return doc
+
+
+def hyperlink(p, caption, url, marks=None):
+    h = node("hyperlink")
+    if url.startswith("#"):
+        h.set(qn("w:anchor"), marks[url[1:]])
+    else:
+        rid = p.part.relate_to(url, RT.HYPERLINK, is_external=True)
+        h.set(qn("r:id"),rid)
+    run = p.add_run(caption)
+    run.font.color.rgb = RGBColor.from_string("006966")
+    run.font.underline = True
+    if caption.startswith(("http://", "https://")):
+        run.font.size = Pt(10)
+    h.append(run._r)
+    p._p.append(h)
+
+
+def bookmark(p, code, number):
+    first = 1 if p._p.pPr is not None else 0
+    p._p.insert(first, node("bookmarkStart",id=number,name=code))
+    p._p.append(node("bookmarkEnd",id=number))
+
+
+def insert_image(p, img):
+    data = base64.b64decode(img.attrib["src"].split(",", 1)[1])
+    if img.attrib["src"].startswith("data:image/svg"):
+        import pymupdf
+        with pymupdf.open("svg", data) as svg:
+            pg = svg[0]
+            data = pg.get_pixmap(matrix=pymupdf.Matrix(1900/pg.rect.width,1900/pg.rect.width)).tobytes()
+    if data[0:4] == b"RIFF" or data.startswith(b"GIF"):
+        from PIL import Image
+        png = BytesIO()
+        with Image.open(BytesIO(data)) as picture:
+            picture.save(png, "PNG")
+        data = png.getvalue()
+    drawing = p.add_run().add_picture(BytesIO(data),width=Cm(15.5))
+    if drawing.height > Cm(17):
+        drawing.width = round(drawing.width*Cm(17)/drawing.height)
+        drawing.height = Cm(17)
+    drawing._inline.docPr.set("descr", img.attrib["alt"])
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.keep_with_next = True
+
+
+def lesson(data, page):
+    """Map the same reader DOM to native headings, figures, tables, links and bookmarks."""
+    main = html.fromstring(page).get_element_by_id("top")
+    ids = {e.get("id"):i for i,e in enumerate(main.xpath("descendant-or-self::*[@id]"),1)}
+    names = {k:k if re.fullmatch(r"[A-Za-z]\w{0,39}",k,re.ASCII) else "EsvRef"+str(i) for k,i in ids.items()}
+    need(len(set(names.values()))==len(names),"Word 书签重名，请使用独立的短标识")
+    doc = document(data["course"]+"　图解讲义")
+    toc = [e for e in main if e.tag == "section"]
+    pending = []
+
+    def attach(p):
+        for key in pending:
+            bookmark(p,names[key],ids[key])
+        pending.clear()
+
+    def inline(p, e):
+        if e.text:
+            p.add_run(e.text)
+        for a in e:
+            if a.tag == "a":
+                hyperlink(p,a.text_content(),a.get("href"),names)
+            elif a.tag == "strong":
+                p.add_run(a.text_content()).bold = True
+            elif a.tag == "button":
+                pass
+            elif a.tag == "br":
+                p.add_run().add_break()
+            else:
+                inline(p, a)
+            if a.tail:
+                p.add_run(a.tail)
+
+    def render(e):
+        tag, kind = e.tag, e.get("class","")
+        if e.get("id"):
+            pending.append(e.get("id"))
+        if kind == "anchor":
+            return
+        if kind == "backbar":
+            p = doc.add_paragraph()
+            hyperlink(p,"返回目录","#top",names)
+            return
+        if tag == "section":
+            for child in e:
+                render(child)
+            return
+        if kind == "example":
+            for child in e:
+                render(child)
+            return
+        if tag == "figure":
+            p = doc.add_paragraph()
+            insert_image(p, e.find(".//img"))
+            attach(p)
+            p = doc.add_paragraph(style="Caption")
+            inline(p,e.find("figcaption"))
+            p.paragraph_format.keep_with_next = True
+            p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+            return
+        if kind == "grid":
+            tab = e.find("table")
+            p = doc.add_paragraph(tab.find("caption").text_content(),style="Caption")
+            p.paragraph_format.keep_with_next = True
+            attach(p)
+            rows = tab.xpath(".//tr")
+            t = doc.add_table(rows=0,cols=len(rows[0]))
+            t.style="Table Grid"
+            for ix, row in enumerate(rows):
+                r = t.add_row()
+                props = r._tr.get_or_add_trPr()
+                props.append(node("cantSplit"))
+                if ix == 0:
+                    props.append(node("tblHeader"))
+                for cell, val in zip(r.cells, row, strict=True):
+                    if ix == 0:
+                        cell._tc.get_or_add_tcPr().append(node("shd",fill="E4F1EE"))
+                    p = cell.paragraphs[0]
+                    run = p.add_run(val.text_content())
+                    run.bold = ix == 0
+                    run.font.size = Pt(10.5)
+                    p.paragraph_format.space_after=Pt(3)
+                    p.paragraph_format.space_before=Pt(3)
+            return
+        if tag in ("h1","h2","h3"):
+            p = doc.add_heading("",level=0 if kind=="hero" else int(tag[1]))
+            if tag=="h1" and re.fullmatch(r"Book\d+",e.getparent().get("id","")):
+                p.paragraph_format.page_break_before = True
+        else:
+            p = doc.add_paragraph()
+        inline(p,e)
+        attach(p)
+        if kind in ("mark","note","given","clip","ask","reason","practice"):
+            p.paragraph_format.keep_with_next = True
+        if kind in ("answer","change","explain","readme","webaddress","practice"):
+            p._p.get_or_add_pPr().append(node("shd",fill="F8F1E4" if kind=="change" else "EDF5F2"))
+        if kind == "webaddress":
+            p.paragraph_format.keep_together = True
+        if kind == "readme":
+            p = doc.add_paragraph()
+            p.add_run("目录　").bold=True
+            for item in toc:
+                hyperlink(p,item.find("h1").text_content(),"#"+item.get("id"),names)
+                p.add_run("　")
+            bookmark(p,names["top"],ids["top"])
+    for e in main:
+        render(e)
+    need(not pending, "存在未附到正文的 Word 书签")
+    return doc
+
+
+def question_media(doc, q, folder):
+    if q.get("table"):
+        tab = html.fromstring(table(q["table"])).find("table")
+        doc.add_paragraph(tab.find("caption").text_content(),style="Caption").paragraph_format.keep_with_next=True
+        rows = tab.xpath(".//tr")
+        t = doc.add_table(rows=0,cols=len(rows[0]))
+        t.style="Table Grid"
+        for i, row in enumerate(rows):
+            r=t.add_row()
+            props=r._tr.get_or_add_trPr()
+            props.append(node("cantSplit"))
+            if not i:
+                props.append(node("tblHeader"))
+            for cell, val in zip(r.cells,row,strict=True):
+                p=cell.paragraphs[0]
+                p.add_run(val.text_content()).bold=not i
+                p.paragraph_format.keep_with_next=True
+    if q.get("figure"):
+        pic=html.fromstring(figure(folder,dict(q["figure"],read="题图")))
+        insert_image(doc.add_paragraph(),pic.find(".//img"))
+        doc.add_paragraph(q["figure"]["caption"],style="Caption").paragraph_format.keep_with_next=True
+
+
+def exercises(data, folder, answers):
+    title = data["course"] + ("　答案与解析" if answers else "　题册")
+    doc = document(title)
+    doc.add_heading(title,0)
+    modes = {"T":"专题练习","M":"模拟卷","S":"分章自测"}
+    last = ""
+    reader = quote(data["files"].get("reader","01 单击阅读版.html"))
+    for i,q in enumerate(data["questions"],1):
+        code = q["code"]
+        group = "S" if "-" in code else code[0]
+        if group != last:
+            heading = doc.add_heading(modes[group]+(f'　{data["examTotal"]} 分' if group=="M" else ""),1)
+            if last:
+                heading.paragraph_format.page_break_before = True
+            last = group
+        p = doc.add_heading(code+"　"+q["kind"]+(f'　{q["points"]} 分' if group=="M" else ""),2)
+        bookmark(p,"Q"+code.replace("-","_"),i)
+        question_media(doc,q,folder)
+        for line in q["q"].splitlines():
+            p = doc.add_paragraph(line)
+            p.paragraph_format.keep_with_next = True
+        if answers:
+            p = doc.add_paragraph()
+            p.add_run("解析　").bold = True
+            p.add_run(q["a"])
+            p = doc.add_paragraph()
+            p.add_run("依据　")
+            for label,url in refs(folder,q["refs"]):
+                hyperlink(p,label,url)
+                p.add_run("　")
+            for j,pos in enumerate(q["positions"],1):
+                hyperlink(p,"回看讲义"+(str(j) if len(q["positions"])>1 else ""),reader+"#"+pos)
+                p.add_run("　")
+        else:
+            p = doc.add_paragraph()
+            p.add_run("作答　").font.color.rgb=RGBColor.from_string("527278")
+            p.paragraph_format.space_after = Pt(9 if q["kind"]=="单项选择" else 46)
+    if not answers:
+        p=doc.add_paragraph()
+        hyperlink(p,"作答完毕后打开答案与解析", quote(data["files"]["answers"]))
+    return doc
+
+
+def word_pages(data, folder, page, only):
+    outputs = {}
+    for key in (("word",) if only else ("word","workbook","answers")):
+        doc = lesson(data, page) if key == "word" else exercises(data, folder, key == "answers")
+        f = BytesIO()
+        doc.save(f)
+        outputs[data["files"][key]] = f.getvalue()
+    return outputs
+
+````
 
 ## License
 

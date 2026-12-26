@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN" data-esv="navigation"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@@COURSE@@ · 学习导航</title>
+<style>
+:root{--ink:#16364a;--muted:#526a76;--line:#d3e0df;--teal:#00685f;--accent:#87471d;--light:#ecf5f1}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f6f6f0;font:16px/1.7 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}header{background:#103c47;color:white;border-top:5px solid #d2a063}main,header section,footer{max-width:1140px;margin:auto;padding:24px 30px}header section{display:flex;align-items:center;gap:24px;justify-content:space-between}header div{max-width:680px;min-width:0;overflow-wrap:anywhere}h1{margin:4px 0 12px;font:700 clamp(28px,4vw,45px)/1.3 "Source Han Serif SC","STSong","SimSun",serif;letter-spacing:.04em}header p{color:#d8eae7;margin:4px 0 18px;font-size:15px}header small{letter-spacing:.16em;color:#e6c38f}a{color:var(--teal);text-underline-offset:.23em;text-decoration-thickness:.7px}a:hover{color:var(--accent)}button,select,input{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid var(--line);border-radius:7px;padding:7px 13px}input{cursor:text;min-width:100px;flex:1}a,button,summary,select,input{touch-action:manipulation}button:hover,summary:hover{background:var(--light)}header a{display:inline-block;color:white;border:1px solid #ffffff70;padding:6px 14px;margin:2px 6px 3px 0;border-radius:7px;text-decoration:none;font-size:15px}header a:first-of-type{background:#f0d3a2;color:#16364a;font-weight:700}header a:hover{background:#fff;color:#103c47}.map{text-align:center;display:block;width:180px;flex:0 0 auto;border:0;padding:0;margin:0;background:transparent!important;color:white!important}.map img{display:block;width:100%;max-height:168px;object-fit:contain;background:white;border-radius:4px;margin-bottom:3px}.map:hover{text-decoration:underline}nav,.flex,.links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav button{font-size:16px;font-weight:600;background:transparent;border-color:transparent;border-bottom:2px solid transparent;border-radius:0;padding:8px 14px}nav{border-bottom:1px solid #ced9d8;margin-bottom:18px}button.active{border-bottom-color:var(--teal);color:var(--teal);background:#e3eee9}.hint{font-size:14px;color:var(--muted);margin:10px 0 14px}.legend{font-size:14px;border-left:3px solid #d4995c;background:#f7efe2;padding:11px 16px;margin-bottom:18px;color:#533d28}.legend a{padding:0 4px}details,article{margin:10px 0;background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden}summary{cursor:pointer;padding:14px 18px;font-size:17px}summary::marker{color:#47786c;font-size:.86em}summary strong{margin-left:6px}summary .note{font-size:14px;margin-left:12px;color:var(--muted)}summary em,.badge{font-size:13px;background:#f9eddc;color:var(--accent);border-radius:4px;padding:3px 7px;margin-left:8px;white-space:nowrap;font-style:normal}details[open] summary{border-bottom:1px solid var(--line);background:var(--light)}article,details section{padding:14px 22px}h2{font-size:20px;margin:20px 0 7px}h3{font-size:17px;margin:0 0 6px}p{margin:5px 0 9px}.links{gap:10px 20px;margin:8px 0;font-size:15px}.links button,button.go{padding:4px 10px;color:var(--teal);font-size:14px}aside{color:var(--muted);font-size:14px}table{border-collapse:collapse;font-size:15px;width:100%;margin:10px 0 14px;text-align:left}td,th{border-bottom:1px solid #e3eae7;vertical-align:top;padding:8px 12px}th{background:#f3f7f5;font-weight:600;color:#476368}td:first-child{min-width:92px}td a{display:inline-block}tr:last-child td{border-bottom:none}tr:hover td{background:#fbf9f2}#count{margin:12px 0 0;font-size:14px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr));gap:12px;margin-top:16px}.grid article{margin:0;overflow-wrap:anywhere}.num{color:#947346;font-size:14px;letter-spacing:.04em}.right{float:right}.url{word-break:break-all;line-height:1.55;font-size:13px;display:block;margin-top:9px}.bq{background:#edf5f3;color:var(--teal);font-weight:600;padding:3px 9px;margin:2px 6px 2px 0;font-size:14px;border-radius:5px;display:inline-block;text-decoration:none}.bq:hover{background:#dcece6}footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line)}:focus-visible{outline:3px solid #cc8c42;outline-offset:2px}
+@media(max-width:740px){header section,main,footer{padding:16px 14px}header section{display:block}.map{width:auto;display:flex;gap:12px;align-items:center;margin-top:14px;font-size:14px}.map img{width:78px;height:58px;margin-bottom:0}.flex{gap:7px}.flex input{flex-basis:100%;width:100%}select{max-width:72%;font-size:14px}nav{gap:0}nav button{padding:7px 8px;font-size:15px}summary{padding:12px;font-size:16px}summary .note{display:block;margin:5px 0 0 20px}article,details section{padding:13px}td,th{font-size:14px;padding:7px 5px;overflow-wrap:anywhere}td:first-child{min-width:60px}.right{float:none}a{overflow-wrap:anywhere}.links{gap:7px 13px}header a{padding:5px 10px}button{font-size:14px}}
+nav button{padding:8px 10px}
+.item{padding:16px 0;border-top:1px solid #e1e8e5}
+.item:first-child{border-top:none;padding-top:0}
+.item .links{gap:6px 14px;margin:9px 0;font-size:14px}
+.pair,.bar2,.work{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px}
+.pair{justify-content:space-between}.pair h3{margin:2px 0 5px}
+.slim{font-size:14px;color:var(--muted)}
+.slim b{color:var(--teal)}.qmini{display:inline-flex;align-items:center;background:#f2f6f5;gap:1px;padding:1px 8px 1px 0;border-radius:6px;font-size:12px;color:var(--muted)}
+.bar2{margin:12px 0}.bar2 button{font-size:14px}
+.termname{font-weight:700;font-size:18px;line-height:1.55;margin-top:6px}
+.termalt{font-weight:500;color:var(--teal);font-size:17px;margin:5px 0}
+.term p{font-size:14px;color:var(--muted)}.term .links{font-size:14px}
+.term details[open]{background:#f7f9f6}.term details summary{font-size:14px;color:var(--teal);padding:7px 10px}
+.term details section{padding:3px 10px 11px}
+.leg,.links,.go{overflow-wrap:anywhere}
+@media(max-width:740px){nav{display:grid;grid-template-columns:repeat(4,1fr)}nav button{font-size:14px;padding:7px 1px}.bar2{gap:5px}.bar2 button{font-size:13px;padding:6px 7px}.item .links{gap:6px 12px}.work{gap:6px}.termname{font-size:17px}}
+@media(max-width:425px){nav{grid-template-columns:repeat(2,1fr)}}
+.read{color:#055c61;font-weight:650;text-underline-offset:3px;text-decoration:underline;text-decoration-color:#70aaa4}.read:focus-visible, a:focus-visible{outline:3px solid #bc7519;outline-offset:4px}#files a:first-child{background:#f3d899;color:#173743;border-color:#f3d899}.slim .read{white-space:nowrap}.links a.read{white-space:normal;overflow-wrap:anywhere}.url{font-size:14px;line-height:1.5;overflow-wrap:anywhere;word-break:break-word;user-select:all}.clip p{margin:7px 0}.clip .links{margin-top:12px}header section>div{min-width:0}h1,article,.hint,.legend,summary{overflow-wrap:anywhere}
+@media(max-width:360px){.flex select{min-width:0;max-width:66%}.qmini{flex-wrap:wrap}}
+</style></head><body>
+<header><section><div><small>@@EDITION@@　 /　课程复习</small><h1>@@COURSE@@学习导航</h1><p>@@INTRO@@</p><div id="files"></div></div><a class="map" href="@@MAP@@" target="_blank" rel="noopener"><img src="@@MAP@@" alt="全书树状导图">放大查看全书导图 ↗</a></section></header>
+<main>
+<nav id="tabs"></nav><div class="flex" id="bar"><input id="search" type="search" aria-label="搜索主题" placeholder="在本栏搜索主题"><select id="pick" aria-label="选择章节"></select><button id="reset">重置</button></div>
+<div id="count" role="status"></div><div id="help"></div><div id="rows"></div></main>
+<footer>
+<details><summary>讲义的编排和选材依据</summary><section>
+<h3>教材、课件与复习范围</h3>
+<p id="scope"></p>
+<h3>什么情况下需要章前导图</h3>
+<p>同一问题至少要同时区分四项知识，概念容易混淆或散落多节，且现有图表还未理清层次时，才加章前导图。流程图只用于有先后或条件关系的推理。</p>
+<h3>原始材料与补充阅读</h3>
+<p>@@SOURCE_NOTE@@</p>
+</section></details>
+教材与课件均按文件页序定位。纸书页码有差异时，依据资料旁的标注查找。请保留原来的文件夹结构。<p id="old"></p></footer>
+<script>
+const D=@@DATA@@;
+const el=id=>document.getElementById(id), E=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const link=(p,t,c='')=>'<a target="_blank" rel="noopener" href="'+E(p)+'" class="'+c+'">'+E(t)+'</a>';
+const read=(pos,t)=>'<a target="ESVRead@@WINDOW@@" href="'+E(D.reader+'#'+pos)+'" class="read">'+E(t)+'</a>';
+const go=(b,id,t)=>'<button class="go" data-g="'+b+'" data-v="'+E(id)+'">'+E(t)+'</button>';
+const pdf=(n,p=1)=>D.files[n]+'#page='+p;
+const books=D.titles.map((_,i)=>i+1),courses=D.ct.map((_,i)=>i+1),main=D.focus,key=D.lectureFocus;
+const pg=(p,txt='读讲义')=>p?'讲义第 '+p+' 页':txt;
+const locate=c=>D.idx[c]?'　·　题册第 '+D.idx[c][0]+' 页　·　解析第 '+D.idx[c][1]+' 页':'';
+const bookLink=(p,t='')=>p&&D.textbook?link(D.textbook+'#page='+p,(t?t+' ':'')+'第 '+p+' 页'):E(t||'见本节出处');
+const nav=['教材与讲义','课件逐页查找','老师重点','题号与解析','视频原址','订正与辨析','重点对照','英汉互译'];
+const order=[0,6,2,1,3,7,4,5];
+const tbook=n=>'教材第'+n+'章',tc=n=>'课件第'+n+'章',strong=n=>main.includes(n)?'<em>重点</em>':'';
+const qs=(code)=>'<a class="bq" target="ESVQuiz@@WINDOW@@" href="'+E(D.docs[3])+'#q='+code+'">'+code+'</a>';
+const tips=s=>'<p class="hint">'+s+'</p>',note=s=>'<div class="legend">'+s+'</div>',row=(a,b)=>'<tr><td>'+a+'</td><td>'+b+'</td></tr>';
+const section=(title,sub,body,on=false)=>'<details'+(on?' open':'')+'><summary><strong>'+title+'</strong><span class="note">'+sub+'</span></summary><section>'+body+'</section></details>';
+const grid=a=>'<div class="grid">'+a.join('')+'</div>';
+const lectures=n=>D.smap[n],chapters=i=>books.filter(b=>lectures(b).includes(i));
+const jump=n=>go(0,n,tbook(n)+' '+D.titles[n-1]),cl=i=>go(1,i,tc(i)+' '+D.ct[i-1]);
+const tags=code=>D.ts.filter(u=>u[1]===code);
+const queryLink=(code,b,kind,tag,src)=>{
+ const related=D.matrix.some(x=>x.codes.includes(code));
+ return '<article><h3>'+qs(code)+' '+E(tag)+'</h3><aside>'+E(kind)+'　'+tbook(b)+locate(code)+'</aside><div class="links">'+srcLinks(src,b,code)+D.questions[code].map(([pos,t])=>read(pos,'回看讲义 · '+t)).join('')+(related?'<button class="go" data-key="'+code+'">对应重点</button>':'')+'</div></article>'
+};
+el('files').innerHTML=[link(D.reader,'单击阅读版'),link(D.pics,'全书导图'),...D.docs.map((p,i)=>i===3?'<a href="'+E(p)+'" target="ESVQuiz@@WINDOW@@">互动自测</a>':link(p,['Word 讲义','题册','答案与解析'][i]))].join('');
+el('old').innerHTML=D.prior?link(D.prior,'原始核对记录'):'';el('scope').textContent=D.scope;
+let view=0,wordMode='all';
+const wordTab=(key,txt)=>'<button type="button" data-word="'+key+'" aria-pressed="'+(wordMode===key)+'" class="'+(wordMode===key?'active':'')+'">'+txt+'</button>';
+const workLinks=(r)=>r.codes.map(k=>'<span class="qmini">'+qs(k)+'<span>'+locate(k)+'</span></span>').join('');
+const mPhoto=j=>link(D.photo[j-1][3],'照片 '+String(j).padStart(2,'0'));
+
+const labels=()=>'<div class="bar2">'+wordTab('all','中英对照')+wordTab('en','看中文，写英文')+wordTab('cn','看英文，写中文')+'</div>';
+const liveTerm=(i,cn,en,b,pg,detail,cite,pos)=>{
+ const more=(detail?'<p>'+E(detail)+'</p>':'')+'<div class="links">'+read(pos,tbook(b)+' · '+(pg?'讲义第 '+pg+' 页':'读讲义'))+(cite?link(cite[1],cite[0]+' ↗'):'')+'</div>';
+ const item=(a,b)=>'<div class="termname">'+E(a)+'</div><div class="termalt">'+E(b)+'</div>';
+ let card=wordMode==='all'?item(cn,en)+more:'<div class="termname">'+E(wordMode==='cn'?en:cn)+'</div><details><summary>核对译法</summary><section><div class="termalt">'+E(wordMode==='cn'?cn:en)+'</div>'+more+'</section></details>';
+ return '<article class="term"><span class="num">词表 '+String(i).padStart(2,'0')+'</span>'+card+'</article>';
+};
+function photosJump(x){tab(6);el('search').value='照片'+x;draw();el('tabs').scrollIntoView({block:'start'});}
+function setQJump(x){tab(6);el('search').value=x;draw();el('tabs').scrollIntoView({block:'start'});}
+function goLookup(num,txt){return '<button class="go" data-photo="'+num+'">'+txt+'</button>';}
+function srcLinks(s,b,code){
+ const t=D.questionTerms[code];return D.questionRefs[code].map(([label,u])=>link(u,label)).join('')+(t?'<button class="go" data-term="'+t+'">词表第 '+t+' 项</button>':'');
+}
+
+function tab(i,val=''){
+ view=i;el('search').value='';el('tabs').innerHTML=order.map(j=>'<button data-tab="'+j+'" class="'+(j===i?'active':'')+'" aria-pressed="'+(j===i)+'">'+nav[j]+'</button>').join('');
+ const c=i===1||i===2||i===5,arr=c?courses:books;
+ el('pick').innerHTML='<option value="">全部'+(c?'课件':'教材')+'章节</option>'+((c?key:main).length?'<option value="key">只看重点章</option>':'')+arr.map(n=>'<option value="'+n+'">'+(c?tc(n):tbook(n))+'　'+E(c?D.ct[n-1]:D.titles[n-1])+'</option>').join('');
+ el('pick').value=val;el('bar').hidden=false;el('bar').style.display='flex';if(i===7)wordMode='all';
+ el('search').placeholder=['搜节名、课件章号、题号或主题','搜本栏课件主题或页码','搜照片编号或主题','搜题号、题型或考点','搜讲次、主题或学校','搜图表、术语或课件页码','搜知识点、题号或复习照片编号','搜中文、英文或词表序号'][i];
+ draw()
+}
+function draw(){
+ const q=el('search').value.trim().toLowerCase().replaceAll(' ',''),v=el('pick').value;
+ const norm=s=>D.aliases.reduce((v,[from,to])=>v.replaceAll(from,to),String(s).toLowerCase().replace(/[－—–]/g,'-').replace(/\s/g,''));
+ const hit=(...a)=>!q||norm(a.join(' ')).includes(norm(q)),pass=(n,c=false)=>!v||(v==='key'?(c?key:main).includes(n):+v===n);
+ let a=[],n=0,help='',out='',unit='';
+ if(view===0){
+  help=note('展开章名，点讲义定位到正文，点教材页码看原书。'+go(6,main.length?'key':'','查看重点对照')+go(7,'','复习英汉术语'))+(D.append.length?tips('讲义附录　'+D.append.map(([title,id])=>read(id,title)).join('　')):'');
+  for(const b of books){
+   const [p,end,subs]=D.toc[b],qu=tags(b),ls=lectures(b),ts=D.titles[b-1],mv=D.clips.filter(x=>x.ch===b);
+   if(!pass(b)||!hit(tbook(b),ts,D.topics[b],subs.map(x=>x[0]),ls.map(tc),qu.map(x=>x[0]+x[3]),mv.map(x=>x.name)))continue;
+   let inner='<h3>'+E(D.topics[b])+'</h3><div class="links">'+ls.map(cl).join('')+'</div>';
+   inner+='<table><thead><tr><th>教材节名</th><th>教材原页</th><th>讲义位置</th></tr></thead><tbody>'+subs.map(([t,w,o,id])=>'<tr><td>'+E(t)+'</td><td>'+bookLink(o)+'</td><td>'+read(id,pg(w,'读本节'))+'</td></tr>').join('')+'</tbody></table>';
+   inner+='<div class="links">'+read('Book'+b,'阅读本章讲义')+(mv.length?go(4,b,'本章视频'):'' )+go(3,b,'本章自测与解析')+(D.matrix.some(r=>r.book===b)?go(6,b,'本章重点对照'):'')+(D.terms.some(r=>r[3]===b)?go(7,b,'本章英汉互译'):'')+'</div>';
+   inner+='<aside>分章自测 '+D.nqa[b]+' 题'+locate(b)+'</aside>';
+   for(const [t,label] of [['T','专题'],['M','模拟'],['S','自测']]){const group=qu.filter(u=>t==='S'?u[0].includes('-'):u[0][0]===t);if(group.length)inner+='<p><b>'+label+'</b>　'+group.map(u=>qs(u[0])).join('')+'</p>';}
+   a.push(section('第'+b+'章　'+E(ts)+strong(b),(p&&end?'讲义 '+p+'–'+end+' 页　·　':'')+(ls.length?'课件第 '+ls.join('、')+' 章':'教材补充'),inner,!!q||!!v&&v!=='key'));
+   n+=subs.length
+  }
+  unit=a.length+' 章 · '+n+' 节';out=a.join('')
+ }else if(view===1){
+  help=note(E(D.slideNote))+tips('选择课件后可按页码定位。输入页码可直达该页，平时点击页段打开起始页。若阅读器从封面打开，请按标出的页序跳转。');
+  for(const i of courses){
+   if(!pass(i,true))continue;
+   let pp=0;const rows=D.slides[i].filter(([rg,t])=>{
+     const nums=rg.match(/\d+/g).map(Number),end=nums[nums.length-1];
+     let ok=/^\d+$/.test(q)?Number(q)>=nums[0]&&Number(q)<=end:hit(tc(i),D.ct[i-1],t);
+     if(ok)pp+=end-nums[0]+1;return ok});
+   if(!rows.length)continue;n+=pp;
+   let b='<div class="links">'+chapters(i).map(jump).join('')+'</div>'+tips(link(pdf(i),decodeURIComponent(D.files[i].split('/').pop())))+'<table><tr><th>课件页</th><th>本页或本组主题</th></tr>'+rows.map(([rg,t])=>row(link(pdf(i,/^\d+$/.test(q)?Number(q):parseInt(rg)),rg),E(t))).join('')+'</table>';
+   a.push(section(tc(i)+'　'+E(D.ct[i-1])+(key.includes(i)?'<em>重点</em>':''),pp+' 页　·　对应教材第 '+chapters(i).join('、')+' 章',b,!!q||!!v&&v!=='key'))
+  }unit=a.length+' 章 · '+n+' 页';out=a.join('')
+ }else if(view===2){
+  help=note(E(D.teacherNote))+tips('点击标题查看老师的原始标记，点对应重点可回到相关知识点。');
+  for(const [j,t,cs,url,h] of D.photo){
+   const num=String(j).padStart(2,'0');if(v&&cs.length&&!cs.some(i=>pass(i,true))||!hit(num,t,h,cs.map(tc)))continue;
+   const matches=D.matrix.filter(r=>r.photo.includes(j)).length;a.push('<article><span class="num">照片 '+num+'</span><h3>'+link(url,t+' ↗')+'</h3><p>'+E(h)+'</p><div class="links">'+(cs.length&&cs.length<courses.length?cs.map(i=>go(1,i,tc(i))).join(''):'全课范围')+'</div><div class="links">'+(matches?goLookup(num,'查看 '+matches+' 条对应重点'):'')+'</div></article>')
+  }unit=a.length+' 张原图';out=grid(a)
+ }else if(view===3){
+  help=tips('点击题号进入互动自测，点击“回看讲义”直接定位解题依据。模拟卷交卷后再看解析。单项选择自动判分，其他题对照解析自评。换设备前请导出进度。');
+  a=D.ts.filter(r=>pass(r[1])&&hit(...r,r[0].includes('-')?'分章自测':r[0][0]==='M'?'模拟卷':'专题练习',tbook(r[1]),D.titles[r[1]-1]));
+  unit=a.length+' 道题 · 题册和解析均可按题号定位';
+  out=a.map(x=>queryLink(...x)).join('');
+ }else if(view===4){
+  help=note('标题和下方的网址都可以点击。也可以复制完整网址，在浏览器中打开。原版与转载分别标明。');
+  for(const {ch:b,name:t,maker:org,url,tip:why,kind,pos,backup} of D.clips)if(pass(b)&&hit(t,org,url,why,kind,tbook(b),D.titles[b-1],lectures(b).map(tc),lectures(b).map(i=>D.ct[i-1])))a.push('<article class="clip"><span class="num">'+tbook(b)+'　·　'+E(kind)+'</span><h3>'+link(url,t+' ↗')+'</h3><aside>'+E(org)+'</aside><p>'+E(why)+'</p>'+link(url,url,'url')+'<div class="links">'+read(pos,'回到本节讲解')+(backup?link(backup[1],backup[0])+link(backup[1],backup[1],'url'):'')+'</div></article>');
+  out=grid(a);unit=a.length+' 个视频';
+ }else if(view===5){
+  help=note('先核对课件原页，再看讲义中的解释和教材依据。注意区分原始记录、复算结果、取值精度和适用条件。');
+  for(const [i,p,t,why,pp,b,kind,refs,op,sectionName,pos] of D.special){
+   if(!pass(i,true)||!hit(tc(i)+'第'+p+'页',t,why,kind,tbook(b)))continue;
+   a.push('<article><span class="num">'+E(kind)+'　·　'+tc(i)+'第 '+p+' 页</span><h3>'+E(t)+'</h3><p>'+E(why)+'</p><div class="links">'+link(pdf(i,p),'课件原页')+read(pos,pg(pp))+bookLink(op,sectionName)+refs.map(([t,u])=>link(u,t+' ↗')).join('')+'</div></article>');
+  }
+  out=a.join('');unit=a.length+' 处订正与辨析';
+ }else if(view===6){
+  const specific=q.match(/^照片0*(\d+)$/);
+  help=note('按知识点对照，共 '+D.matrix.length+' 条，优先显示老师强调的章节。点照片看原图，点页码核对课件，点题号进入自测。'+go(5,'','查看订正与辨析'))+tips(E(D.focusNote));
+  let shown=0;
+  for(const b of [...main,...books.filter(b=>!main.includes(b))]){
+   if(!pass(b))continue;
+   const mat=D.matrix.filter(r=>r.book===b&&(specific?r.photo.includes(Number(specific[1])):hit(tbook(b),D.titles[b-1],r.name,r.sec,r.codes,r.slides.map(l=>tc(l[0])+'第'+l[2]+'页'),r.photo.map(j=>'照片'+String(j).padStart(2,'0')),r.codes.map(k=>D.ts.find(x=>x[0]===k)[3]))));
+   if(!mat.length)continue;
+   const inner=mat.map(r=>'<div class="item"><div class="pair"><h3>'+E(r.name)+'</h3>'+strong(b)+'</div><div class="pair slim">'+'<span>'+tbook(b)+'　'+E(r.sec)+'</span>'+read(r.pos,pg(r.page))+'</div><div class="links">'+r.photo.map(mPhoto).join('')+'</div><div class="links">'+r.slides.map(([lec,pg,rg])=>link(pdf(lec,pg),tc(lec)+'第 '+E(rg)+' 页')).join('')+bookLink(r.op,'教材本节')+'</div>'+(r.codes.length?'<div class="work">'+workLinks(r)+'</div>':'<p class="hint">'+E(r.exempt)+'</p>')+'</div>').join('');
+   a.push(section(tbook(b)+'　'+E(D.titles[b-1])+strong(b),mat.length+' 条　·　'+pg(D.toc[b][0]),inner,!!q||!!v&&v!=='key'||a.length===0));shown+=mat.length;
+  }
+  out=a.join('');unit=shown+' 条对照 · '+a.length+' 个教材章';
+ }else if(view===7){
+  help=note((D.termfile?link(D.termfile,'打开老师的英汉互译词表')+'　':'')+'可双向遮答，先尝试回忆再展开核对译法。')+labels();
+  for(const it of D.terms){
+   const [i,cn,en,b,pg,detail,cite]=it;
+   if(!pass(b)||!(/^\d+$/.test(q)?Number(q)===i:hit(cn,en,tbook(b),D.titles[b-1],wordMode==='all'?detail:'')))continue;
+   a.push(liveTerm(...it));
+  }
+  unit=a.length+' 个术语 · 可回到讲义定义';out=grid(a);
+ }
+ el('count').textContent=unit;el('help').innerHTML=help;el('rows').innerHTML=a.length?out:(!q&&!v&&D.missing[view])?'<article>'+E(D.missing[view])+'</article>':'<article>本栏没有匹配结果。可更换关键词、切换栏目或重置章节筛选。</article>'
+}
+el('search').addEventListener('input',draw);el('pick').onchange=draw;el('reset').onclick=()=>{wordMode='all';tab(view)};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.tab!=null)tab(+b.dataset.tab);
+ if(b.dataset.word!=null){wordMode=b.dataset.word;draw();}
+ if(b.dataset.photo!=null)photosJump(b.dataset.photo);
+ if(b.dataset.key!=null)setQJump(b.dataset.key);
+ if(b.dataset.term!=null){tab(7);el('search').value=b.dataset.term;draw();el('tabs').scrollIntoView({block:'start'});}
+ if(b.dataset.g!=null){tab(+b.dataset.g,b.dataset.v);el('tabs').scrollIntoView({block:'start'})}});
+tab(0);
+</script></body></html>

@@ -91,6 +91,21 @@ class Audit(unittest.TestCase):
     def test_unlinked_title(self):
         self.assertTrue(self.inspect(body.replace(f'<a href="{h}">怎样确定分母</a>','怎样确定分母')))
 
+    def test_same_line_url(self):
+        self.assertTrue(self.inspect(body.replace(f'分母</a></p><p><a href="{h}">',f'分母</a> <a href="{h}">')))
+
+    def test_delayed_url(self):
+        self.assertTrue(self.inspect(body.replace(f'>{h}</a>',f'>片名</a></p><p>其他题</p><p><a href="{h}">{h}</a>')))
+
+    def test_hidden_url(self):
+        for attr in ('hidden','aria-hidden="true"','style="display: none"','style="visibility:hidden"'):
+            with self.subTest(attr=attr):
+                self.assertTrue(self.inspect(body.replace(f'<a href="{h}">{h}',f'<a {attr} href="{h}">{h}')))
+
+    def test_line_break_and_button(self):
+        actual=body.replace('分母</a></p><p>','分母</a><br>').replace(f'>{h}</a>',f'>{h}</a><button>复制网址</button>')
+        self.assertEqual([],self.inspect(actual))
+
     def test_missing_bookmark(self):
         self.assertTrue(self.inspect(body.replace('id="sec"', 'id="end"')))
 

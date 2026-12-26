@@ -74,6 +74,26 @@ class Book:
         if not self.links:
             self.errors.append("no links found in the body")
 
+    def own_row(self, pos, url):
+        return any(line.strip() in (url, url + "复制网址") for line in self.blocks[pos-1].splitlines())
+
+    def on_own_line(self, label, url):
+        return all(self.own_row(p, url) for p, t, u in self.links if t == label and u == url)
+
+    def adjacent_count(self, title, url, allowed=None):
+        """Only the next visible line qualifies. A title and URL on the same line fail."""
+        locations = {p for p, t, u in self.links if t == url == u and self.own_row(p, url)}
+        result = 0
+        for p, t, u in self.links:
+            if t.strip() != title or u != url or (allowed is not None and p not in allowed):
+                continue
+            current = self.blocks[p-1].splitlines()
+            inline = p in locations and any(title in a and b.strip() in (url, url + "复制网址")
+                                            for a, b in zip(current, current[1:]))
+            if inline or (p+1 in locations and self.blocks[p].strip() in (url, url + "复制网址")):
+                result += 1
+        return result
+
     def placements(self, plan):
         if not isinstance(plan, list) or not plan:
             raise ValueError("plan must be a nonempty array")
@@ -95,8 +115,7 @@ class Book:
             if item["kind"] == "video":
                 if not url.startswith(("https://", "http://")) or label.strip() == url:
                     self.errors.append(f"{tag}: give a distinct title and full HTTP(S) target")
-                visible = [j for j,t,u in self.links if t == url == u]
-                if not any(a <= b <= a+2 for a in titles for b in visible):
+                if not self.adjacent_count(label, url, titles):
                     self.errors.append(f"{tag}: missing adjacent copyable, linked full URL")
 
 
@@ -118,6 +137,8 @@ def docx(file):
         def walk(node):
             tag = node.tag
             if tag in (W+"del", W+"moveFrom", W+"p"):
+                return
+            if tag == W+"r" and node.find(W+"rPr/"+W+"vanish") is not None:
                 return
             if tag == W+"t":
                 parts.append(node.text or "")
@@ -170,7 +191,7 @@ class Reader(HTMLParser):
         self.book = Book()
         self.text = ""
         self.links = []
-        self.skip = 0
+        self.skip = []
         self.active = None
 
     def flush(self):
@@ -180,9 +201,11 @@ class Reader(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         info = dict(attrs)
-        if tag in self.ignored:
-            self.skip += 1
-        if self.skip:
+        hidden = "hidden" in info or info.get("aria-hidden") == "true" or re.search(
+            r"(?:display\s*:\s*none|visibility\s*:\s*hidden)", info.get("style") or "", re.I)
+        if self.skip or tag in self.ignored or hidden:
+            if tag not in ("area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"):
+                self.skip.append(tag)
             return
         if tag in self.blocks:
             self.flush()
@@ -198,9 +221,9 @@ class Reader(HTMLParser):
                 self.active = len(self.text), info["href"]
 
     def handle_endtag(self, tag):
-        if tag in self.ignored:
-            self.skip = max(0, self.skip - 1)
         if self.skip:
+            if self.skip[-1] == tag:
+                self.skip.pop()
             return
         if tag == "a" and self.active is not None:
             start, url = self.active
@@ -211,7 +234,7 @@ class Reader(HTMLParser):
 
     def handle_data(self, text):
         if not self.skip:
-            self.text += text
+            self.text += re.sub(r"[\r\n]+", " ", text)
 
 
 def read(file):

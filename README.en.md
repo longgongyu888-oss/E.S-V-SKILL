@@ -10,6 +10,14 @@ E.S-V teaches from the materials you choose. Start with your instructor’s slid
 
 The animated guide shows how E.S-V turns a question into a worked example. It features synthesized Mandarin narration and on-screen subtitles in Chinese and English.
 
+## Keep the course requirements across revisions
+
+Start with “Use E.S-V to build a course from these materials.” The tutor reads the available course brief, sources and earlier work before asking for missing decisions. When you add slides, it carries forward your scope, goals, study order and exam format. A new session needs access to the same project or a short handover.
+
+A full course opens with six links to the browser reader, course map, Word handout, workbook, worked solutions and interactive quiz. Eight searchable views cover the textbook, overlapping priorities, instructor notes, slide pages, question numbers, bilingual terms, original video links and corrections. The reader supports adjustable type, clickable diagrams and copyable source addresses. Practice includes topic sets, a weighted mock exam, chapter review and another attempt at missed questions. Learners can export and restore progress.
+
+The tutor rereads each explanation from a beginner’s perspective, solves examples without the sources, checks the outputs and corrects defects before delivery. The [review criteria](skills/e-s-v/references/course-standards.md), [authoring guide](skills/e-s-v/references/course-templates.md) and [page templates](skills/e-s-v/assets/) ship with the skill.
+
 ## Choose a goal
 
 The tutor asks about your experience with the topic, what you want to do, and whether you want a second stage. You can answer in your own words.
@@ -94,6 +102,12 @@ For a fresh test, change the columns to (1, 3) and (2, 6). Which of (4, 11) and 
 ## What has been checked
 
 The project’s development tests covered material selection, map construction, teaching examples and feedback in epigenetics, linear algebra, circuit physics and history. The epigenetics pilot used ten instructor slide decks to build a course map and a focused sample lesson. Further trials covered all four learning goals, optional progression and source attribution. The [test record](docs/tests.md) gives the scope of each check and the revisions it prompted. Installation and document rendering depend on the host and its available tools.
+
+## Reusable files and checks
+
+The native folder and portable attachment contain the same three page templates and supporting scripts. The tutor prepares the course data, compares it with the original sources and checks the exported files. For a handout or a single question, it keeps to the requested scope. Continuity across sessions depends on access to the same course agreement or conversation.
+
+[Teaching and delivery checks](skills/e-s-v/references/course-standards.md) · [Template guide](skills/e-s-v/references/course-templates.md) · [Regression tests](docs/tests.md)
 
 ## License
 
